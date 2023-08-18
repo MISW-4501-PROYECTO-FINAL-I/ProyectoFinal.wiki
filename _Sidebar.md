@@ -1,5 +1,6 @@
 ## Semana 1
-* Acta de constitución
+* [Acta de Constitucion](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/files/12383967/Acta-de-Constitucion.pdf)
+
 * [Board del pryecto](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1)
 * [Épicas y features](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/issues)
 
