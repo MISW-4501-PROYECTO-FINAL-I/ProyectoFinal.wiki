@@ -1,7 +1,7 @@
 ## Semana 1
 * Acta de constitución
 * Épicas y features
-------------
+
 ## Semana 2
 ### Documento de alcance
 * EDT formato tabular
@@ -16,14 +16,13 @@
 * Modelo de dominio
 * Modelo de componentes
 * Modelo de despliegue
------------
+
 ## Semana 3
 
------------
+
 ## Semana 4
 
-----------
+
 
 ## Semana 5
 
-----------
