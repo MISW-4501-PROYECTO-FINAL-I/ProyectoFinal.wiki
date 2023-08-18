@@ -1,6 +1,7 @@
 ## Semana 1
 * Acta de constitución
-* Épicas y features
+* [Board del pryecto]()
+* [Épicas y features](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/issues)
 
 ## Semana 2
 ### Documento de alcance
