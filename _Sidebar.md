@@ -1,6 +1,6 @@
 ## Semana 1
 * Acta de constitución
-* [Board del pryecto]()
+* [Board del pryecto](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1)
 * [Épicas y features](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/issues)
 
 ## Semana 2
