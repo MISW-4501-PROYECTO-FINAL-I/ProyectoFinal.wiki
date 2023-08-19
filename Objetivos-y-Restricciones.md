@@ -32,3 +32,21 @@
 | Usuario que expresa esta restricción | Los clientes de ABC |
 | Justificación para esta restricción | Para disminuir los retrasos en el reinicio de procesos de selección, cronograma de ejecución de actividades y desistimiento del cliente en contar con los servicios de ABC |
 | Cómo considera que pueda afectar la arquitectura del sistema esta restricción | La arquitectura deberá concentrarse en diseñar de manera detallada todos los módulos relacionados con la selección y emparejamiento de cliente con el personal técnico. |
+
+
+### Restricciones de tecnología
+
+| Restricción 1 | |
+| --- | --- |
+| Descripción de la restricción |  |
+| Usuario que expresa esta restricción |  |
+| Justificación para esta restricción |  |
+| Cómo considera que pueda afectar la arquitectura del sistema esta restricción |  |
+
+
+| Restricción 2 | |
+| --- | --- |
+| Descripción de la restricción |  |
+| Usuario que expresa esta restricción |  |
+| Justificación para esta restricción |  |
+| Cómo considera que pueda afectar la arquitectura del sistema esta restricción |  |
