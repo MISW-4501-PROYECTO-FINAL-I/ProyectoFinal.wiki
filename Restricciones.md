@@ -28,7 +28,7 @@
 
 | Restricción 2 | |
 | --- | --- |
-| Descripción de la restricción | El sistema debe estar desplegado en la nube |
+| Descripción de la restricción | El sistema debe estar desplegado en la nube como proveedor se usará AWS |
 | Usuario que expresa esta restricción | Director  |
 | Justificación para esta restricción | La nube permite que el sistema esté accesible desde cualquier parte del mundo. Esto es especialmente útil para la aplicaciones de ABC Jobs que deben ser utilizado por usuarios y empresas en diferentes ubicaciones geográficas |
 | Cómo considera que pueda afectar la arquitectura del sistema esta restricción | El diseño debe estar optimizado en costos, latencia, seguridad, integridad y en microservicios |
