@@ -23,7 +23,7 @@
 | Descripción de la restricción | El tiempo para realizar la arquitectura y el diseño de la solución deberá estar terminada en 8 semanas |
 | Usuario que expresa esta restricción | Profesor |
 | Justificación para esta restricción | Es importante para lograr los objetivos de negocio planteados por ABC Jobs |
-| Cómo considera que pueda afectar la arquitectura del sistema esta restricción | El detalle debe ser mayor en los puntos a trabajar en el MVP mientras que los otros puede ser diseñados de una forma más general |
+| Cómo considera que pueda afectar la arquitectura del sistema esta restricción | El detalle debe ser mayor en los puntos a trabajar en el MVP, mientras que los otros puede ser diseñados de una forma más general |
 
 
 | Restricción 2 | |
@@ -38,15 +38,15 @@
 
 | Restricción 1 | |
 | --- | --- |
-| Descripción de la restricción |  |
-| Usuario que expresa esta restricción |  |
-| Justificación para esta restricción |  |
-| Cómo considera que pueda afectar la arquitectura del sistema esta restricción |  |
+| Descripción de la restricción | La tecnología de desarrollo será Phyton y Angular   |
+| Usuario que expresa esta restricción | Equipo de desarrollo  |
+| Justificación para esta restricción | Son los lenguajes de programación conocidos por el equipo |
+| Cómo considera que pueda afectar la arquitectura del sistema esta restricción | La arquitectura y tiempos estarán condicionados a esta tecnologías |
 
 
 | Restricción 2 | |
 | --- | --- |
-| Descripción de la restricción |  |
-| Usuario que expresa esta restricción |  |
-| Justificación para esta restricción |  |
-| Cómo considera que pueda afectar la arquitectura del sistema esta restricción |  |
+| Descripción de la restricción | El sistema debe estar desplegado en la nube |
+| Usuario que expresa esta restricción | Director  |
+| Justificación para esta restricción | La nube permite que el sistema esté accesible desde cualquier parte del mundo. Esto es especialmente útil para la aplicaciones de ABC Jobs que deben ser utilizado por usuarios y empresas en diferentes ubicaciones geográficas |
+| Cómo considera que pueda afectar la arquitectura del sistema esta restricción | El diseño debe estar optimizado en costos, latencia, seguridad, integridad y en microservicios |
