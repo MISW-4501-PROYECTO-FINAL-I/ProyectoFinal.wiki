@@ -9,7 +9,7 @@
 * EDT formato tabular
 * EDT formato arbol
 ### Objetivos y restricciones
-* Hoja de trabajo
+* [Hoja de trabajo](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Objetivos-y-Restricciones)
 ### Estrategia de pruebas
 * Documento de la estrategia de pruebas
 ### Visión de arquitectura
