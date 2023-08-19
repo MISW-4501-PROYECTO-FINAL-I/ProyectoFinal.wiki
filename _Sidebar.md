@@ -9,9 +9,9 @@
 * EDT formato tabular
 * EDT formato arbol
 ### Objetivos y restricciones
-* [Objetivos](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Objetivos-y-Restricciones)
-* [Restricciones](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Objetivos-y-Restricciones)
-* [Requisitos](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Objetivos-y-Restricciones)
+* [Objetivos](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Objetivos)
+* [Restricciones](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Restricciones)
+* [Requisitos](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Requisitos-de-calidad)
 ### Estrategia de pruebas
 * Documento de la estrategia de pruebas
 ### Visión de arquitectura
