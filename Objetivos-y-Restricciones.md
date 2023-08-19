@@ -14,7 +14,7 @@
 | Descripción del objetivo | Aumentar su oferta de profesionales así como de clientes |
 | Tiempo de cumplimiento | 2 años |
 | Mejora esperada al negocio | Contar con más de 30000 técnicos en su base de datos y con más de 500 empresas a nivel mundial |
-| Cómo considera que pueda afectar la arquitectura del sistema este objetivo | La cantidad de información administrada por ABC será considerable por lo tanto se debe mejorar la seguridad y confiabilidad de la información, requisitos importantes para la gestión y operación de ABC |
+| Cómo considera que pueda afectar la arquitectura del sistema este objetivo | La cantidad de información administrada por ABC será considerable, por lo tanto se debe mejorar la seguridad y confiabilidad de la información, requisitos importantes para la gestión y operación de ABC |
 
 
 ### Restricciones
