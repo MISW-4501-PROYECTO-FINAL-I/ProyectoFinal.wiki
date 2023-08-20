@@ -9,7 +9,7 @@
 * [EDT formato tabular](https://uniandes.sharepoint.com/:b:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%202/EDT%20-%20Formato%20Tabular.pdf?csf=1&web=1&e=eO4Pwb)
 * [EDT formato arbol](https://uniandes.sharepoint.com/:b:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%202/EDT%20Formato%20Arbol.pdf?csf=1&web=1&e=Qf81aF)
 ### Objetivos y restricciones
-* [Objetivos](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Objetivos)
+* [Objetivos de negocio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Objetivos)
 * [Restricciones de negocio y tecnología](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Restricciones)
 * [Requisitos de calidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Requisitos-de-calidad)
 * [Backlog de arquitectura](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Backlog-Arquitectura)
