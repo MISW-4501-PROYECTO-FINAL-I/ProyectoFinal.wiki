@@ -10,9 +10,9 @@
 * [EDT formato arbol](https://uniandes.sharepoint.com/:b:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%202/EDT%20Formato%20Arbol.pdf?csf=1&web=1&e=Qf81aF)
 ### Objetivos y restricciones
 * [Objetivos](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Objetivos)
-* [Restricciones](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Restricciones)
+* [Restricciones de negocio y tecnología](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Restricciones)
 * [Requisitos](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Requisitos-de-calidad)
-* [Backlog](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Backlog-Arquitectura)
+* [Backlog de arquitectura](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Backlog-Arquitectura)
 ### Estrategia de pruebas
 * Documento de la estrategia de pruebas
 ### Visión de arquitectura
