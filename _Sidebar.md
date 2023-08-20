@@ -11,7 +11,7 @@
 ### Objetivos y restricciones
 * [Objetivos](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Objetivos)
 * [Restricciones de negocio y tecnología](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Restricciones)
-* [Requisitos](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Requisitos-de-calidad)
+* [Requisitos de calidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Requisitos-de-calidad)
 * [Backlog de arquitectura](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Backlog-Arquitectura)
 ### Estrategia de pruebas
 * Documento de la estrategia de pruebas
