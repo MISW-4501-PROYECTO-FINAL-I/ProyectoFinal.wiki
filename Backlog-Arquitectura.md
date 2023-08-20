@@ -9,13 +9,11 @@
 | HA007 | Escalabilidad | Como sistema, cuando se estén procesando pruebas de aspirantes, dado que el sistema opera con un alto número de transacciones, quiero poder atender hasta 100 usuarios concurrentes, para cumplir con la demanda del negocio. Esto debe ocurrir el 100% de las veces   |
 | HA008 | Agregar tipos de pruebas| Como sistema, cuando se requiera incluir nuevos tipos de pruebas para nuevas tecnologías o versiones de productos, en operación normal, quiero agregar y modificar tipos de evaluaciones en menos de una hora. |
 | HA009 | Nuevos algoritmos de analítica| Como sistema, cuando se requiera incluir o cambiar los algoritmos de analítica, en operación normal, quiero incluir algoritmos basados en aprendizaje de máquina o IA para la clasificación de candidatos, esto debe ocurrir en menos de dos horas. |
-| HA010 | Disponibilidad | Como sistema, cuando se realicen solicitudes desde los diferentes módulos, dado que el sistema opera normalmente, quiero esté disponible el 100% de las veces. |
-| HA010 | --- | --- |
-| HA011 | --- | --- |
-| HA012 | --- | --- |
-| HA013 | --- | --- |
-| HA014 | --- | --- |
-| HA015 | --- | --- |
-| HA016 | --- | --- |
+| HA010 | Disponibilidad | Como sistema, cuando se realicen solicitudes desde los diferentes módulos, dado que el sistema opera normalmente, quiero que esté disponible el 100% de las veces. |
+| HA011 | Integridad | Como empresa, cuando se registren perfiles y empleados, en operacion normal, quiero que la misma informacion esté disponible tanto en el portal web como la aplicación movil para consultarla cuando se requiera. Esto debe ocurrir el 100% de las veces.|
+| HA012 | Integridad | Como sistema, cuando se registre un candidato, en operación normal, quiero que la información del candidato se replique de forma automática en los diferentes componentes del sistema de ABC. Esto debe ocurrir el 100% de las veces. |
+| HA013 | Confidencialidad | Como sistema, quiero que los datos como pruebas técnicas y psicologicas, en operación normal, solo puedan ser consultados por las personas autorizadas de ABC. Esto debe ocurrir el 100% de las veces. |
+
+
 
 
