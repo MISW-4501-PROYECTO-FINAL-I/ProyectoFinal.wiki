@@ -48,6 +48,13 @@
 | Restricción 2 | |
 | --- | --- |
 | Descripción de la restricción | El sistema debe estar desplegado en la nube como proveedor se usará AWS |
-| Usuario que expresa esta restricción | Director  |
+| Usuario que expresa esta restricción | ABC |
 | Justificación para esta restricción | La nube permite que el sistema esté accesible desde cualquier parte del mundo. Esto es especialmente útil para la aplicaciones de ABC Jobs que deben ser utilizado por usuarios y empresas en diferentes ubicaciones geográficas |
 | Cómo considera que pueda afectar la arquitectura del sistema esta restricción | El diseño debe estar optimizado en costos, latencia, seguridad, integridad y en microservicios |
+
+| Restricción 3 | |
+| --- | --- |
+| Descripción de la restricción | La aplicación móvil solo estará disponible para dispositivos con sistema operativo Android |
+| Usuario que expresa esta restricción | Equipo de desarrollo |
+| Justificación para esta restricción | El equipo de desarrollo no tiene conocimiento para desarrollar apps en otro sistema operativo como iOS |
+| Cómo considera que pueda afectar la arquitectura del sistema esta restricción | Se reduce la complejidad del desarrollo y se puede abarcar más funcionalidades para los otros componentes. |
