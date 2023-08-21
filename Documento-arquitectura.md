@@ -22,3 +22,6 @@ Deficiencias en los procesos de selección de candidatos para los clientes de AB
 * Gobierno y/o entes de control: Velar por los intereses de los aspirantes a un trabajo dentro de su territorio
 * Clientes potenciales (posibles nuevas empresas): Facilidad en la búsqueda de personal altamente calificado
 * Proveedores de ABC: Recibir oportunamente los pagos de los servicios entregados a ABC Jobs
+
+### Esfuerzo estimado
+De acuerdo con la experiencia previa del equipo conformado, así como de las habilidades técnicas en las tecnologías que serán usadas para el desarrollo de la aplicación y basandonos en datos historicos de los proyectos previos, llegamos a la conclusión de que el equipo podría tener una velocidad aproximada de 14 puntos de historia por semana. Es importante aclarar que esta estimación se irá refinando durante el transcurso del proyecto para poder tener un valor más preciso. 
