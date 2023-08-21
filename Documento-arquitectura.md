@@ -9,19 +9,16 @@ Deficiencias en los procesos de selección de candidatos para los clientes de AB
 * Problemas de comunicación entre los integrantes del equipo puede llevar a mal entendidos y problemas no resueltos. Responsable: equipo de desarrollo.
 * Si las tecnologías seleccionadas no cumplen con las expectativas podría haber obstáculos técnicos que afectan el desarrollo. Responsable: equipo de desarrollo.
 
-### Interesados
-- Director de ABC
-- Empresas afiliadas
-- Profesionales en TI
-- Equipo de selección y contratación
-- Funcionarios de ABC
-- Empleados de empresas afiliadas
-- Funcionarios de empresas afiliadas
-- Candidatos
-- Profesionales de Recursos Humanos
-- Equipo contable y financiero
-- Equipo de desarrollo y TI
-- Gobierno y/o entes de control
-- Clientes potenciales (posibles nuevas empresas)
-- Proveedores de ABC
-- Plataformas similares a ABC (como torre.ai)
+### Objetivos de los Stakeholders
+* Director de ABC: Consolidad la empresa ABC Jobs como una de las 5 más importantes en América Latina
+* Empresas afiliadas: Contratar los recursos humanos más idóneos para sus proyectos
+* Profesionales en TI: Encontrar una vinculación rápida que le permita crecer como profesional y persona, adquiriendo habilidades fuertes, así como blandas
+* Equipo de selección y contratación: Gestionar de forma eficiente y rápida entrevistas y pruebas
+* Funcionarios de ABC: Consolidar la información de aspirantes y empresas de forma fácil para facilitar procesos de facturación y selección
+* Empleados de empresas afiliadas: Disminuir sus procesos internos de selección y contratación y así poder cumplir con los compromisos adquiridos en sus proyectos
+* Profesionales de Recursos Humanos: Gestionar todos los procesos de contratación
+* Equipo contable y financiero: Gestionar todos los procesos de cobros y pagos de nómina, así como el porcentaje con el cual se queda por la gestión realizada
+* Equipo de desarrollo y TI: Consolidarse como un buen equipo de trabajo para cumplir con los requerimientos del proyecto 
+* Gobierno y/o entes de control: Velar por los intereses de los aspirantes a un trabajo dentro de su territorio
+* Clientes potenciales (posibles nuevas empresas): Facilidad en la búsqueda de personal altamente calificado
+* Proveedores de ABC: Recibir oportunamente los pagos de los servicios entregados a ABC Jobs
