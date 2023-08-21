@@ -18,7 +18,7 @@
 ### Estrategia de pruebas
 * [Documento de la estrategia de pruebas](https://uniandes.sharepoint.com/:w:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%202/estrategia-pruebas.docx?d=w93a3f273edfb426cb4465fa7df2e884a&csf=1&web=1&e=fGTiSy)
 ### Visión de arquitectura
-* [Documento de arquitectura](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Documento-arquitectura)
+* [Visión de arquitectura](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Documento-arquitectura)
 * [Modelo de contexto](https://uniandes.sharepoint.com/:i:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%202/Contexto.jpg?csf=1&web=1&e=gNrdCA)
 * [Modelo de dominio](https://uniandes.sharepoint.com/:i:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%202/Dominio.jpeg?csf=1&web=1&e=68Yuxu)
 * [Modelo de componentes](https://uniandes.sharepoint.com/:i:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%202/Componentes.jpg?csf=1&web=1&e=BTIGgT)
