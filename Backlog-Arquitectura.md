@@ -1,7 +1,7 @@
-| ID | Historia |  Descripción |
-| --- | --- | --- |
-| HA001 | Recálculo de preguntas | Como sistema, cuando se realice la calificación de una pregunta y esta sea correcta, en operación normal, quiero que la siguiente pregunta tenga mayor dificultad, para poder evaluar mejor al aspirante, esto debe suceder en menos de 0.5 segundos. |
-| HA002 | Selección de idioma | Como usuario, cuando ingrese al sistema dado que está en operación normal, quiero que la lista de idiomas se muestre de manera clara y accesible, para seleccionar mi idioma de preferencia sin dificultades y en cualquier momento. Esto debe suceder el 100% de las veces.    |
+| ID | Historia |  Descripción | Atributo de Calidad |
+| --- | --- | --- | --- |
+| HA001 | Recálculo de preguntas | Como sistema, cuando se realice la calificación de una pregunta y esta sea correcta, en operación normal, quiero que la siguiente pregunta tenga mayor dificultad, para poder evaluar mejor al aspirante, esto debe suceder en menos de 0.5 segundos. |  |
+| HA002 | Selección de idioma | Como usuario, cuando ingrese al sistema dado que está en operación normal, quiero que la lista de idiomas se muestre de manera clara y accesible, para seleccionar mi idioma de preferencia sin dificultades y en cualquier momento. Esto debe suceder el 100% de las veces.  | Usabilidad|
 | HA003 | Evaluación de preguntas | Como sistema, cuando se esté realizando la califación de una prueba, dado que el sistema opera normalmente, quiero que se realice la evaluación de una pregunta en menos de 0.3 segundos |
 | HA004 | Registrar grupos | Como empresa, cuando ingreso al sistema, dado que opera normalmente, quiero registrar mis grupos de trabajo para realizar el proceso de selección de aspirantes. Esto debe suceder el 100% de las veces |
 | HA005 | Motor de emparejamiento | Como sistema, cuando se crea un grupo nuevo, dado que el sistema opera normalmente, quiero seleccionar los candidatos que mejor se ajusten al grupo para mejorar la sinergia. Esto debe suceder el 100% de las veces |
