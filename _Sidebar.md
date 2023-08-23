@@ -25,7 +25,10 @@
 * [Modelo de despliegue](https://uniandes.sharepoint.com/:i:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%202/Despliegue.png?csf=1&web=1&e=qc7hoh)
 
 ## Semana 3
-
+* Escenarios de calidad
+* Historias de usuario
+* Estrategia de pruebas
+* Definición de frameworks y ambientes
 
 ## Semana 4
 
