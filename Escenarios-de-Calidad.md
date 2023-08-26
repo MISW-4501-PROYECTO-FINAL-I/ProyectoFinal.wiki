@@ -19,3 +19,4 @@
 | Eficiencia | Como responsable de operaciones, cuando esté gestionando el registro de horas, la generación de cuentas de cobro y los pagos a las personas; dado que el sistema se encuentra en operación normal, deseo que el sistema automatice estos procesos tanto como sea posible para que los procedimientos se realicen de manera rápida y eficiente, evitando demoras y errores en la facturación y los pagos. Esto deberá ocurrir el 100% de las veces.|
 | Eficiencia | Como sistema, cuando se realice la calificación de una pregunta correcta, en operación normal, quiero que la siguiente pregunta tenga mayor dificultad, para poder evaluar mejor al aspirante, esto debe suceder en menos de 0.5 segundos. |
 | Rendimiento | Como sistema, cuando se esté realizando la calificación de una prueba, dado que el sistema opera normalmente, quiero que se realice la evaluación de una pregunta en menos de 0.3 segundos.|
+
