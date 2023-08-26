@@ -27,7 +27,7 @@
 ## Semana 3
 * [Escenarios de calidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Escenarios-de-Calidad)
 * [Historias de usuario](https://proyecto-final-15.atlassian.net/jira/software/projects/MISOPY/boards/1/backlog)
-* [Velocidad del equipo]()
+* [Velocidad del equipo](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Velocidad-del-equipo)
 * [Estrategia de pruebas](https://uniandes.sharepoint.com/:w:/r/sites/ProyectoFinal179/_layouts/15/Doc.aspx?sourcedoc=%7B1EA07101-DD81-42A8-B4A0-F1B6B871EF2C%7D&file=estrategia-pruebas.docx&action=default&mobileredirect=true)
 * [Definición de frameworks y ambientes](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Frameworks-y-Ambientes)
 
