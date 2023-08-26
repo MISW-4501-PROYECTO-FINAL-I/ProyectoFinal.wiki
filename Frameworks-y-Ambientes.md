@@ -4,6 +4,7 @@
 | Backend |Flask y Django Rest| Permite construir API's usando Python|
 | Móvil |Ionic/Angular | Permite construir aplicaciones móviles multiplataforma y aplicaciones web progresivas (PWA)|
 | Web |Angular | Permite crear aplicaciones web de una sola página usando Typescript |
+| Web | Bootstrap | Permite crear paginas web con una interfaz atractiva usando múltiples componentes estilizados para formularios, botones, tipografía, etc. |
 | Pruebas unitarias backend| Pytest | Permite realizar pruebas unitarias para una aplicación Python |
 | Pruebas unitarias frontend| Karma y Jazmine | Permite realizar pruebas unitarias para una aplicación Angular/Ionic |
 | Pruebas E2E frontend web | Cypress | Permite realizar pruebas end-to-end en diferentes navegadores |
