@@ -6,13 +6,13 @@ Para la estimación vamos a utilizar la estimación por puntos de historia de us
 ### Actividades para completar la historia de usuario Base
 La siguiente tabla muestra la historia de usuario seleccionada con el detalle de las actividades necesarias para completarla, lo que resulta en un total de 13 horas.
 
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/de811c7d-1a95-4b9b-8810-fa6c45d23b2e)
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/91017bc4-efd6-47d0-b07b-3f9edd59cea8)
 
 
 ### Velocidad del equipo
 En la siguiente tabla de definen la cantidad de horas por semana, la semanas de duración de un sprint y la cantidad de desarrolladores, así como de las tareas transversales del proyecto.
 
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/f33a0abe-5cfc-4fcb-b20b-31cd0ad89df4)
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/9a3ed9f2-2b8c-4b22-be73-5b18f24e14b9)
 
 Para determinar la velocidad del equipo, se divide el total de horas asignadas para el sprint entre las horas necesarias para completar la HU base divido lo puntos de historia de usuario de la HU base, así:
 
