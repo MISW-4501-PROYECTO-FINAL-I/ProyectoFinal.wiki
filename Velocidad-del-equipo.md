@@ -1,7 +1,7 @@
 ## Estimación de la capacidad del equipo 
 
 ### Selección de Historia de Usuario Base y la estimación de sus Puntos de Historia
-Para la estimación de la capacidad se utilizó la estimación por puntos de historia de usuario. Dado el backlog de historias de usuario, el equipo seleccionó una historia de complejidad media, que incluye componentes de front y back. Luego se determinaron las tareas que se necesitan para completarla teniendo en cuenta la arquitectura y la definición de terminado, y se le asignó un valor de puntos de historia. Se utilizó la técnica de estimación planning poker. 
+Para la estimación de la capacidad se utilizó la estimación por puntos de historia de usuario. Dado el backlog de historias de usuario, el equipo seleccionó una historia de complejidad media, que incluye componentes de front y back. Luego se determinaron las tareas que se necesitan para completarla teniendo en cuenta la arquitectura y la definición de terminado, y se le asignó un valor de puntos de historia.
 
 ### Actividades para completar la historia de usuario Base
 La siguiente tabla muestra la historia de usuario seleccionada con el detalle de las actividades necesarias para completarla, lo que resulta en un total de 13 horas.
@@ -17,9 +17,9 @@ En la siguiente tabla de definen la cantidad de horas por semana, la cantidad de
 
 Para determinar la velocidad del equipo, se divide el total de horas asignadas en la semana entre las horas necesarias para completar la HU base divido lo puntos de historia de usuario de la HU base, así:
 
-Velocidad del equipo=(Horas_sprint)/(Horas_HUBase/PHU_HUBase)
+**Velocidad del equipo** = (Horas_sprint)/(Horas_HUBase/PHU_HUBase)
 
-velocidad del equipo=  23.8/(13/3)  ≈ 5
+**velocidad del equipo** =  23.8/(13/3)  ≈ 5
 
 
 
