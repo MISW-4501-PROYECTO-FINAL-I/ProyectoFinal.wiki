@@ -10,15 +10,16 @@ La siguiente tabla muestra la historia de usuario seleccionada con el detalle de
 
 
 ### Velocidad del equipo
-En la siguiente tabla de definen la cantidad de horas por semana, la semanas de duración de un sprint y la cantidad de desarrolladores, así como de las tareas transversales del proyecto.
+En la siguiente tabla de definen la cantidad de horas por semana, la cantidad de desarrolladores, así como de las tareas transversales del proyecto que se deben tener en cuenta
 
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/9a3ed9f2-2b8c-4b22-be73-5b18f24e14b9)
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/e2819391-3961-4795-a975-8decaa7bd2dc)
 
-Para determinar la velocidad del equipo, se divide el total de horas asignadas para el sprint entre las horas necesarias para completar la HU base divido lo puntos de historia de usuario de la HU base, así:
+
+Para determinar la velocidad del equipo, se divide el total de horas asignadas en la semana entre las horas necesarias para completar la HU base divido lo puntos de historia de usuario de la HU base, así:
 
 Velocidad del equipo=(Horas_sprint)/(Horas_HUBase/PHU_HUBase)
 
-velocidad del equipo=  47.5/(13/3)  ≈10
+velocidad del equipo=  23.8/(13/3)  ≈ 5
 
 
 
