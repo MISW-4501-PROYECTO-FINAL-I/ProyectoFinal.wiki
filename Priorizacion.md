@@ -1,4 +1,4 @@
-# Priorización de Historias de Arquitectura
+# Priorización Escenarios de Calidad
 
 
 ![priorización escenarios de calidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/9575964c-88e3-499e-89dc-f508b5a78df2)
