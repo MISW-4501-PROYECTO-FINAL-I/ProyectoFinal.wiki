@@ -37,7 +37,9 @@
 ### Definición de Frameworks y ambientes
 * [Frameworks y ambientes](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Frameworks-y-Ambientes)
 ### Showcase
-* video con evidencias
+* [video con evidencias](https://uniandes.voicethread.com/myvoice/thread/23508363)
+### Plan de trabajo y tablero
+* [Board]()
 
 ## Semana 4
 
