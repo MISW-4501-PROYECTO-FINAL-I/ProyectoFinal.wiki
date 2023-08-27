@@ -6,6 +6,8 @@
 | Quiero poder atender hasta 30 usuarios concurrentes, para cumplir con la demanda del negocio  | Esto debe ocurrir el 100% de las veces  |         |          |
   
   
+  
+
 | ID                                | EC002                                             | Versión           | 1                   |
 | -------------  | ---------------  | ---------------  | ---------------  |
 | **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
