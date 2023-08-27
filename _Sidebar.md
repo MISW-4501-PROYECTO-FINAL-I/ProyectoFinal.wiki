@@ -23,6 +23,8 @@
 * [Modelo de dominio](https://uniandes.sharepoint.com/:i:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%202/Dominio.jpeg?csf=1&web=1&e=68Yuxu)
 * [Modelo de componentes](https://uniandes.sharepoint.com/:i:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%202/Componentes.jpg?csf=1&web=1&e=BTIGgT)
 * [Modelo de despliegue](https://uniandes.sharepoint.com/:i:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%202/Despliegue.png?csf=1&web=1&e=qc7hoh)
+### Showcase
+* [video con evidencias](https://uniandes.voicethread.com/myvoice/thread/23360629)
 
 ## Semana 3
 ### Escenarios de calidad
@@ -39,7 +41,7 @@
 ### Showcase
 * [video con evidencias](https://uniandes.voicethread.com/myvoice/thread/23508363)
 ### Plan de trabajo y tablero
-* [Board]()
+* [Board](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1)
 
 ## Semana 4
 
