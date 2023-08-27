@@ -25,13 +25,19 @@
 * [Modelo de despliegue](https://uniandes.sharepoint.com/:i:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%202/Despliegue.png?csf=1&web=1&e=qc7hoh)
 
 ## Semana 3
+### Escenarios de calidad
 * [Escenarios de calidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Escenarios-de-Calidad)
+### Documento con historias de usuario
 * [Historias de arquitectura detalladas](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Escenarios-de-Calidad-Detallados)
 * [Priorización Escenarios de Calidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Priorizacion)
 * [Historias de usuario](https://proyecto-final-15.atlassian.net/jira/software/projects/MISOPY/boards/1/backlog)
 * [Velocidad del equipo](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Velocidad-del-equipo)
+### Estrategia de pruebas
 * [Estrategia de pruebas](https://uniandes.sharepoint.com/:w:/r/sites/ProyectoFinal179/_layouts/15/Doc.aspx?sourcedoc=%7B1EA07101-DD81-42A8-B4A0-F1B6B871EF2C%7D&file=estrategia-pruebas.docx&action=default&mobileredirect=true)
-* [Definición de frameworks y ambientes](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Frameworks-y-Ambientes)
+### Definición de Frameworks y ambientes
+* [Frameworks y ambientes](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Frameworks-y-Ambientes)
+### Showcase
+* video con evidencias
 
 ## Semana 4
 
