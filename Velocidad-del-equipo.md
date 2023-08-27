@@ -1,7 +1,7 @@
 ## Estimación de la capacidad del equipo 
 
 ### Selección de Historia de Usuario Base y la estimación de sus Puntos de Historia
-Para la estimación vamos a utilizar la estimación por puntos de historia de usuario. Es una técnica basada en la comparación. Dado el backlog de historias de usuario, el equipo selecciona una historia de complejidad media, que incluye componentes de front y back. Luego se determinan las tareas que se necesitan para completarla teniendo en cuenta la arquitectura y la definición de terminado, y se le asigna un valor de puntos de usuario. Se utilizó la técnica de estimación planning poker. 
+Para la estimación de la capacidad se utilizó la estimación por puntos de historia de usuario. Dado el backlog de historias de usuario, el equipo seleccionó una historia de complejidad media, que incluye componentes de front y back. Luego se determinaron las tareas que se necesitan para completarla teniendo en cuenta la arquitectura y la definición de terminado, y se le asignó un valor de puntos de historia. Se utilizó la técnica de estimación planning poker. 
 
 ### Actividades para completar la historia de usuario Base
 La siguiente tabla muestra la historia de usuario seleccionada con el detalle de las actividades necesarias para completarla, lo que resulta en un total de 13 horas.
