@@ -5,7 +5,7 @@
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
 | El sistema detecta esta falla y notifica al administrador de ABC  | Esto debe ocurrir el 100% de las veces  |         |          |
 
----
+
 
 | ID                                | DIS002                                             | Versión           | 1                   |
 | -------------  | ---------------  | ---------------  | ---------------  |
