@@ -25,8 +25,6 @@
 * [Modelo de dominio](https://uniandes.sharepoint.com/:i:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%202/Dominio.jpeg?csf=1&web=1&e=68Yuxu)
 * [Modelo de componentes](https://uniandes.sharepoint.com/:i:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%202/Componentes.jpg?csf=1&web=1&e=BTIGgT)
 * [Modelo de despliegue](https://uniandes.sharepoint.com/:i:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%202/Despliegue.png?csf=1&web=1&e=qc7hoh)
-### Showcase
-* [video con evidencias](https://uniandes.voicethread.com/myvoice/thread/23360629)
 
 ## Escenarios de calidad
 * [Escenarios de calidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Escenarios-de-Calidad-Detallados)
@@ -40,5 +38,5 @@
 ### Estrategia de pruebas
 * [Estrategia de pruebas](https://uniandes.sharepoint.com/:w:/r/sites/ProyectoFinal179/_layouts/15/Doc.aspx?sourcedoc=%7B1EA07101-DD81-42A8-B4A0-F1B6B871EF2C%7D&file=estrategia-pruebas.docx&action=default&mobileredirect=true)
 
-## Definición de Frameworks y ambientes
+## Definición de frameworks y ambientes
 * [Frameworks y ambientes](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Frameworks-y-Ambientes)
