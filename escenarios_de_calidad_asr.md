@@ -1,5 +1,5 @@
 # ASR
-A continuación listamos los **ASR** significativos que guiaran la arquitectura del sistema a desarrollar. Son los escenarios de calidad que resultaron después de priorizarlos con el árbol de utilidad y priorización.
+A continuación listamos los **ASR** significativos que guiaran la arquitectura del sistema a desarrollar. Son 10 escenarios de calidad seleccionados, es el resultado de priorizarlos con el árbol de utilidad y priorización de entre los escenarios de calidad candidatos.
 
 ## Atributos de calidad
 - Disponibilidad
