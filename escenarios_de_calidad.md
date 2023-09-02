@@ -1,3 +1,8 @@
+# Escenarios de calidad
+A continuación listamos los escenarios de calidad detallados por atributo de calidad
+
+## Disponibilidad
+
 | ID                                | DIS001                                             | Versión           | 1                   |
 | -------------  | ---------------  | ---------------  | ---------------  |
 | **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
@@ -41,14 +46,23 @@
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
 | El sistema debe reintentar obtener una respuesta correcta por lo menos 3 veces  | Esto debe suceder el 100% de las veces  |         |          |
 
-<br>
+## Escalabilidad
 
 | ID                                | ESC001                                        | Versión           | 1                   |
 | -------------  | ---------------  | ---------------  | ---------------  |
 | **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
 | Sistema    | Procesar las pruebas de los aspirantes    | El Sistema       | Operacion normal |
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
-| quiero poder atender hasta 100 usuarios concurrentes, para cumplir con la demanda del negocio  | Esto debe ocurrir el 100% de las veces  |         |          |
+| Se generan satisfactoriamente los resultados de las calificaciones  | Se debe poder pasar de procesar 30 usuarios por minuto a 100 usuarios por minuto hasta por 60 minutos  |         |          |
+
+<br>
+
+| ID                                | ESC002                                        | Versión           | 1                   |
+| -------------  | ---------------  | ---------------  | ---------------  |
+| **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
+| Usuario    | Inicio de sesión    | El Sistema       | Operacion normal |
+| **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
+| El usuario ingresa al sistema satisfactoriamente.  | Se debe poder pasar de procesar 1000 usuarios por segundo a 10,000 usuarios por segundo hasta por 10 minutos  |         |          |
 
 <br>
 
@@ -59,23 +73,14 @@
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
 | Se generan satisfactoriamente los resultados de las calificaciones  | Se debe poder pasar de procesar 30 usuarios por minuto a 100 usuarios por minuto hasta por 60 minutos  |         |          |
 
-<br>
+## Latencia
 
-| ID                                | ESC006                                        | Versión           | 1                   |
+| ID                                | LAT001                                             | Versión           | 1                   |
 | -------------  | ---------------  | ---------------  | ---------------  |
 | **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
-| Responsable de pruebas de ABC    | cuando se programe un equipo para realizar pruebas en la nube,    | El Sistema       | dado que el sistema opera normalmente |
+| Candidato    | Responde correctamente a una pregunta    | El Sistema       | Operacion normal |
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
-| Se generan satisfactoriamente los resultados de las calificaciones  | Se debe poder pasar de procesar 30 usuarios por minuto a 100 usuarios por minuto hasta por 60 minutos  |         |          |
-
-<br>
-
-| ID                                | INT007                                             | Versión           | 1                   |
-| -------------  | ---------------  | ---------------  | ---------------  |
-| **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
-| Una Empresa    | cuando se registren perfiles y empleados    | El Sistema       | en operacion normal |
-| **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
-| quiero que la misma información esté disponible tanto en el portal web como la aplicación móvil para consultarla cuando se requiera  | Esto debe ocurrir el 100% de las veces  |         |          |
+| Se recalcula el nivel de dificultad de la siguiente pregunta correctamente.  | Debe ocurrir en menos 0.5 segundos  |         |          |
 
 <br>
 
