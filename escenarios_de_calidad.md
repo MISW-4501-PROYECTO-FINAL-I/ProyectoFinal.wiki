@@ -46,6 +46,8 @@ A continuación listamos los escenarios de calidad detallados por atributo de ca
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
 | El sistema debe reintentar obtener una respuesta correcta por lo menos 3 veces  | Esto debe suceder el 100% de las veces  |         |          |
 
+<br>
+
 ## Escalabilidad
 
 | ID                                | ESC001                                        | Versión           | 1                   |
@@ -73,6 +75,8 @@ A continuación listamos los escenarios de calidad detallados por atributo de ca
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
 | Se generan satisfactoriamente los resultados de las calificaciones  | Se debe poder pasar de procesar 30 usuarios por minuto a 100 usuarios por minuto hasta por 60 minutos  |         |          |
 
+<br>
+
 ## Latencia
 
 | ID                                | LAT001                                             | Versión           | 1                   |
@@ -84,113 +88,102 @@ A continuación listamos los escenarios de calidad detallados por atributo de ca
 
 <br>
 
-| ID                                | INT008                                             | Versión           | 1                   |
+| ID                                | LAT002                                             | Versión           | 1                   |
 | -------------  | ---------------  | ---------------  | ---------------  |
 | **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
-| Un Candidato  | cuando se registre un candidato    | El Sistema       | en operación normal |
+| Un Candidato  | Responde una pregunta    | Sistema       | Operación normal |
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
-| quiero que la información del candidato se replique de forma automática en los diferentes componentes del sistema de ABC  | Esto debe ocurrir el 100% de las veces  |         |          |
+| La pregunta se evalúa satisfactoriamente.  | Debe realizarse en menos de 0.3 segundos.  |         |          |
 
 <br>
 
-| ID                                | FAM009                                             | Versión           | 1                   |
+## Integridad
+
+| ID                                | INT001                                             | Versión           | 1                   |
 | -------------  | ---------------  | ---------------  | ---------------  |
 | **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
-| Como directora de selección y contratación    | cuando necesite agregar o modificar nuevos tipos de pruebas para nuevas tecnologías o versiones de productos    | El Sistema       | dado que el sistema opera normalmente |
+| Empresa   | Guardar información de registro de la empresa   | Sistema       | Operación normal |
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
-| quiero que el sistema sea fácil de modificar, asegurando un proceso ágil y eficiente, para mantener el sistema al día con los avances tecnológicos y las novedades del mercado laboral  | Estos cambios deberán realizarse en un plazo máximo de 1 hora  |         |          |
+| Los datos guardados corresponden a los digitados en el formulario de registro  | Debe suceder el 100% de las veces  |         |          |
 
 <br>
 
-| ID                                | FAM010                                             | Versión           | 1                   |
+| ID                                | INT002                                             | Versión           | 1                   |
 | -------------  | ---------------  | ---------------  | ---------------  |
 | **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
-| Como directora de selección y contratación   | cuando se requiera adicionar o cambiar nuevos algoritmos de analítica basados en aprendizaje de máquina e inteligencia artificial para la clasificación de los candidatos    | El Sistema       | dado que el sistema opera normalmente |
+| Empresa   | Guardar información de los recursos de un proyecto   | Sistema       | Operación normal |
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
-| quiero que el sistema sea fácil de modificar, para seleccionar a los candidatos más adecuados de manera eficiente y efectiva, además, asegurará que podamos mantenernos a la vanguardia en las prácticas de evaluación de candidatos  | Estos cambios deberán realizarse en un plazo máximo de 2 horas  |         |          |
+| Solo la empresa autorizada puede modificar su contenido  | Debe suceder el 100% de las veces  |         |          |
 
 <br>
 
-| ID                                | FAM011                                             | Versión           | 1                   |
+| ID                                | INT003                                             | Versión           | 1                   |
 | -------------  | ---------------  | ---------------  | ---------------  |
 | **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
-| Como directora de contratación    | cuando necesite trabajar con empresas sujetas a regulaciones laborales diferentes y gestionar múltiples monedas y tasas de cambio    | El Sistema       | dado que el sistema opera normalmente |
+| Candidato | Registrar las respuestas de las pruebas técnicas y psicológicas   | Sistema       | Operación normal |
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
-| quiero que el sistema permita configurar y ajustar las reglas contables y legales según los requisitos de su región, además de poder manejar las diferencias de moneda y tasas de cambio de manera eficiente, para garantizar una gestión precisa y transparente de nuestras operaciones, sin importar las diferencias en las regulaciones laborales y las divisas utilizadas  | Esto deberá ocurrir el 100% de las veces  |         |          |
+| Únicamente el motor calcula la calificación y guarda los resultados correctamente.  | Debe suceder el 100% de las veces  |         |          |
 
 <br>
 
-| ID                                | CON012                                             | Versión           | 1                   |
+## Modificabilidad
+
+| ID                                | FAM001                                             | Versión           | 1                   |
 | -------------  | ---------------  | ---------------  | ---------------  |
 | **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
-| Los Usuarios    | cuando se accedan a los datos como pruebas técnicas y psicológicas    | El Sistema       | en operación normal |
+| Desarrollador    | Adicionar o cambiar nuevos algoritmos de analítica basados en aprendizaje de máquina e inteligencia artificial para la clasificación de los candidatos    | Componente Clasificación de Candidatos       | Tiempo de desarrollo. |
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
-| quiero que solo puedan ser consultados por las personas autorizadas de ABC  | Esto debe ocurrir el 100% de las veces  |         |          |
+| Realizar modificación exitosamente  | Debe suceder en máximo 2 horas  |         |          |
 
 <br>
 
-| ID                                | CON013                                             | Versión           | 1                   |
+| ID                                | FAM002                                             | Versión           | 1                   |
 | -------------  | ---------------  | ---------------  | ---------------  |
 | **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
-| Administrador de pruebas   | cuando programe un equipo de trabajo para llevar a cabo una prueba   | El Sistema       | dado que el sistema opera normalmente |
+| Desarrollador   | Agregar o modificar nuevos tipos de pruebas para nuevas tecnologías o versiones de productos   | Componente de Pruebas Practicas       | Tiempo de desarrollo |
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
-| quiero que la creación automática de la infraestructura necesaria incluya la asignación precisa de permisos y depósitos de código, garantizando la confidencialidad de la información sensible para asegurar que los candidatos tengan acceso solo a los recursos necesarios y reducirá el riesgo de filtración de datos confidenciales, brindando un entorno seguro y controlado para las pruebas  | Esto deberá ocurrir el 100% de las veces  |         |          |
+| El tipo de prueba es implementada correctamente.  | Debe suceder en máximo 1 hora  |         |          |
 
 <br>
 
-| ID                                | USA014                                             | Versión           | 1                   |
+## Confidencialidad
+
+| ID                                | CON001                                             | Versión           | 1                   |
 | -------------  | ---------------  | ---------------  | ---------------  |
 | **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
-| Usuario de la herramienta   | cuando desee configurarla en un idioma de mi preferencia    | El Sistema       | dado que el sistema opera normalmente |
+| Candidato    | Modificar el resultado de una prueba técnica y psicológica    | Sistema       | Bajo Ataque |
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
-| quiero que el proceso de cambio de idioma sea sencillo e intuitivo, para que pueda utilizar la herramienta en el idioma con el que me siento más cómodo  | Esto deberá ocurrir el 100% de las veces  |         |          |
+| Se detecta el acceso no autorizado y se registra en un log de eventos  | Debe suceder en menos de 3 segundos.  |         |          |
 
 <br>
 
-| ID                                | USA015                                             | Versión           | 1                   |
+| ID                                | CON002                                             | Versión           | 1                   |
 | -------------  | ---------------  | ---------------  | ---------------  |
 | **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
-| Responsable de diseño de sistemas    | cuando esté diseñando el nuevo sistema de gestión de intermediación de recursos calificados en TI para ABC    | El Sistema       | dado que el sistema opera normalmente |
+| Administrador de pruebas   | Creación de una prueba y su infraestructura con permisos incorrectos   | Sistema       | Operación normal |
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
-| quiero garantizar que la experiencia del usuario evite la redigitación de información, para mejorar la consistencia y precisión de los registros, lo que a su vez mejorará la calidad general de la información  | Esto deberá ocurrir el 100% de las veces  |         |          |
+| Notificar al administrador de la prueba el error  | Debe suceder en menos de 10 minutos  |         |          |
 
 <br>
 
-| ID                                | CAL016                                             | Versión           | 1                   |
+| ID                                | CON003                                             | Versión           | 1                   |
 | -------------  | ---------------  | ---------------  | ---------------  |
 | **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
-| Analista de recursos técnicos    | cuando esté ingresando los detalles de un recurso técnico en el nuevo sistema    | El Sistema       | dado que el sistema se encuentra en operación normal |
+| Empresa    | Enviar información de los recursos de un proyecto    | Sistema       | Operación normal |
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
-| quiero que el sistema me ayude a describir de manera completa las habilidades y conocimientos en tecnología, así como las habilidades blandas, personalidad y conocimientos en idiomas de cada candidato, para asegurar que la información proporcionada sea más completa y específica, mejorando la calidad de los perfiles de los candidatos y facilitando la coincidencia con las oportunidades laborales adecuadas  | Esto deberá ocurrir el 100% de las veces  |         |          |
+| Solo la empresa autorizada puede ver su contenido  | Debe suceder el 100% de las veces  |         |          |
 
 <br>
 
-| ID                                | EFI017                                             | Versión           | 1                   |
+| ID                                | CON004                                             | Versión           | 1                   |
 | -------------  | ---------------  | ---------------  | ---------------  |
 | **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
-| Responsable de operaciones    | cuando esté gestionando el registro de horas, la generación de cuentas de cobro y los pagos a las personas;     | El Sistema       | dado que el sistema se encuentra en operación normal |
+| Empresa     | Consultar la información de los proyectos registrados    | Sistema       | Operación normal |
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
-| deseo que el sistema automatice estos procesos tanto como sea posible para que los procedimientos se realicen de manera rápida y eficiente, evitando demoras y errores en la facturación y los pagos  | el 100% de las veces  |         |          |
+| Solo la empresa autorizada puede visualizarlos.  | Debe suceder el 100% de las veces  |         |          |
 
 <br>
 
-| ID                                | EFI018                                             | Versión           | 1                   |
-| -------------  | ---------------  | ---------------  | ---------------  |
-| **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
-| Los Usuarios    | cuando se realice la calificación de una pregunta correcta    | El Sistema       | dado que el sistema opera normalmente |
-| **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
-| quiero que la siguiente pregunta tenga mayor dificultad, para poder evaluar mejor al aspirante, esto debe suceder en menos de 0.5 segundos  | el 100% de las veces  |         |          |
-
-<br>
-
-| ID                                | REN019                                             | Versión           | 1                   |
-| -------------  | ---------------  | ---------------  | ---------------  |
-| **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
-| Un candidato   | cuando se esté realizando la calificación de una prueba    | El Sistema       | dado que el sistema opera normalmente |
-| **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
-| quiero que se realice la evaluación de una pregunta en menos de 0.3 segundos  | el 100% de las veces  |         |          |
-
-<br>
 
 
 
