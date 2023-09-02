@@ -90,3 +90,12 @@ A continuación listamos los **ASR** significativos que guiaran la arquitectura 
 | El tipo de prueba es implementada correctamente.  | Debe suceder en máximo 1 hora  |         |          |
 
 <br>
+
+| ID                                | INT001                                             | Versión           | 1                   |
+| -------------  | ---------------  | ---------------  | ---------------  |
+| **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
+| Empresa   | Guardar información de registro de la empresa   | Sistema       | Operación normal |
+| **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
+| Los datos guardados corresponden a los digitados en el formulario de registro  | Debe suceder el 100% de las veces  |         |          |
+
+<br>
