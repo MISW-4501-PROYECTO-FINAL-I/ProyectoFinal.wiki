@@ -44,10 +44,3 @@
 * [video con evidencias](https://uniandes.voicethread.com/myvoice/thread/23508363)
 ### Plan de trabajo y tablero
 * [Board](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1)
-
-## Semana 4
-
-
-
-## Semana 5
-
