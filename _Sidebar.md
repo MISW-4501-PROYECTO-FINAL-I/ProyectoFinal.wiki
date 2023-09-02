@@ -29,10 +29,10 @@
 * [video con evidencias](https://uniandes.voicethread.com/myvoice/thread/23360629)
 
 ## Semana 3
-### Escenarios de calidad
-* [Escenarios de calidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Escenarios-de-Calidad)
+### Historia de arquitectura
+* [Historia de arquitectura](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Escenarios-de-Calidad)
 ### Documento con historias de usuario
-* [Historias de arquitectura detalladas](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Escenarios-de-Calidad-Detallados)
+* [Escenarios de calidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Escenarios-de-Calidad-Detallados)
 * [Priorización Escenarios de Calidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Priorizacion)
 * [Historias de usuario](https://proyecto-final-15.atlassian.net/jira/software/projects/MISOPY/boards/1/backlog)
 * [Velocidad del equipo](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Velocidad-del-equipo)
