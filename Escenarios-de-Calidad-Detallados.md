@@ -2,33 +2,33 @@
 | ID                                | DIS001                                             | Versión           | 1                   |
 | -------------  | ---------------  | ---------------  | ---------------  |
 | **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
-| Los Candidatos        | Cuando se estén procesando pruebas de aspirantes     | El Sistema       | dado que el sistema opera normalmente |
+| Motor de Emparejamiento        | Produce una respuesta erronea      | El Sistema       | Operación normal |
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
-| Quiero poder atender hasta 30 usuarios concurrentes, para cumplir con la demanda del negocio  | Esto debe ocurrir el 100% de las veces  |         |          |
+| El sistema detecta esta falla y notifica al administrador de ABC  | Esto debe ocurrir el 100% de las veces  |         |          |
 
 ***
 
 | ID                                | DIS002                                             | Versión           | 1                   |
 | -------------  | ---------------  | ---------------  | ---------------  |
 | **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
-| Los Usuarios    | cuando se realicen solicitudes desde los diferentes módulos    | El Sistema       | dado que el sistema opera normalmente |
+| Motor de Emparejamiento   | Produce una respuesta erronea     | El Sistema       | Operación normal |
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
-| Quiero que esté disponible  | el 100% de las veces  |         |          |
+| El sistema detecta esta falla y se envía a un log  | Esto debe ocurrir el 100% de las veces  |         |          |
   
 ***  
 | ID                                | DIS003                                             | Versión           | 1                   |
 | -------------  | ---------------  | ---------------  | ---------------  |
 | **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
-| Administrador del sistema    | Cuando se presenten actualizaciones programadas en el sistema de pruebas    | El Sistema       | dado que el sistema opera normalmente |
+| Motor de Emparejamiento    | Produce tres respuestas erróneas consecutivas    | El Sistema       | Operacion normal |
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
-| quiero realizarlas en horarios de menor actividad de usuarios y notificar anticipadamente a los usuarios sobre el mantenimiento planificado, para garantizar que el sistema siga cumpliendo con su disponibilidad 7x24x365  | Esto debe ocurrir el 100% de las veces  |         |          |
+| Se activa el componente alterno y se remueve el componente en falla.   | Esto debe ocurrir el 100% de las veces  |         |          |
 ***
 | ID                                | DIS004                                             | Versión           | 1                   |
 | -------------  | ---------------  | ---------------  | ---------------  |
 | **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
-| Una Empresa    | cuando ingreso al sistema    | El Sistema       | dado que el sistema opera normalmente |
+| Motor de Emparejamiento    | Produce una respuesta errónea    | El Sistema       | Operación normal |
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
-| quiero registrar mis grupos de trabajo para realizar el proceso de selección de aspirantes  | Esto debe suceder el 100% de las veces  |         |          |
+| El sistema enmascara el error y sigue funcionando con normalidad  | Esto debe suceder el 100% de las veces  |         |          |
 ***
 | ID                                | ESC005                                        | Versión           | 1                   |
 | -------------  | ---------------  | ---------------  | ---------------  |
