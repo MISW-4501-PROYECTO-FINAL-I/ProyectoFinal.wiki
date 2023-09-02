@@ -29,6 +29,7 @@
 ## Escenarios de calidad
 * [Escenarios de calidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/escenarios_de_calidad)
 * [Priorización de escenarios](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Priorizacion)
+* [ASR] https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/escenarios_de_calidad_asr
 * [Historia de arquitectura](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Escenarios-de-Calidad)
 
 ## Historias de usuario
