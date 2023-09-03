@@ -43,10 +43,10 @@ Detectar respuestas erróneas del componente Motor de Emparejamiento.
 |------------|---------------|
 | Lenguaje de programación | Python. Es un lenguaje que conoce el equipo. |
 | Plataforma de despliegue | 
-- AWS, Plataforma donde se despliegan los diferentes componentes. 
-- S.O linux, permite trabajar con herramientas optimizadas simulando ambientes operacionales reales. 
-- Docker, permite contenerizar las aplicaciones en unidades pequeñas para su ejecución.
-- Kubernetes, me permite generar un ambiente de ejecución controlado, aplicar tácticas de disponibilidad, y generar experimentos controlados de evaluación. |
+*  AWS, Plataforma donde se despliegan los diferentes componentes. 
+* S.O linux, permite trabajar con herramientas optimizadas simulando ambientes operacionales reales. 
+* Docker, permite contenerizar las aplicaciones en unidades pequeñas para su ejecución.
+* Kubernetes, me permite generar un ambiente de ejecución controlado, aplicar tácticas de disponibilidad, y generar experimentos controlados de evaluación. |
 |  |  |
 
 # Distribución de actividades por integrante
