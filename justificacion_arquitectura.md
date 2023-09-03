@@ -17,8 +17,16 @@ El estilo de microservicios permite tener independencia entre mis componentes (M
 #### Táctica 1: Votación
 Buscamos reducir el riesgo de errores o resultados incorrectos debido a fallas en una fuente de datos o algoritmo. Esto es esencial en un proceso de emparejamiento crítico para la selección de candidatos adecuados, representado en los componentes Validador y MotorEmparejamiento. El primero tiene la lógica de votación hacia el componente MotorEmparejamiento, este ultimo tiene la lógica de emparejamiento de candidatos con perfiles de empleo de las empresas, componente crítico para el sistema.  
 
+#### Táctica 2: Detectar los ataques
+Verificar la integridad de los mensajes que se envían a cada microservicio, el uso del HASH de sha256, en las propiedades del mensaje, para identificar que no ha cambiado y que se trata del mismo mensaje sin alteraciones y así determinar que los datos que se envían permitirán o no guardarse o actualizarse en la base de datos.
+
+#### Táctica 3: Resistir al ataque
+El uso del componente autenticación, me permite verificar que el actor(persona o sistema) es quien dice ser, donde se envía una palabra clave para que el la reenvié a la API Gateway de nuevo y este valide la solicitud, el uso del componente de autorización dentro de mi API Gateway, me permite dar accesos a los usuarios autenticados y obtener el token de seguridad de cada microservicio que solicite la petición.
+
 #### Táctica n: xxxx
 - argumentación y donde se ve reflejado
+
+
 ### Patrones: 
 #### Patrón 1: xxx
 - argumentación y donde se ve reflejado
