@@ -7,8 +7,8 @@ Detectar respuestas erróneas del componente Motor de Emparejamiento.
 
 - **Recursos requeridos:** AWS(Elastic BeanStalk), Python, Flask, Base de Datos(Postgres)
 
-- **Elementos de arquitectura involucrados:** ASR Disponibilidad DIS001 y DIS003.  Componente  validador, componente motor de emparejamiento, componente empresa o mejor componente web, conectores asociados. Estos elementos se encuentran en la vista funcional y de despliegue. El componente validador cuidara que el sistema retorne respuestas correctas..
-- **Esfuerzo estimado:** 12 horas-hombre
+- **Elementos de arquitectura involucrados:** ASR Disponibilidad DIS001 y DIS003.  Componentes Web, Validador, MotorEmparejamiento y conectores asociados. Estos elementos se encuentran en la vista funcional y de despliegue. El componente Validador busca identificar cuando el componente Motor emparejamiento falla mediante la táctica Votacion. 
+- **Esfuerzo estimado:** 12 horas/hombre
 
 <br>
 
