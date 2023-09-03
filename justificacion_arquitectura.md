@@ -40,7 +40,18 @@ Utilizaremos el patrón intermediario o Broker para la comunicación asincronica
 #### Patrón n: xxx
 - argumentación y donde se ve reflejado
 
+
 ## Vista: Despliegue
+
+#### Patrón 1: Escalabilidad Horizontal
+
+#### Patrón 2: Redundancia Activa
+
+#### Patrón 3: Replicación
+
+#### Patrón 4: Subcriptor-Publicador
+
+#### Estilo por Capas: (Front, backend, Datos)
 
 
 ## Vista: Información
