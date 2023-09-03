@@ -51,7 +51,12 @@ Detectar respuestas erróneas del componente Motor de Emparejamiento.
 # Distribución de actividades por integrante
 | Integrante| Tareas a realizar | Esfuerzo |
 |------------|---------------|-------------|
-|            |               |             |
+| Nelson Alonso Barreto Pastrana |               |    12h         |
+| David Castro González. |  | 12h |
+| Luis Padilla | | 12h |
+| Edinson Morales |  | 12h |
+
+Total: 60 horas
 
 
 
