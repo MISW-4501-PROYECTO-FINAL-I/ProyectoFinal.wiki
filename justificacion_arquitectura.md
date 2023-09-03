@@ -28,8 +28,9 @@ El uso del componente Autenticador me permite verificar que el actor(persona o s
 
 
 ### Patrones: 
-#### Patrón 1: xxx
-- argumentación y donde se ve reflejado
+#### Patrón 1: API Gateway
+Nos permite aislar la conexión directa del cliente a los microservicios de la aplicación, logrando tener un control de orquestación y asegurando políticas de seguridad de los componentes antes de enviar toda la transacción. En el diagrama el componente API Gateway cumple esta función, junto con los componentes internos Orquestador, Validador, Autenticador y Autorizador.
+
 #### Patrón n: xxx
 - argumentación y donde se ve reflejado
 
