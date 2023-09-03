@@ -30,7 +30,7 @@ La división de las funcionalidades en varios módulos cohesivos reduce el costo
 - argumentación y donde se ve reflejado
 
 #### Táctica 6: Restringir dependencias
-
+Queremos garantizar que la información que se desea modificar sea gestionada solo por los usuarios del sistema autorizados, antes siquiera de ejecutar la lógica de negocio que procesa la solicitud del usuario. Esto lo vemos reflejado en los compontes Pruebas, Empresas, Entrevistas y EvaluacionCandidatos, estos internamente tienen los componentes Token (Generar token, Validar token) y Validacion (validar hash que genera autorizador).
 
 - argumentación y donde se ve reflejado
 #### Táctica n: xxxx
