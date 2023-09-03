@@ -26,10 +26,7 @@ El uso del componente Autenticador me permite verificar que el actor(persona o s
 #### Táctica 4: Módulo dividido
 La división de las funcionalidades en varios módulos cohesivos reduce el costo promedio de los cambios futuros y facilita el entendimiento del problema, por ejemplo, separar en módulos las funcionalidades de adicionar o cambiar nuevos algoritmos de analítica de candidatos vs motor de búsqueda de candidatos. Esta división en módulos cohesivos lo vemos reflejado en MotorEmparejamiento y MotorBusqueda.
 
-#### Táctica 5: Redistribuir responsabilidades
-- argumentación y donde se ve reflejado
-
-#### Táctica 6: Restringir dependencias
+#### Táctica 5: Restringir dependencias
 Queremos garantizar que la información que se desea modificar sea gestionada solo por los usuarios del sistema autorizados, antes siquiera de ejecutar la lógica de negocio que procesa la solicitud del usuario. Esto lo vemos reflejado en los compontes Pruebas, Empresas, Entrevistas y EvaluacionCandidatos, estos internamente tienen los componentes Token (Generar token, Validar token) y Validacion (validar hash que genera autorizador).
 
 #### Táctica n: xxxx
