@@ -10,14 +10,12 @@ Detectar respuestas erróneas del componente Motor de Emparejamiento.
 - **Elementos de arquitectura involucrados:** ASR Disponibilidad DIS001 y DIS003.  Componentes Web, Validador, MotorEmparejamiento y conectores asociados. Estos elementos se encuentran en la vista funcional y de despliegue. El componente Validador busca identificar cuando el componente Motor emparejamiento falla mediante la táctica Votacion. 
 - **Esfuerzo estimado:** 12 horas/hombre
 
-<br>
-
 # Hipótesis de diseño
-## Punto de sensibilidad
+- **Punto de sensibilidad:** Agregar un componente validador entre el componente “Motor de Emparejamiento” y el componente “Empresa” detectara las respuestas erróneas producidas por la lógica del motor el 100% de las veces
 
-## Historia de arquitectura asociada
+- **Historia de arquitectura asociada:** ASR DIS001 y HA005 Motor de emparejamiento produce respuesta erronea
 
-## Nivel de incertidumbre
+- **Nivel de incertidumbre:** Medio-Bajo
 
 # Estilos de Arquitectura  asociados al experimento
 
