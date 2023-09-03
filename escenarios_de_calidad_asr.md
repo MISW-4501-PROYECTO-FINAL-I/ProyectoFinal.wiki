@@ -24,7 +24,7 @@ A continuación listamos los **ASR** significativos que guiaran la arquitectura 
 | **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
 | Motor de Emparejamiento    | Produce tres respuestas erróneas consecutivas    | El Sistema       | Operacion normal |
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
-| Se remueve el componente en falla.   | Esto debe ocurrir el 100% de las veces  |         |          |
+| Se detecta el componente en falla y se remueve satisfactoriamente.   | Esto debe ocurrir el 100% de las veces  |         |          |
 
 <br>
 
