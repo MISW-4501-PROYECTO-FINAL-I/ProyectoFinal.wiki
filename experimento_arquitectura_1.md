@@ -26,8 +26,8 @@
 
 # Listado de componentes involucrados en el experimento
 
-|------------|-------------------------------------|---------------------|
 | Componente | Propósito y comportamiento esperado | Tecnología Asociada |
+|------------|-------------------------------------|---------------------|
 |            |                                     |                     |
 
 
