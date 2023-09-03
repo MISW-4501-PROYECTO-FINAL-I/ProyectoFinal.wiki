@@ -5,18 +5,19 @@ A continuación hacemos un desglose de cada vista que planteamos con su respecti
 - Patrones 
 
 ## Vista: Funcional
+### Modelo
 - justificación del modelo seleccionado 
-Estilo: xxxx
+### Estilo: xxxx
 - argumentación del estilo y cómo se ve reflejado en el modelo
-Tácticas:
-Táctica 1: xxxx
+### Tácticas:
+#### Táctica 1: xxxx
 - argumentación y donde se ve reflejado
-Táctica n: xxxx
+#### Táctica n: xxxx
 - argumentación y donde se ve reflejado
-Patrones: 
-Patrón 1: xxx
+### Patrones: 
+#### Patrón 1: xxx
 - argumentación y donde se ve reflejado
-Patrón n: xxx
+#### Patrón n: xxx
 - argumentación y donde se ve reflejado
 
 ## Vista: Despliegue
