@@ -38,7 +38,9 @@ Detectar respuestas erróneas del componente Motor de Emparejamiento.
 |------------|-------------------------------------|---------------------|
 |            |                                     |                     |
 
-# Tecnología asociada con el experimento (Desarrollo, infraestructura, almacenamiento)
+# Tecnología asociada con el experimento
+Desarrollo, infraestructura, almacenamiento
+
 | Tecnología | Justificación |
 |------------|---------------|
 | Lenguaje de programación | Python. Es un lenguaje que conoce el equipo. |
