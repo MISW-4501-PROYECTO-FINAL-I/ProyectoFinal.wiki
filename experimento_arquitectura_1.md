@@ -24,9 +24,8 @@ El estilo que esta involucrado en el experimento es **Microservicio**, a su vez,
 - Escalabilidad: Cada microservicio es totalmente independiente 
 - Modificabilidad: La aplicación no se entiende como un todo empaquetado, sino en granularidad,  elevando la alta cohesión. Logrando responsabilidades únicas y así el cumplimiento del primer principio SOLID.
 ### **Desfavorece:**
-- a
-- b
-- c
+- Latencia: En una arquitectura de microservicios, las solicitudes a menudo deben viajar a través de la red para interactuar con diferentes microservicios. Esto puede introducir latencia en las comunicaciones, lo que puede afectar la velocidad de respuesta de la aplicación en comparación con una arquitectura monolítica donde las llamadas a funciones son locales.
+- Seguridad: La seguridad en una arquitectura de microservicios puede ser más compleja debido a la necesidad de gestionar la seguridad en varios puntos de acceso y comunicaciones entre microservicios. La gestión de permisos y la autenticación pueden requerir un enfoque más cuidadoso y una mayor atención.
 
 # Tácticas de Arquitectura asociadas al experimento
 - Detectar los ataques: <explicacion>
