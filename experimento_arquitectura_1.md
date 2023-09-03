@@ -1,14 +1,22 @@
 # Título del experimento
+Detectar respuestas erróneas del componente Motor de Emparejamiento.
 
 ## Propósito del experimento
+Determinar si la táctica Votación detecta el 100% de respuestas erróneas del componente Motor de Emparejamiento.
 
 ## Resultados esperados
+El porcentaje de respuestas erróneas detectadas por el componente Validador. Se espera que el componente detecte el 100% de respuestas erróneas.
 
 ## Recursos requeridos
+AWS(Elastic BeanStalk), Python, Flask, Base de Datos(Postgres)
 
 ## Elementos de arquitectura involucrados
 
 ## Esfuerzo estimado
+12 horas-hombre
+
+<br>
+
 
 # Hipótesis de diseño
 ## Punto de sensibilidad
