@@ -23,6 +23,16 @@ Verificar la integridad de los mensajes que se envían a cada microservicio, el 
 #### Táctica 3: Resistir al ataque
 El uso del componente Autenticador me permite verificar que el actor(persona o sistema) es quien dice ser, donde se envía una palabra clave para que el la reenvié a la API Gateway de nuevo y este valide la solicitud, el uso del componente de Autorizacion dentro de mi API Gateway me permite dar accesos a los usuarios autenticados y obtener el token de seguridad de cada microservicio que solicite la petición.
 
+#### Táctica 4: Módulo dividido
+- argumentación y donde se ve reflejado
+
+#### Táctica 5: Redistribuir responsabilidades
+- argumentación y donde se ve reflejado
+
+#### Táctica 6: Restringir dependencias
+
+
+- argumentación y donde se ve reflejado
 #### Táctica n: xxxx
 - argumentación y donde se ve reflejado
 
