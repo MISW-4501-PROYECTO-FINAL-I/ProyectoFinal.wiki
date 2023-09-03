@@ -20,9 +20,9 @@ Detectar respuestas erróneas del componente Motor de Emparejamiento.
 # Estilos de Arquitectura  asociados al experimento
 El estilo que esta involucrado en el experimento es **Microservicio**, a su vez, el experimento favorece y desfavorece atributos de calidad:
 ### **Favorece:**
-- a
-- b
-- c
+- Disponibilidad:  Puede aplicar varias tácticas de disponibilidad en este estilo de microservicios, por ejemplo, detección de fallas, votación, validador. 
+- Escalabilidad: Cada microservicio es totalmente independiente 
+- Modificabilidad: La aplicación no se entiende como un todo empaquetado, sino en granularidad,  elevando la alta cohesión.
 ### **Desfavorece:**
 - a
 - b
