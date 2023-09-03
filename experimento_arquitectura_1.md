@@ -22,7 +22,7 @@ El estilo que esta involucrado en el experimento es **Microservicio**, a su vez,
 ### **Favorece:**
 - Disponibilidad:  Puede aplicar varias tácticas de disponibilidad en este estilo de microservicios, por ejemplo, detección de fallas, votación, validador. 
 - Escalabilidad: Cada microservicio es totalmente independiente 
-- Modificabilidad: La aplicación no se entiende como un todo empaquetado, sino en granularidad,  elevando la alta cohesión.
+- Modificabilidad: La aplicación no se entiende como un todo empaquetado, sino en granularidad,  elevando la alta cohesión. Logrando responsabilidades únicas y así el cumplimiento del primer principio SOLID.
 ### **Desfavorece:**
 - a
 - b
