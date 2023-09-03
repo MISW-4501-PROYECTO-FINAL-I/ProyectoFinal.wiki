@@ -31,5 +31,21 @@
 |            |                                     |                     |
 
 
+# Listado de conectores  involucrados en el experimento
+
+| Conector | Comportamiento deseado en el experimento | Tecnología Asociada |
+|------------|-------------------------------------|---------------------|
+|            |                                     |                     |
+
+# Tecnología asociada con el experimento (Desarrollo, infraestructura, almacenamiento)
+| Tecnología | Justificación |
+|------------|---------------|
+|            |               |
+
+# Distribución de actividades por integrante
+| Integrante| Tareas a realizar | Esfuerzo |
+|------------|---------------|-------------|
+|            |               |             |
+
 
 
