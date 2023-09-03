@@ -29,13 +29,13 @@ La división de las funcionalidades en varios módulos cohesivos reduce el costo
 #### Táctica 5: Restringir dependencias
 Queremos garantizar que la información que se desea modificar sea gestionada solo por los usuarios del sistema autorizados, antes siquiera de ejecutar la lógica de negocio que procesa la solicitud del usuario. Esto lo vemos reflejado en los compontes Pruebas, Empresas, Entrevistas y EvaluacionCandidatos, estos internamente tienen los componentes Token (Generar token, Validar token) y Validacion (validar hash que genera autorizador).
 
-#### Táctica 6: Intermediario o Broker
-
-Utilizaremos el patrón intermediario o Broker para la comunicación asincronica con el componente de Pruebas. Esto desacoplara el componente Pruebas y le permitirá escalar con más facilidad, al tiempo que  mejora la disponibilidad del sistema y reduce la complejidad del desarrollo. El Broker es el responsable de coordinar la comunicación (reenviar solicitudes & transmitir resultados o excepciones) entre el componente Pruebas y los componentes que se quieran comunicar con el.
-
 ### Patrones: 
 #### Patrón 1: API Gateway
 Nos permite aislar la conexión directa del cliente a los microservicios de la aplicación, logrando tener un control de orquestación y asegurando políticas de seguridad de los componentes antes de enviar toda la transacción. En el diagrama el componente API Gateway cumple esta función, junto con los componentes internos Orquestador, Validador, Autenticador y Autorizador.
+
+#### Patrón 2: Intermediario o Broker
+
+Utilizaremos el patrón intermediario o Broker para la comunicación asincronica con el componente de Pruebas. Esto desacoplara el componente Pruebas y le permitirá escalar con más facilidad, al tiempo que  mejora la disponibilidad del sistema y reduce la complejidad del desarrollo. El Broker es el responsable de coordinar la comunicación (reenviar solicitudes & transmitir resultados o excepciones) entre el componente Pruebas y los componentes que se quieran comunicar con el.
 
 #### Patrón n: xxx
 - argumentación y donde se ve reflejado
