@@ -15,7 +15,7 @@ El estilo de microservicios permite tener independencia entre mis componentes (M
 
 ### Tácticas:
 #### Táctica 1: Votación
-Buscamos reducir el riesgo de errores o resultados incorrectos debido a fallas en una fuente de datos o algoritmo. Esto es esencial en un proceso de emparejamiento crítico para la selección de candidatos adecuados, representado en los componentes Validador que tiene la lógica de votación hacia el componente MotorEmparejamiento que tiene la lógica de emparejamiento de candidatos con perfiles de empleo de las empresas.  
+Buscamos reducir el riesgo de errores o resultados incorrectos debido a fallas en una fuente de datos o algoritmo. Esto es esencial en un proceso de emparejamiento crítico para la selección de candidatos adecuados, representado en los componentes Validador y MotorEmparejamiento. El primero tiene la lógica de votación hacia el componente MotorEmparejamiento, este ultimo tiene la lógica de emparejamiento de candidatos con perfiles de empleo de las empresas, componente crítico para el sistema.  
 
 #### Táctica n: xxxx
 - argumentación y donde se ve reflejado
