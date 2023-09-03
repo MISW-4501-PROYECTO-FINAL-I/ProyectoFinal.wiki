@@ -43,7 +43,10 @@ Detectar respuestas erróneas del componente Motor de Emparejamiento.
 |------------|---------------|
 | Lenguaje de programación | Python. Es un lenguaje que conoce el equipo. |
 | Plataforma de despliegue | - AWS, Plataforma donde se despliegan los diferentes componentes. <br> - S.O linux, permite trabajar con herramientas optimizadas simulando ambientes operacionales reales. <br> - Docker, permite contenerizar las aplicaciones en unidades pequeñas para su ejecución. <br> - Kubernetes, me permite generar un ambiente de ejecución controlado, aplicar tácticas de disponibilidad, y generar experimentos controlados de evaluación. |
-|  |  |
+| Bases de datos | PostgreSQL  |
+| Herramientas de análisis | Bash script, enviar peticiones y cada microservicio genera log para el análisis de las peticiones, python. |
+| Librerías | Flask-RESTful, marshmallow-sqlalchemy, Flask-SQLAlchemy, Flask.  |
+| Frameworks de desarrollo | Flask, para crear microservicios y ejecutarlos. |
 
 # Distribución de actividades por integrante
 | Integrante| Tareas a realizar | Esfuerzo |
