@@ -28,8 +28,9 @@ Detectar respuestas erróneas del componente Motor de Emparejamiento.
 
 | Componente | Propósito y comportamiento esperado | Tecnología Asociada |
 |------------|-------------------------------------|---------------------|
-|            |                                     |                     |
-
+| Web | Envía un perfil de habilidades al motor de emparejamiento con el propósito de obtener una lista de candidatos idóneos para un puesto en un proyecto. | Python, Flask, API Rest |
+| Validador  | Intercepta las respuestas del motor de búsqueda para detectar una respuesta errónea | Python, Flask, API Rest |
+| MotorEmparejamiento  | Busca en la base de datos de ABC Jobs y retorna los candidatos más apropiados para el perfil de habilidades recibido para que las empresas continúen con su proceso de selección | Python, Flask, API Rest |
 
 # Listado de conectores  involucrados en el experimento
 
