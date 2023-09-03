@@ -31,7 +31,7 @@ Queremos garantizar que la información que se desea modificar sea gestionada so
 
 #### Táctica 6: Intermediario o Broker
 
-Utilizaremos el patrón intermediario o Broker para la comunicación asincronica con el componente de Pruebas. Esto desacoplara el componente Pruebas y le permitirá escalar con más facilidad. El entre el componente Pruebas y los componentes que se quieran comunicar con el.
+Utilizaremos el patrón intermediario o Broker para la comunicación asincronica con el componente de Pruebas. Esto desacoplara el componente Pruebas y le permitirá escalar con más facilidad. El Broker es el responsable de coordinar la comunicación (reenviar solicitudes & transmitir resultados o excepciones) entre el componente Pruebas y los componentes que se quieran comunicar con el.
 
 ### Patrones: 
 #### Patrón 1: API Gateway
