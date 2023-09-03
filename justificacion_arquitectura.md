@@ -11,7 +11,7 @@ A continuación hacemos un desglose de cada vista que planteamos con su respecti
 Decidimos plantear el diagrama de componentes de la vista funcional, para entender la estructura funcional del sistema, identificar los roles y responsabilidades de los componentes y comprender cómo se comunican entre sí. El modelo nos da la posibilidad de pensar en la mejor manera de resolver escenarios de disponibilidad, escalabilidad y modificabilidad, que son los ASR seleccionados.
 
 ### Estilo: Microservicios
-El estilo de microservicios permite tener independencia entre mis componentes (MotorEmparejamiento, Pruebas, Entrevistas, PortalCandidato, PortalEmpresa), logrando responsabilidades únicas y así el cumplimiento del primer principio SOLID.
+El estilo de microservicios permite tener independencia entre mis componentes (MotorEmparejamiento, Pruebas, Entrevistas, CandidatoS, Empresas), logrando responsabilidades únicas y así el cumplimiento del primer principio SOLID.
 
 ### Tácticas:
 #### Táctica 1: Votación
