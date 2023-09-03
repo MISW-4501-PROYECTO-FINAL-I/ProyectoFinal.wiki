@@ -18,7 +18,7 @@ Detectar respuestas erróneas del componente Motor de Emparejamiento.
 - **Nivel de incertidumbre:** Medio-Bajo
 
 # Estilos de Arquitectura  asociados al experimento
-El estilo que esta involucrado en el experimento es **Microservicio**, a su vez, el experimento favorece y desfavorece atributos de calidad:
+El estilo que esta involucrado en el experimento es **Microservicio**. Este estilo favorece y desfavorece algunos atributos de calidad:
 ### **Favorece:**
 - Disponibilidad:  Puede aplicar varias tácticas de disponibilidad en este estilo de microservicios, por ejemplo, detección de fallas, votación, validador. 
 - Escalabilidad: Cada microservicio es totalmente independiente 
