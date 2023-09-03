@@ -44,3 +44,13 @@ Utilizaremos el patrón intermediario o Broker para la comunicación asincronica
 
 
 ## Vista: Información
+
+#### Patrón 1: Cohesión
+
+#### Patrón 2: Acoplamiento
+
+#### Patrón 3: Consistencia
+
+#### Patrón 4: Única Responsabilidad
+
+#### Patrón 5: Simplicidad
