@@ -6,7 +6,8 @@ A continuación hacemos un desglose de cada vista que planteamos con su respecti
 
 ## Vista: Funcional
 ### Modelo: Funcionnal
-- Diagrama de componentes: <url del diagrama> <br>
+- Diagrama de componentes: <url del diagrama> 
+
 Decidimos plantear el diagrama de componentes de la vista funcional, para entender la estructura funcional del sistema, identificar los roles y responsabilidades de los componentes y comprender cómo se comunican entre sí. El modelo nos da la posibilidad de pensar en la mejor manera de resolver escenarios de disponibilidad, escalabilidad y modificabilidad; que son los ASR seleccionados.
 
 ### Estilo: xxxx
