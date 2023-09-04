@@ -28,7 +28,8 @@ El estilo que esta involucrado en el experimento es **Microservicio**. Este esti
 - Seguridad: La seguridad en una arquitectura de microservicios puede ser más compleja debido a la necesidad de gestionar la seguridad en varios puntos de acceso y comunicaciones entre microservicios. La gestión de permisos y la autenticación pueden requerir un enfoque más cuidadoso y una mayor atención.
 
 # Tácticas de Arquitectura asociadas al experimento
-- Detectar los ataques: <explicacion>
+- Votación: Buscamos reducir el riesgo de errores o resultados incorrectos debido a fallas en una fuente de datos o algoritmo. Esto es esencial en un proceso de emparejamiento crítico para la selección de candidatos adecuados, representado en los componentes Validador y MotorEmparejamiento.
+- Módulo dividido: separar en módulos las funcionalidades de adicionar o cambiar nuevos algoritmos de analítica de emparejamiento de candidatos vs motor de búsqueda de candidatos. Esta división en módulos cohesivos lo vemos reflejado en MotorEmparejamiento y MotorBusqueda.
 
 # Listado de componentes involucrados en el experimento
 
