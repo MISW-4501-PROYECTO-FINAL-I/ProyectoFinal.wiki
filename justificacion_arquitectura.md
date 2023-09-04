@@ -70,21 +70,11 @@ Cada componente se encarga de una sola parte de la funcionalidad del software.
 **Fachada:** 
 Nos permite mediante un Api Gateway administrar el acceso a los microservicios del negocio.
 
-
-#### Patrón 1: Escalabilidad Horizontal
-
-#### Patrón 2: Redundancia Activa
-
-#### Patrón 3: Replicación
-
-#### Patrón 4: Subcriptor-Publicador
-Para el microservicio Pruebas se escogió el patrón Publicador/Suscriptor, es un tipo de comunicación asíncrono y escalable que separa los microservicios que producen mensajes de los servicios que los procesan. En este caso El microservicio Pruebas va a recibir mensajes que procesara y luego publicara su respuesta. Los mensajes que recibe incluyen la respuesta a una pregunta de un examen en ejecución, la solicitud de comenzar una prueba y otras. Los mensajes que publica incluyen la respuesta de cierto nivel de complejidad seleccionada, el resultado de un examen entre otras. 
-
-#### Estilo por Capas: (Front, backend, Datos)
-
+**Subcriptor-Publicador:**
+Para el microservicio Pruebas se escogió el patrón Publicador/Suscriptor, es un tipo de comunicación asíncrono y escalable que separa los microservicios que producen mensajes de los servicios que los procesan. En este caso El microservicio Pruebas va a recibir mensajes que procesara y luego publicara su respuesta. Los mensajes que recibe incluyen la respuesta a una pregunta de un examen en ejecución, la solicitud de comenzar una prueba y otras. Los mensajes que publica incluyen la respuesta de cierto nivel de complejidad seleccionada, el resultado de un examen entre otras.
 
 ## Vista: Información
-
+Estilo: N-Niveles
 #### Patrón 1: Cohesión
 
 #### Patrón 2: Acoplamiento
