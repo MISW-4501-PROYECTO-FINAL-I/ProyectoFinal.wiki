@@ -1,7 +1,7 @@
 # Evidencias
 
 - [Diagrama de información]()
-- [Diagrama de componentes]()
+- [Diagrama de componentes](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/diagrama_de_componentes)
 - [Diagrama de despliegue]()
 - [Justificación Arquitectura](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/justificacion_arquitectura)
 - [Diseño de experimento](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/experimento_arquitectura_1)
