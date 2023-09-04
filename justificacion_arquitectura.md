@@ -34,13 +34,14 @@ El estilo de microservicios permite tener independencia entre mis componentes (M
 ### Estilo: N-Niveles, Componente Conector y Asignación
 
 ### Tácticas:
+
 **Incremento de recursos:** 
 Buscamos incrementar la capacidad de procesamiento de la infraestructura cuando se requiera mediante el uso de hilos que nos permitan trabajar en paralelo, esta táctica es importante para favorecer el procesamiento de pruebas de aspirantes.
 
 **Reducir el tamaño de los módulos:** 
 Buscamos hacer componentes más pequeños con el fin de la modificar los componentes ya existentes, esto favorece el agregar o modificar pruebas y nuevos algoritmos.
  
-### Patrones:
+###Patrones:
 
 **Alta cohesión:** Buscamos que cada componente tenga una única responsabilidad para que un cambio en su lógica no afecte los demás componentes.
 
