@@ -58,20 +58,15 @@ Buscamos hacer componentes más pequeños con el fin de la modificar los compone
 
 ### Patrones
 
-**Alta cohesión:** 
-Buscamos que cada componente tenga una única responsabilidad para que un cambio en su lógica no afecte los demás componentes.
+**Alta cohesión:** Buscamos que cada componente tenga una única responsabilidad para que un cambio en su lógica no afecte los demás componentes.
 
-**Bajo acoplamiento:**  
-Mediante el uso del bróker buscamos tener comunicación asíncrona dentro del proceso esto ayuda a un bajo acoplamiento.
+**Bajo acoplamiento:** Mediante el uso del bróker buscamos tener comunicación asíncrona dentro del proceso esto ayuda a un bajo acoplamiento.
 
-**Única responsabilidad:** 
-Cada componente se encarga de una sola parte de la funcionalidad del software.
+**Única responsabilidad:** Cada componente se encarga de una sola parte de la funcionalidad del software.
 
-**Fachada:** 
-Nos permite mediante un Api Gateway administrar el acceso a los microservicios del negocio.
+**Fachada:** Nos permite mediante un Api Gateway administrar el acceso a los microservicios del negocio.
 
-**Subcriptor-Publicador:**
-Para el microservicio Pruebas se escogió el patrón Publicador/Suscriptor, es un tipo de comunicación asíncrono y escalable que separa los microservicios que producen mensajes de los servicios que los procesan. En este caso El microservicio Pruebas va a recibir mensajes que procesara y luego publicara su respuesta. Los mensajes que recibe incluyen la respuesta a una pregunta de un examen en ejecución, la solicitud de comenzar una prueba y otras. Los mensajes que publica incluyen la respuesta de cierto nivel de complejidad seleccionada, el resultado de un examen entre otras.
+**Subcriptor-Publicador:** Para el microservicio Pruebas se escogió el patrón Publicador/Suscriptor, es un tipo de comunicación asíncrono y escalable que separa los microservicios que producen mensajes de los servicios que los procesan. En este caso El microservicio Pruebas va a recibir mensajes que procesara y luego publicara su respuesta. Los mensajes que recibe incluyen la respuesta a una pregunta de un examen en ejecución, la solicitud de comenzar una prueba y otras. Los mensajes que publica incluyen la respuesta de cierto nivel de complejidad seleccionada, el resultado de un examen entre otras.
 
 ## Vista: Información
 Estilo: N-Niveles
