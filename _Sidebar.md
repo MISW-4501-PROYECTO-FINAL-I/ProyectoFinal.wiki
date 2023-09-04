@@ -23,7 +23,7 @@
 * [Visión de arquitectura](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Documento-arquitectura)
 * [Modelo de contexto](https://uniandes.sharepoint.com/:i:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%202/Contexto.jpg?csf=1&web=1&e=gNrdCA)
 * [Modelo de dominio](https://uniandes.sharepoint.com/:i:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%202/Dominio.jpeg?csf=1&web=1&e=68Yuxu)
-* [Modelo de componentes](https://uniandes.sharepoint.com/:i:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%202/Componentes.jpg?csf=1&web=1&e=BTIGgT)
+* [Modelo de componentes](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/diagrama_de_componentes)
 * [Modelo de despliegue](https://uniandes.sharepoint.com/:i:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%202/Despliegue.png?csf=1&web=1&e=qc7hoh)
 * [Justificación Arquitectura](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/justificacion_arquitectura)
 ## Escenarios de calidad
