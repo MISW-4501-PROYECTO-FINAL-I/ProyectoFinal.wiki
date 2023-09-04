@@ -5,8 +5,7 @@ A continuación hacemos un desglose de cada vista que planteamos con su respecti
 - Patrones 
 
 ## Vista: Funcional
-### Modelo: Funcional
-- [Modelo de componentes](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/vista_funcional) 
+[Modelo de componentes](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/vista_funcional) 
 
 Decidimos plantear el diagrama de componentes de la vista funcional, para entender la estructura funcional del sistema, identificar los roles y responsabilidades de los componentes y comprender cómo se comunican entre sí. El modelo nos da la posibilidad de pensar en la mejor manera de resolver escenarios de disponibilidad, escalabilidad y modificabilidad, que son los ASR seleccionados.
 
