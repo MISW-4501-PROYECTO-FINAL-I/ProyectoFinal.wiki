@@ -58,9 +58,6 @@ Buscamos hacer componentes más pequeños con el fin de la modificar los compone
 
 ### Estilo: N-Niveles
 
-### Tacticas: 
-
-
 ### Patrones:
 
 #### Patrón 1: Cohesión
