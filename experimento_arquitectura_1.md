@@ -13,7 +13,7 @@ Detectar respuestas erróneas del componente Motor de Emparejamiento.
 # Hipótesis de diseño
 - **Punto de sensibilidad:** Agregar un componente validador entre el componente “Motor de Emparejamiento” y el componente “Empresa” detectara las respuestas erróneas producidas por la lógica del motor el 100% de las veces
 
-- **Historia de arquitectura asociada:** ASR DIS001 y HA005 Motor de emparejamiento produce respuesta erronea
+- **Historia de arquitectura asociada:** HA005 (Motor de emparejamiento produce respuesta erronea)
 
 - **Nivel de incertidumbre:** Medio-Bajo
 
@@ -37,7 +37,8 @@ El estilo que esta involucrado en el experimento es **Microservicio**. Este esti
 |------------|-------------------------------------|---------------------|
 | Web | Envía un perfil de habilidades al motor de emparejamiento con el propósito de obtener una lista de candidatos idóneos para un puesto en un proyecto. | Python, Flask, API Rest |
 | Validador  | Intercepta las respuestas del motor de búsqueda para detectar una respuesta errónea | Python, Flask, API Rest |
-| MotorEmparejamiento  | Busca en la base de datos de ABC Jobs y retorna los candidatos más apropiados para el perfil de habilidades recibido para que las empresas continúen con su proceso de selección | Python, Flask, API Rest |
+| Microservicio MotorEmparejamiento  | Realiza una solicitud al microservicio Perfiles para que retorne los posibles candidatos y luego realiza una comparación para establecer cuáles candidatos son los más apropiados (umbral de compatabilidad) para el perfil de habilidades solcitado para que de esta manera las empresas continúen con su proceso de selección | Python, Flask, API Rest |
+| Microservicio Pefil| Retornar los candidatos que cumple con las habilidades |
 
 # Listado de conectores  involucrados en el experimento
 
