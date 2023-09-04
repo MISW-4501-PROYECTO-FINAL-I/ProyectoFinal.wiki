@@ -58,6 +58,19 @@ Componente conector y Asignación
 
 ### Patrones
 
+**Alta cohesión:** 
+Buscamos que cada componente tenga una única responsabilidad para que un cambio en su lógica no afecte los demás componentes.
+
+**Bajo acoplamiento:**  
+Mediante el uso del bróker buscamos tener comunicación asíncrona dentro del proceso esto ayuda a un bajo acoplamiento.
+
+**Única responsabilidad:** 
+Cada componente se encarga de una sola parte de la funcionalidad del software.
+
+**Fachada:** 
+Nos permite mediante un Api Gateway administrar el acceso a los microservicios del negocio.
+
+
 #### Patrón 1: Escalabilidad Horizontal
 
 #### Patrón 2: Redundancia Activa
