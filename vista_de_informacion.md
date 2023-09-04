@@ -1,5 +1,4 @@
 # Vista de Información
-[Abrir imagen](https://uniandes.sharepoint.com/:i:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%204/funcional.png?csf=1&web=1&e=oo1B1h)
+[Abrir imagen](https://uniandes.sharepoint.com/:i:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%204/Informacion.png?csf=1&web=1&e=oXapDP)
 
-![diagrama_componentes](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/ea1c775a-fe2d-4203-bcf4-512dbfe4b54b)
-
+![Informacion](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/2621e0af-45b2-42e6-a453-34c8697e32a9)
