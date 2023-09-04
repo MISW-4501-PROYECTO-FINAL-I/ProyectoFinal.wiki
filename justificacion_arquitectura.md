@@ -47,7 +47,7 @@ Utilizaremos el patrón intermediario o Broker para la comunicación asincronica
 N-Niveles
 
 ### Estilo: 
-Componente conector y asignación
+Componente conector y Asignación
 
 ### Tácticas
 **Incremento de recursos:** buscamos incrementar la capacidad de procesamiento de la infraestructura cuando se requiera mediante el uso de hilos que nos permitan trabajar en paralelo, esta táctica es importante para favorecer el procesamiento de pruebas de aspirantes.
@@ -56,6 +56,7 @@ Componente conector y asignación
  
 **Alta cohesión:** buscamos que cada componente tenga una única responsabilidad para que un cambio en su lógica no afecte los demás componentes
 
+### Patrones
 
 #### Patrón 1: Escalabilidad Horizontal
 
