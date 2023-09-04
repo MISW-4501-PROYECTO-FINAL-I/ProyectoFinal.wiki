@@ -63,12 +63,19 @@ Buscamos hacer componentes más pequeños con el fin de la modificar los compone
 
 ### Patrones:
 
-**Cohesión:**
+#### Patrón 1: Cohesión
+En un sistema altamente cohesionado, las funciones relacionadas se agrupan, lo que da lugar a diseños más sencillos y menos propensos a errores.
+Un sistema diseñado e implementado de forma coherente es mucho más fácil de construir, probar, operar y evolucionar que uno con muchas incoherencias accidentales.
 
-**Acoplamiento:**
+#### Patrón 2: Acoplamiento
+Los sistemas poco acoplados suelen ser más fáciles de construir, mantener y mejorar, pero pueden perder eficacia en comparación con un enfoque monolítico.
 
-**Consistencia:**
+#### Patrón 3: Consistencia
+Un sistema diseñado e implantado consistentemente es mucho más fácil de construir, probar, operar que uno con mucha inconsistencia accidental. 
 
-**Única Responsabilidad:**
+#### Patrón 4: Única Responsabilidad
+Una alta separación da lugar a un sistema más fácil de construir, mantener y mejorar, pero puede afectar negativamente al rendimiento y la escalabilidad en comparación con un enfoque monolítico.
 
-**Simplicidad:**
+#### Patrón 5: Simplicidad
+La complejidad hace que los sistemas sean difíciles y caros de construir, comprender, operar y evolucionar, pero un enfoque simplista puede no cumplir los requisitos de un sistema sofisticado.
+
