@@ -58,12 +58,16 @@ Buscamos hacer componentes más pequeños con el fin de la modificar los compone
 
 ### Estilo: N-Niveles
 
-#### Patrón 1: Cohesión
+### Tacticas: 
 
-#### Patrón 2: Acoplamiento
 
-#### Patrón 3: Consistencia
+###Patrones:
+**Cohesión:**
 
-#### Patrón 4: Única Responsabilidad
+**Acoplamiento:**
 
-#### Patrón 5: Simplicidad
+**Consistencia:**
+
+**Única Responsabilidad:**
+
+**Simplicidad:**
