@@ -1,5 +1,4 @@
 # Evidencias
-- [Modelo de dominio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/modelo_de_dominio)
 - [Vista de información](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/vista_de_informacion)
 - [Vista funcional](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/vista_funcional)
 - [Vista de despliegue](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/vista_de_despliegue)
