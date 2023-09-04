@@ -30,8 +30,7 @@ El estilo de microservicios permite tener independencia entre mis componentes (M
 **Intermediario o Broker: ** Utilizaremos el patrón intermediario o Broker para la comunicación asincronica con el componente de Pruebas. Esto desacoplara el componente Pruebas y le permitirá escalar con más facilidad, al tiempo que  mejora la disponibilidad del sistema y reduce la complejidad del desarrollo. El Broker es el responsable de coordinar la comunicación (reenviar solicitudes & transmitir resultados o excepciones) entre el componente Pruebas y los componentes que se quieran comunicar con el.
 
 ## Vista: Despliegue
-
-### Modelo despliegue
+[Modelo despliegue](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/vista_de_despliegue)
 
 ### Estilo: N-Niveles, Componente Conector y Asignación
 
