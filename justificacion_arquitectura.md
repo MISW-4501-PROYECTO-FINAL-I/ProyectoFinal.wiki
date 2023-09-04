@@ -43,6 +43,20 @@ Utilizaremos el patrón intermediario o Broker para la comunicación asincronica
 
 ## Vista: Despliegue
 
+### Modelo despliegue
+N-Niveles
+
+### Estilo: 
+Componente conector y asignación
+
+### Tácticas
+**Incremento de recursos:** buscamos incrementar la capacidad de procesamiento de la infraestructura cuando se requiera mediante el uso de hilos que nos permitan trabajar en paralelo, esta táctica es importante para favorecer el procesamiento de pruebas de aspirantes.
+
+**Reducir el tamaño de los módulos:** buscamos hacer componentes más pequeños con el fin de la modificar los componentes ya existentes, esto favorece el agregar o modificar pruebas y nuevos algoritmos.
+ 
+**Alta cohesión:** buscamos que cada componente tenga una única responsabilidad para que un cambio en su lógica no afecte los demás componentes
+
+
 #### Patrón 1: Escalabilidad Horizontal
 
 #### Patrón 2: Redundancia Activa
