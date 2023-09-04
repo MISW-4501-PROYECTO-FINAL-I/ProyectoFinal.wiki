@@ -44,7 +44,8 @@ El estilo que esta involucrado en el experimento es **Microservicio**. Este esti
 
 | Conector | Comportamiento deseado en el experimento | Tecnología Asociada |
 |------------|-------------------------------------|---------------------|
-|            |                                     |                     |
+| Conexión sincrona entre el componente Validador (API Gateway) y los 3 microservicios MotorEmparejamineto | Una vez el Validador realice la solicitud, debe esperar la respuesta antes de generar cualquier otra acción                                    | Python - Flask                    |
+| Conexión sincrona entre los 3 microservicios MotorEmparejamiento y el microservicio Perfiles| Una vez los microservicios MotorEmparejamiento realicen la solicitud al microservicio Perfiles, debe esperar la respuesta antes de generar cualquier otra acción | Python - Flask
 
 # Tecnología asociada con el experimento
 Desarrollo, infraestructura, almacenamiento
@@ -52,21 +53,21 @@ Desarrollo, infraestructura, almacenamiento
 | Tecnología | Justificación |
 |------------|---------------|
 | Lenguaje de programación | Python. Es un lenguaje que conoce el equipo. |
-| Plataforma de despliegue | - AWS, Plataforma donde se despliegan los diferentes componentes. <br> - S.O linux, permite trabajar con herramientas optimizadas simulando ambientes operacionales reales. <br> - Docker, permite contenerizar las aplicaciones en unidades pequeñas para su ejecución. <br> - Kubernetes, me permite generar un ambiente de ejecución controlado, aplicar tácticas de disponibilidad, y generar experimentos controlados de evaluación. |
+| Plataforma de despliegue | - AWS, Plataforma donde se despliegan los diferentes componentes. <br> - S.O linux, permite trabajar con herramientas optimizadas simulando ambientes operacionales reales. <br> - Docker, permite contenerizar las aplicaciones en unidades pequeñas para su ejecución. |
 | Bases de datos | PostgreSQL  |
-| Herramientas de análisis | Bash script, enviar peticiones y cada microservicio genera log para el análisis de las peticiones, python. |
+| Herramientas de análisis | Jmeter para realizar peticiones controladas, Python. |
 | Librerías | Flask-RESTful, marshmallow-sqlalchemy, Flask-SQLAlchemy, Flask.  |
 | Frameworks de desarrollo | Flask, para crear microservicios y ejecutarlos. |
 
 # Distribución de actividades por integrante
 | Integrante| Tareas a realizar | Esfuerzo |
 |------------|---------------|-------------|
-| Nelson Alonso Barreto Pastrana | - Creación del fake Web <br>- Preparación de los datos de entrada <br>- Documentación de los resultados|    12h         |
-| David Castro González. | - Creación del componente validador <br>- Preparación del componente en el ambiente <br>- Documentación de los resultados  | 12h |
-| Luis Padilla | - Creación de bash script para generar peticiones aleatorias <br>- Documentación de los resultados  | 12h |
-| Edinson Morales | - Alistamiento de evidencias. <br>- Análisis de resultados <br>- Documentación de los resultados  | 12h |
+| Nelson Alonso Barreto Pastrana | - Creación del fake Web (Postman) <br>- Preparación de los datos de entrada <br>- Documentación de los resultados|    4h         |
+| David Castro González. | - Creación del componente validador <br>- Preparación del componente en el ambiente <br>- Documentación de los resultados  | 4h |
+| Luis Padilla | - Creación de bash script para generar peticiones aleatorias <br>- Documentación de los resultados <br>- Creación microservicio Perfiles  | 4h |
+| Edinson Morales | - Alistamiento de evidencias. <br>- Análisis de resultados <br>- Documentación de los resultados  | 4h |
 
-Total: 60 horas
+Total: 16 horas
 
 
 
