@@ -44,10 +44,8 @@ Utilizaremos el patrón intermediario o Broker para la comunicación asincronica
 ## Vista: Despliegue
 
 ### Modelo despliegue
-N-Niveles
 
-### Estilo: 
-Componente conector y Asignación
+### Estilo: N-Niveles, Componente Conector y Asignación
 
 ### Tácticas
 **Incremento de recursos:** 
