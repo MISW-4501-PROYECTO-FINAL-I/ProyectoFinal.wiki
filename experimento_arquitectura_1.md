@@ -60,10 +60,10 @@ Desarrollo, infraestructura, almacenamiento
 # Distribución de actividades por integrante
 | Integrante| Tareas a realizar | Esfuerzo |
 |------------|---------------|-------------|
-| Nelson Alonso Barreto Pastrana | - Creación del fake Web <br>- Preparación de los datos de entrada|    12h         |
-| David Castro González. | - Creación del componente validador <br>- Preparación del componente en el ambiente  | 12h |
-| Luis Padilla | - Creación de bash script para generar peticiones aleatorias  | 12h |
-| Edinson Morales | - Alistamiento de evidencias. <br>- Análisis de resultados  | 12h |
+| Nelson Alonso Barreto Pastrana | - Creación del fake Web <br>- Preparación de los datos de entrada <br>- Documentacion de los resultados|    12h         |
+| David Castro González. | - Creación del componente validador <br>- Preparación del componente en el ambiente <br>- Documentacion de los resultados  | 12h |
+| Luis Padilla | - Creación de bash script para generar peticiones aleatorias <br>- Documentacion de los resultados  | 12h |
+| Edinson Morales | - Alistamiento de evidencias. <br>- Análisis de resultados <br>- Documentacion de los resultados  | 12h |
 
 Total: 60 horas
 
