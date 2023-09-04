@@ -61,7 +61,8 @@ Buscamos hacer componentes más pequeños con el fin de la modificar los compone
 ### Tacticas: 
 
 
-###Patrones:
+### Patrones:
+
 **Cohesión:**
 
 **Acoplamiento:**
