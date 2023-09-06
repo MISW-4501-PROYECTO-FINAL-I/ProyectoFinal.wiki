@@ -4,22 +4,22 @@
 Para la estimación de la capacidad se utilizó la estimación por puntos de historia de usuario. Dado el backlog de historias de usuario, el equipo seleccionó una historia de complejidad media, que incluye componentes de front y back. Luego se determinaron las tareas que se necesitan para completarla teniendo en cuenta la arquitectura y la definición de terminado, y se le asignó un valor de puntos de historia.
 
 ### Actividades para completar la historia de usuario Base
-La siguiente tabla muestra la historia de usuario seleccionada con el detalle de las actividades necesarias para completarla, lo que resulta en un total de 13 horas.
+La siguiente tabla muestra la historia de usuario seleccionada con el detalle de las actividades necesarias para completarla, lo que resulta en un total de 6.4 horas.
 
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/91017bc4-efd6-47d0-b07b-3f9edd59cea8)
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/eba93793-a6c2-4ae4-bb0e-2d97eeced863)
+
 
 
 ### Velocidad del equipo
 En la siguiente tabla de definen la cantidad de horas por semana, la cantidad de desarrolladores, así como de las tareas transversales del proyecto que se deben tener en cuenta
 
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/e2819391-3961-4795-a975-8decaa7bd2dc)
-
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/562cc6aa-254f-458e-8f40-132448ea1248)
 
 Para determinar la velocidad del equipo, se divide el total de horas asignadas en la semana entre las horas necesarias para completar la HU base divido lo puntos de historia de usuario de la HU base, así:
 
 **Velocidad del equipo** = (Horas_sprint)/(Horas_HUBase/PHU_HUBase)
 
-**velocidad del equipo** =  23.8/(13/3)  ≈ 5
+**velocidad del equipo** =  26.8/(6.4/3)  ≈ 12
 
 
 
