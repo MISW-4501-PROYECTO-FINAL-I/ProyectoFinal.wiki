@@ -10,5 +10,9 @@
 | Pruebas E2E frontend web | Cypress | Permite realizar pruebas end-to-end en diferentes navegadores |
 | Pruebas de rendimiento app móvil | Android Studio | Perfilar el rendimiento de aplicaciones Android |
 
-Como ambiente cloud se utilizará AWS. 
+Como ambiente cloud se utilizará AWS. Se utilizaran dos ambientes: staging y producción
 
+|**Ambiente**| **Descripción** |
+| --- | --- |
+|QA| Ambiente para realizar pruebas de carga y pruebas de estrés para identificar cuellos de botella y optimizar el rendimiento antes de lanzar cambios en producción.|
+|Producción| Ambiente donde operará la versión más reciente y estable de la aplicación|
