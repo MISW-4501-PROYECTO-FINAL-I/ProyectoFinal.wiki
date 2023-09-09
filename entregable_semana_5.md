@@ -10,8 +10,12 @@
 - [Plan de trabajo y tablero](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1)
 - [Showcase]()
 
-# Cambios
-Con respecto a la Rúbrica de Calificación de la semana 4, hicimos los siguientes cambios: 
+# Rectificación
+Teniendo en cuenta la Rúbrica de Calificación de la semana 4, hicimos los siguientes cambios: 
 - Se mejora la consistencia entre las vistas presentadas, especialmente entre el modelo de componentes y el modelo de despliegue.
 - Se quitan los componentes funcionales Orquestador, Autenticador y Autorizador del componente Api Gateway. 
 - Se remueve el componente Orquestador, su funcion la cumple el componente Api Gateway.
+- Agregamos el componente Usuarios que contiene a los componentes Autenticador y Autorizador
+- El componente Api Gateway es el encargado del descubrimiento de los microservicios, previamente se validan los permisos conectandose a los componentes Autenticador y Autorizador.
+- El MotorEmparejamiento no implementa al componente Validador, están separados.
+- Se actualizan los conectores involucrados y sus actores. 
