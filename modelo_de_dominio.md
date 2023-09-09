@@ -1,3 +1,4 @@
 # Modelo de Dominio
 
-![diagrama_componentes](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/1cd17a91-3132-4382-a481-9db20cbf1f76)
+![modelo_funcional](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/d4b0ce9d-313f-436f-afca-6b418ba92d6a)
+
