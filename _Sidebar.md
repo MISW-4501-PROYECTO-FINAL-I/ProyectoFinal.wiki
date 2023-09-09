@@ -24,7 +24,7 @@
 * [Modelo de contexto](https://uniandes.sharepoint.com/:i:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%202/Contexto.jpg?csf=1&web=1&e=gNrdCA)
 * [Modelo de dominio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/modelo_de_dominio)
 * [Vista de Informacion](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/vista_de_informacion)
-* [Modelo de componentes](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/vista_funcional)
+* [Vista Funcional](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/vista_funcional)
 * [Modelo de despliegue](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/vista_de_despliegue)
 * [Justificación Arquitectura](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/justificacion_arquitectura)
 ## Escenarios de calidad
