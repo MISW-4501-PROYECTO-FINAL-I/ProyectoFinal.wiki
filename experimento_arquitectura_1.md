@@ -38,7 +38,7 @@ El estilo que esta involucrado en el experimento es **Microservicio**. Este esti
 | Web | Envía un perfil de habilidades al motor de emparejamiento con el propósito de obtener una lista de candidatos idóneos para un puesto en un proyecto. | Python, Flask, API Rest |
 | Validador  | Intercepta las respuestas del motor de búsqueda para detectar una respuesta errónea | Python, Flask, API Rest |
 | Microservicio MotorEmparejamiento  | Realiza una solicitud al microservicio Perfiles para que retorne los posibles candidatos y luego realiza una comparación para establecer cuáles candidatos son los más apropiados (umbral de compatabilidad) para el perfil de habilidades solcitado para que de esta manera las empresas continúen con su proceso de selección | Python, Flask, API Rest |
-| Microservicio Pefil| Retornar los candidatos que cumple con las habilidades |
+| Microservicio Perfiles| Retornar los candidatos que cumple con las habilidades |
 
 # Listado de conectores  involucrados en el experimento
 
