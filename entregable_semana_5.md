@@ -1,6 +1,6 @@
 # Entregable Semana 5
 
-En general para la semana 5 nos enfocamos en corregir la documentación del proyecto de acuerdo a la retroalimentación de la semana 4. Agregamos detalle sobre los modelos de información, funcional y despliegue. Ademas, detallamos la estructura interna del Motor de Emparejamiento. 
+Para la semana 5 nos enfocamos en corregir la documentación del proyecto, acorde a la retroalimentación recibida en la semana 4. Agregamos detalle sobre los modelos de información, funcional y despliegue, además, detallamos la estructura interna de los componentes MotorEmparejamiento y Validador. 
 
 # Evidencias
 - [Vista de información](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/vista_de_informacion)
