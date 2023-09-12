@@ -44,4 +44,4 @@
 * [Frameworks y ambientes](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Frameworks-y-Ambientes)
 
 ## Recursos
-* [proyecto](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/resources)
+* [Recursos del proyecto](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/resources)
