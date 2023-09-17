@@ -43,3 +43,6 @@ Total: 16 horas
 5. Experiencia en experimentación de arquitectura. calificación 9
 
 Incertidumbre esta evaluada en 0,8/10, donde el 9,2 es la confiabilidad de desarrollar el experimento.
+
+# Arquitectura implementada en el experimento
+![modelo_experimento-funcional](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/12e11c27-f682-4bf2-abf9-f6d94a743ff9)
