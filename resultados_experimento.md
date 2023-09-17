@@ -30,6 +30,7 @@ Total: 16 horas
 - **Punto de sensibilidad:** Agregar un componente validador entre el componente “Motor de Emparejamiento” y el componente “Perfiles” detectara las respuestas erróneas producidas por la lógica del motor el 100% de las veces
 
 - **Historia de arquitectura asociada:** HA005 (Motor de emparejamiento produce respuesta erronea)
+**Como** Sistema, **cuando** se produce una respuesta errónea **quiero** El sistema detecta esta falla y notifica al administrador de ABC **para** que se apliquen los respectivas soluciones y **debe suceder** el 100% de las veces
 
 - **Nivel de incertidumbre:** Medio-Bajo
 - a
