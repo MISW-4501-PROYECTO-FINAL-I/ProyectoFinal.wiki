@@ -21,7 +21,7 @@
 |------------|---------------|-------------|
 | Nelson Alonso Barreto Pastrana | - Creación del componente Validador <br>- Creación de las pruebas con Postman. <br>- Preparacion pruebas JMeter. <br>- Documentación de los resultados|    20h         |
 | David Castro González. | - Preparación del repositorio y estructura del proyecto. <br>- Refactor del componente Motor de Emparejamiento. <br>- Apoyo al equipo. <br>- Documentación de los resultados.  | 4h |
-| Luis Padilla | - Creación del componente Motor de Emparejamiento. <br>- Documentación de los resultados <br>  | 6h |
+| Luis Padilla | - Creación del componente Motor de Emparejamiento.  | 6h |
 | Edinson Morales | - Creación microservicio Perfiles <br>- Preparación de los datos de entrada  <br>- Alistamiento de evidencias. <br>- Análisis de resultados <br>- Documentación de los resultados  | 20h |
 
 Total: 50 horas
