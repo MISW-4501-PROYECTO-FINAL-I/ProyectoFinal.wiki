@@ -36,11 +36,10 @@ Total: 16 horas
 - **Como** sistema, **cuando** se produce una respuesta errónea **quiero** detectar esta falla y notificar al administrador de ABC **para** que se apliquen las respectivas soluciones. Esto **debe suceder** el 100% de las veces
 
 **Nivel de incertidumbre:** Medio-Bajo
-- a
-- b
-- a
-- b
-- a
-- b
-- a
-- b
+1. Conocimiento en tácticas de arquitectura para detección de fallas. calificación 9
+2. Conocimiento de la tecnología, python,celery, flask. calificación 8
+3. Conocimiento de las herramientas de despliegue, Docker, Kubernetes. calificación 10
+4. Conocimiento de las herramientas de monitoreo, Jmeter. calificación 10
+5. Experiencia en experimentación de arquitectura. calificación 9
+
+Incertidumbre esta evaluada en 0,8/10, donde el 9,2 es la confiabilidad de desarrollar el experimento.
