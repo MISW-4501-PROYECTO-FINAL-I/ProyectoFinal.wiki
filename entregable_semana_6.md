@@ -6,7 +6,7 @@
 - [Resultados Experimento](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/resultados_experimento)
 - Avance en la ejecución de los experimentos que se realizaron para la
 validación de los ASR (15 puntos)
-
+- [Carga de datos](https://github.com/MISW-4501-PROYECTO-FINAL-I/experimento-carga-datos)
 • Avance del análisis de resultados y justificación de las decisiones de diseño frente a los ASR, indicando aquellas decisiones que merecen ser corregidas y/o revisadas. (15 puntos) 
 
 ### Avances del prototipo versión web/móvil (40 puntos)
