@@ -23,5 +23,4 @@ validación de los ASR (15 puntos)
 - [Plan de trabajo y tablero](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1/views/2)
 
 ### Video con evidencias (10 puntos)
-
-• Se entrega video con evidencias (10 puntos)
+[Showcase](https://uniandes.voicethread.com/share/24225482/)
