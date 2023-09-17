@@ -1,9 +1,12 @@
 # Resultados Experimento
 **Titulo del experimento:** 
 
-**Propósito del experimento:** 
+**Propósito del experimento:**
+ 
 **Resultados Obtenidos:** 
-**Esfuerzo total invertido:** Distribución de actividades por integrante – experimento 1​
+
+**Esfuerzo total invertido:** Distribución de actividades por integrante
+
 | Integrante| Tareas a realizar | Esfuerzo |
 |------------|---------------|-------------|
 | Nelson Alonso Barreto Pastrana | - Creación del fake Web (Postman) <br>- Preparación de los datos de entrada <br>- Documentación de los resultados|    4h         |
