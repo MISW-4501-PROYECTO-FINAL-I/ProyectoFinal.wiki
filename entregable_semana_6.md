@@ -17,8 +17,7 @@ validación de los ASR (15 puntos)
 ### Documento de arquitectura ajustado (10 Puntos)
 • Modelos de arquitectura y diseño ajustados conforme a los resultados de experimentación (10 puntos)
 
-### Plan de trabajo y tablero 
-- [Url tablero](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1/views/2)
+- [Plan de trabajo y tablero](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1/views/2)
 
 ### Video con evidencias (10 puntos)
 
