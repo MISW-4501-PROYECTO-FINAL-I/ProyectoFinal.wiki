@@ -19,12 +19,12 @@
 
 | Integrante| Tareas a realizar | Esfuerzo |
 |------------|---------------|-------------|
-| Nelson Alonso Barreto Pastrana | - Creación del fake Web (Postman) <br>- Preparación de los datos de entrada <br>- Documentación de los resultados|    4h         |
+| Nelson Alonso Barreto Pastrana | - Creación del fake Web (Postman) <br>- Preparación de los datos de entrada <br>- Documentación de los resultados|    20h         |
 | David Castro González. | - Creación del componente validador <br>- Preparación del componente en el ambiente <br>- Documentación de los resultados  | 4h |
-| Luis Padilla | - Creación de bash script para generar peticiones aleatorias <br>- Documentación de los resultados <br>- Creación microservicio Perfiles  | 4h |
-| Edinson Morales | - Alistamiento de evidencias. <br>- Análisis de resultados <br>- Documentación de los resultados  | 4h |
+| Luis Padilla | - Creación de bash script para generar peticiones aleatorias <br>- Documentación de los resultados <br>- Creación microservicio Perfiles  | 6h |
+| Edinson Morales | - Alistamiento de evidencias. <br>- Análisis de resultados <br>- Documentación de los resultados  | 20h |
 
-Total: 16 horas
+Total: 50 horas
 
 # Hipótesis de diseño
 **Punto de sensibilidad:** Se busca que el componente Validador detecte las respuestas erróneas producidas por la lógica del motor el 100% de las veces. Este segundo componente se comunica con el componente “Perfiles”, encargado de la consulta de los candidatos en la base de datos con las coincidencias. A medida que crece la base de clientes el Motor de Emparejamiento puede fallar y el Validador debe garantizar que esto no ocurra.  
