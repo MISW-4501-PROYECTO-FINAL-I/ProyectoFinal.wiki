@@ -3,7 +3,7 @@
 ## Ejecución de los experimentos de arquitectura
 
 ### Avance de la ejecución de los experimentos de arquitectura sobre validación de ASR (30 puntos)
-
+- [Resultados Experimento](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/resultados_experimento)
 • Avance en la ejecución de los experimentos que se realizaron para la
 validación de los ASR (15 puntos)
 
