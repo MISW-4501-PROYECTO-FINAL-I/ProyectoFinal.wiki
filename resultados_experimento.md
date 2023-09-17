@@ -19,7 +19,7 @@
 
 | Integrante| Tareas a realizar | Esfuerzo |
 |------------|---------------|-------------|
-| Nelson Alonso Barreto Pastrana | - Creación del componente Validador <br>- Creación del fake Web (Postman). <br>- Preparacion pruebas JMeter. <br>- Documentación de los resultados|    20h         |
+| Nelson Alonso Barreto Pastrana | - Creación del componente Validador <br>- Creación de las pruebas con Postman. <br>- Preparacion pruebas JMeter. <br>- Documentación de los resultados|    20h         |
 | David Castro González. | - Preparación del componente en el ambiente <br>- Documentación de los resultados  | 4h |
 | Luis Padilla | - Creación de bash script para generar peticiones aleatorias <br>- Documentación de los resultados <br>  | 6h |
 | Edinson Morales | - Creación microservicio Perfiles <br>- Preparación de los datos de entrada  <br>- Alistamiento de evidencias. <br>- Análisis de resultados <br>- Documentación de los resultados  | 20h |
