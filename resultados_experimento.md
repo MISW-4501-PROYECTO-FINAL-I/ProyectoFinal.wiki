@@ -1,10 +1,20 @@
 # Resultados Experimento
-**Titulo del experimento:** 
+**Titulo del experimento:** Detectar respuestas erróneas del componente Motor de Emparejamiento.
 
-**Propósito del experimento:**
+**Propósito del experimento:** Determinar si la táctica Votación detecta el 100% de respuestas erróneas del componente Motor de Emparejamiento.
  
 **Resultados Obtenidos:** 
-
+- 1. 
+- 2. 
+- 3. 
+- 4. 
+- 5. 
+- 6. 
+- 7. 
+- 8. 
+- 9. 
+- 10.
+ 
 **Esfuerzo total invertido:** Distribución de actividades por integrante
 
 | Integrante| Tareas a realizar | Esfuerzo |
