@@ -25,4 +25,10 @@
 | Edinson Morales | - Alistamiento de evidencias. <br>- Análisis de resultados <br>- Documentación de los resultados  | 4h |
 
 Total: 16 horas
- 
+
+# Hipótesis de diseño
+- **Punto de sensibilidad:** Agregar un componente validador entre el componente “Motor de Emparejamiento” y el componente “Perfiles” detectara las respuestas erróneas producidas por la lógica del motor el 100% de las veces
+
+- **Historia de arquitectura asociada:** HA005 (Motor de emparejamiento produce respuesta erronea)
+
+- **Nivel de incertidumbre:** Medio-Bajo
