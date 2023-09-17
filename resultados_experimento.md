@@ -32,3 +32,11 @@ Total: 16 horas
 - **Historia de arquitectura asociada:** HA005 (Motor de emparejamiento produce respuesta erronea)
 
 - **Nivel de incertidumbre:** Medio-Bajo
+- a
+- b
+- a
+- b
+- a
+- b
+- a
+- b
