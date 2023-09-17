@@ -13,7 +13,8 @@
 - 7. 
 - 8. 
 - 9. 
-- Se detecto que el Motor de Emparejamiento al hacer una petición al microservicio Perfiles, que consulta la información a la base de datos, el tiempo de respuesta es lento y puede derivar en errores hacia el Validador. Si hay un alto trafico de usuarios candidatos del sistema la respuesta que se obtiene en validador, de los tres componentes Motor de Emparejamiento sera distinto, esto es, habrá una inconsistencia eventual.  
+- Se detecto que el Motor de Emparejamiento al hacer una petición al microservicio Perfiles, que consulta la información a la base de datos, el tiempo de respuesta es lento y puede derivar en errores hacia el Validador. Si hay un alto trafico de usuarios candidatos del sistema la respuesta que se obtiene en validador, de los tres componentes Motor de Emparejamiento sera distinto, esto es, habrá una inconsistencia eventual.
+- Teniendo en cuenta el punto anterior, una forma de solucionar el problema es incluir un componente de Cache entre el Motor de Emparejamiento y Perfiles, así la probabilidad de falla se reduciría al tener un conjunto de datos consistentes en un tiempo determinado.   
  
 **Esfuerzo total invertido:** Distribución de actividades por integrante
 
