@@ -12,10 +12,6 @@
 - [Repositorio componente Móvil](https://github.com/MISW-4501-PROYECTO-FINAL-I/ABC-Jobs-Movil)
 - [Video Demostración Funcional](https://github.com/MISW-4501-PROYECTO-FINAL-I/ABC-Jobs-Movil)
 
-• Avance de la versión web que incluye navegación a la funcionalidad definida (15 puntos)
-• Avance de la versión móvil que incluye navegación sobre la funcionalidad definida (15 puntos)
-• Implementación de condiciones de usabilidad (Accesibilidad, Localización, Internacionalización) (10 puntos)
-
 ### Documento de arquitectura ajustado (10 Puntos)
 - [Vista de información](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/vista_de_informacion)
 - [Vista funcional](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/vista_funcional)
