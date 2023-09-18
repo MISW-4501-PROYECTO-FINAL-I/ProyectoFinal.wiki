@@ -10,7 +10,7 @@
 ### Avances del prototipo versión web/móvil
 - [Repositorio componente Web](https://github.com/MISW-4501-PROYECTO-FINAL-I/ABC-Jobs-Web)
 - [Repositorio componente Móvil](https://github.com/MISW-4501-PROYECTO-FINAL-I/ABC-Jobs-Movil)
-- [Video Demostración Funcional](https://github.com/MISW-4501-PROYECTO-FINAL-I/ABC-Jobs-Movil)
+- [Video Demostración Funcional](https://uniandes.sharepoint.com/:v:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%206/video_demostracion_funcional.mp4?csf=1&web=1&e=pjWT7c)
 
 ### Documento de arquitectura ajustado
 - [Vista de información](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/vista_de_informacion)
