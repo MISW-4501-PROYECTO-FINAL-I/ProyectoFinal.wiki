@@ -1,7 +1,8 @@
 # Vista Funcional
 ## Modelo de Componentes
 
-[Abrir imagen](https://uniandes.sharepoint.com/:i:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%205/modelo_funcional.png?csf=1&web=1&e=gQLbUh)
+[Abrir imagen](https://uniandes.sharepoint.com/:i:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%206/modelo_funcional.drawio.png?csf=1&web=1&e=H1BBMS)
 
-![modelo_funcional](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/054d6028-6c99-4a18-b127-215cd96882c2)
+![modelo_funcional drawio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/66c76a95-a1b2-4686-a07c-6d21e7350c29)
+
 
