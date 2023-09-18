@@ -2,8 +2,10 @@
 **Titulo del experimento:** Detectar respuestas erróneas del componente Motor de Emparejamiento.
 
 **Propósito del experimento:** Determinar si la táctica Votación detecta el 100% de respuestas erróneas del componente Motor de Emparejamiento.
- 
 
+## Disposición de la arquitectura implementada en el experimento
+
+![modelo_experimento-Funcional drawio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/be06a39e-8331-4605-9566-c97092a05a3a)
 # Configuración del ambiente de pruebas
 
 ### Escenarios de pruebas
@@ -86,6 +88,5 @@ Total: 52 horas
 
 Incertidumbre esta evaluada en 0,8/10, donde el 9,2 es la confiabilidad de desarrollar el experimento.
 
-# Arquitectura implementada en el experimento
-![modelo_experimento-Funcional drawio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/be06a39e-8331-4605-9566-c97092a05a3a)
+
 
