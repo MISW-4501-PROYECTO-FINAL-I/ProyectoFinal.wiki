@@ -4,7 +4,7 @@
 
 ### Avance de la ejecución de los experimentos de arquitectura sobre validación de ASR (30 puntos)
 - [Resultados Experimento](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/resultados_experimento)
-- [Video Ejecución Experimentos](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/resultados_experimento)
+- [Video Ejecución Experimentos](https://uniandes.sharepoint.com/:v:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%206/video%20ejecucion%20experimentos.mp4?csf=1&web=1&e=vlgM0U)
 - Avance en la ejecución de los experimentos que se realizaron para la
 validación de los ASR (15 puntos)
 - [Carga de datos](https://github.com/MISW-4501-PROYECTO-FINAL-I/experimento-carga-datos)
