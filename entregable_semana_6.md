@@ -12,6 +12,7 @@ validación de los ASR (15 puntos)
 ### Avances del prototipo versión web/móvil (40 puntos)
 - [Repositorio componente Web](https://github.com/MISW-4501-PROYECTO-FINAL-I/ABC-Jobs-Web)
 - [Repositorio componente Móvil](https://github.com/MISW-4501-PROYECTO-FINAL-I/ABC-Jobs-Movil)
+- [Video Demostración Funcional](https://github.com/MISW-4501-PROYECTO-FINAL-I/ABC-Jobs-Movil)
 
 • Avance de la versión web que incluye navegación a la funcionalidad definida (15 puntos)
 • Avance de la versión móvil que incluye navegación sobre la funcionalidad definida (15 puntos)
