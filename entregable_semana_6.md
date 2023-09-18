@@ -20,4 +20,4 @@
 - [Plan de trabajo y tablero](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1/views/2)
 
 ### Video con evidencias
-[Showcase](https://uniandes.voicethread.com/share/24225482/)
+[Showcase](https://uniandes.voicethread.com/share/24372654/)
