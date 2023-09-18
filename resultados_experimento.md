@@ -28,12 +28,38 @@ A continuación se muestra la evidencia de los 3 microservicos funcionando indiv
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/cf2b1a19-8b45-400f-be14-dce0a16f1947)
 
+### Configuración JMeter
+
+Para los 3 escenarios se configuró JMeter para enviar una petición por segundo 
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/6968962a-5c45-4a6f-b17d-00b3153515b5)
+
+Carga útil de la petición: es un objeto que contiene 3 listas con id's de las habidades requeridas. 
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/9937fe7d-7d38-4714-b220-a3985055a968)
+
+
 # Resultados Obtenidos
+
+Respuesta con las lista de candidatos. Esto sucede si 2 o más instancias del microservicios tiene una respuesta identica. 
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/1a7a2120-afa6-4bed-9a69-3da398d2e282)
+
+En caso de que las respuesta de las instancias de los microservicios motor-emparajamiento sea distinta, se responde con el mensaje que aparece en la imagen
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/a81ea4a7-d52d-4295-85b7-cb141bd138ec)
+
+Igualmente, el microservicio Validador guarda en un log los registros de las valoraciones de acuerdo con las respuestas de las instancias de los microservicios motor-emparajemiento. La evidencia consiste en capturar la fehca y hora, la instancia o instancias que fallaron.
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/572b6c5b-7c08-4b87-8a9a-689116f73751)
+
+## Ánalisis de Resultados
+
 - En este experimento se logró demostrar que la táctica propuesta para la detención de fallas donde el componente validador evalúa las tres respuestas del componente Motor de Emparejamiento y detecta si alguno entregó una respuesta diferente, logrando detectar el 100% de respuestas erroneas, cumpliendo así la métrica de nuestra historia de arquitectura.
 - Detectamos que los resultados del componente Validador, sean de fallo o de éxito, es conveniente tenerlos monitorizados con herramientas como Prometheus y Grafana, para una alerta temprana si llegase a ocurrir un fallo o simplemente prevenirlo. 
 - Se evidenció que el Motor de Emparejamiento al realizar una petición al microservicio Perfiles, que consulta la información a la base de datos, el tiempo de respuesta es lento y puede derivar en errores hacia el Validador. Si hay un alto tráfico de usuarios candidatos del sistema la respuesta que se obtiene en validador, de los tres componentes Motor de Emparejamiento será distinto, y por tanto, habrá una inconsistencia eventual.
 - Teniendo en cuenta el punto anterior, una forma de solucionar el problema es incluir un componente de Cache entre el Motor de Emparejamiento y Perfiles, así la probabilidad de falla se reduciría al tener un conjunto de datos consistentes en un tiempo determinado.
- 
+
 **Esfuerzo total invertido:** Distribución de actividades por integrante
 
 | Integrante| Tareas a realizar | Esfuerzo |
@@ -62,5 +88,3 @@ Incertidumbre esta evaluada en 0,8/10, donde el 9,2 es la confiabilidad de desar
 
 # Arquitectura implementada en el experimento
 ![modelo_experimento-funcional](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/12e11c27-f682-4bf2-abf9-f6d94a743ff9)
-
-# Análisis de los resultados obtenidos
