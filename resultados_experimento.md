@@ -3,7 +3,32 @@
 
 **Propósito del experimento:** Determinar si la táctica Votación detecta el 100% de respuestas erróneas del componente Motor de Emparejamiento.
  
-**Resultados Obtenidos:** 
+
+# Configuración del ambiente de pruebas
+
+### Escenarios de pruebas
+
+* Escenario 1: Todas las instancias de motor de emparejamiento retornan la misma respuesta.
+* Escenario 2: Una de las instancias del Motor de emparejamiento retorna una respuesta diferentes a los otras dos instancias.
+* Escenario 3: Todos las instancias del Motor de emparejamiento retornan respuestas difrentes
+
+### Microservicios 
+
+Se construyeron los 3 microservicios usando Flask/Python y se desplegaron en contenedores para facilitar las pruebas. 
+
+| Microservico           | puerto | Descripción |
+|------------------------|--------|-------------|
+| motor-emparejamiento-1 | 5001   | Realiza un procesamiento de una lista de canditos y retorna una lista filtrada que cumplen mejor con el perfil solicitadode acuerdo a una puntuación por cada hábilidad             |
+| motor-emparejamiento-2 | 5002   | Realiza un procesamiento de una lista de canditos y retorna una lista filtrada que cumplen mejor con el perfil solicitado de acuerdo a una puntuación por cada hábilidad         | 
+| motor-emparejamiento-3 | 5003   | Realiza un procesamiento de una lista de canditos y retorna una lista filtrada que cumplen mejor con el perfil solicitado de acuerdo a una puntuación por cada hábilidad           | 
+| perfiles               | 5004   | Retorna una lista de candidatos que cumple con los criterios de busqueda           | 
+| validador              | 5005   | Compara el resultado de las tres instancias del motor de emparejamiento y evalua si hay diferencias para determinar si alguno se encuentra en falla. El cirtierio de decisión debe ser igual o mayor al 66%, es decir que 2 o más respuestas son identicas. En caso contrario responde con el mensaje: "_En este momento no es posible realizar la búsqueda candidatos solicitada, vuelva a intentarlo._" |           
+
+A continuación se muestra la evidencia de los 3 microservicos funcionando individualmente. 
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/cf2b1a19-8b45-400f-be14-dce0a16f1947)
+
+# Resultados Obtenidos
 - En este experimento se logró demostrar que la táctica propuesta para la detención de fallas donde el componente validador evalúa las tres respuestas del componente Motor de Emparejamiento y detecta si alguno entregó una respuesta diferente, logrando detectar el 100% de respuestas erroneas, cumpliendo así la métrica de nuestra historia de arquitectura.
 - Detectamos que los resultados del componente Validador, sean de fallo o de éxito, es conveniente tenerlos monitorizados con herramientas como Prometheus y Grafana, para una alerta temprana si llegase a ocurrir un fallo o simplemente prevenirlo. 
 - Se evidenció que el Motor de Emparejamiento al realizar una petición al microservicio Perfiles, que consulta la información a la base de datos, el tiempo de respuesta es lento y puede derivar en errores hacia el Validador. Si hay un alto tráfico de usuarios candidatos del sistema la respuesta que se obtiene en validador, de los tres componentes Motor de Emparejamiento será distinto, y por tanto, habrá una inconsistencia eventual.
