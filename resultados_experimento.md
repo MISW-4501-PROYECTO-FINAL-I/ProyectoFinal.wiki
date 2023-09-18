@@ -87,4 +87,5 @@ Total: 52 horas
 Incertidumbre esta evaluada en 0,8/10, donde el 9,2 es la confiabilidad de desarrollar el experimento.
 
 # Arquitectura implementada en el experimento
-![modelo_experimento-funcional](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/12e11c27-f682-4bf2-abf9-f6d94a743ff9)
+![modelo_experimento-Funcional drawio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/be06a39e-8331-4605-9566-c97092a05a3a)
+
