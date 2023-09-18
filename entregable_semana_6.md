@@ -19,8 +19,9 @@ validación de los ASR (15 puntos)
 • Implementación de condiciones de usabilidad (Accesibilidad, Localización, Internacionalización) (10 puntos)
 
 ### Documento de arquitectura ajustado (10 Puntos)
-• Modelos de arquitectura y diseño ajustados conforme a los resultados de experimentación (10 puntos)
-
+- [Vista de información](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/vista_de_informacion)
+- [Vista funcional](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/vista_funcional)
+- [Vista de despliegue](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/vista_de_despliegue)
 - [Plan de trabajo y tablero](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1/views/2)
 
 ### Video con evidencias (10 puntos)
