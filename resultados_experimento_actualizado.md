@@ -59,6 +59,8 @@ Tiempo de respuesta con Redis, 31 milisegundos
 - Híbrido con consulta a base de datos y el cache, aleatoriamente.
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/cdc0994b-b082-4999-a6eb-eba3ce1871a7)
 
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/7b2a0583-1bfb-4b3a-b122-39162462f8c0)
+
 - Implementación enfocada en cache
 
 ## Análisis de Resultados
