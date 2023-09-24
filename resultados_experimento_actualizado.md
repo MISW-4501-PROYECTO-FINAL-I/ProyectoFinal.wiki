@@ -69,18 +69,16 @@ Igualmente, el microservicio Validador guarda en un log los registros de las val
 ## Análisis de Resultados
 
 - En este experimento se logró demostrar que la táctica propuesta para la detención de fallas donde el componente validador evalúa las tres respuestas del componente Motor de Emparejamiento y detecta si alguno entregó una respuesta diferente, logrando detectar el 100% de respuestas erróneas, cumpliendo así la métrica de nuestra historia de arquitectura.
-- Detectamos que los resultados del componente Validador, sean de fallo o de éxito, es conveniente tenerlos monitorizados con herramientas como Prometheus y Grafana, para una alerta temprana si llegase a ocurrir un fallo o simplemente prevenirlo. 
-- Se evidenció que el Motor de Emparejamiento al realizar una petición al microservicio Perfiles, que consulta la información a la base de datos, el tiempo de respuesta es lento y puede derivar en errores hacia el Validador. Si hay un alto tráfico de usuarios candidatos del sistema la respuesta que se obtiene en validador, de los tres componentes Motor de Emparejamiento será distinto, y por tanto, habrá una inconsistencia eventual.
-- Teniendo en cuenta el punto anterior, una forma de solucionar el problema es incluir un componente de Cache entre el Motor de Emparejamiento y Perfiles, así la probabilidad de falla se reduciría al tener un conjunto de datos consistentes en un tiempo determinado.
+- Se evidenció mejoras en los componente Motor de Emparejamiento debido a la implementación de estrategias de Caching en el componente Perfiles, ademas de disminuir errores debidos a la inconsistencia eventual que puede ocurrir sobre un cambio en base de datos, dado que se aísla en cache la información de los candidatos, garantizado que el Motor de Emparejamiento accede a la misma información.
 
 **Esfuerzo total invertido:** Distribución de actividades por integrante
 
 | Integrante| Tareas a realizar | Esfuerzo |
 |------------|---------------|-------------|
-| Nelson Alonso Barreto Pastrana | - Creación del componente Validador <br>- Creación de las pruebas con Postman. <br>- Preparacion pruebas JMeter. <br>- Documentación de los resultados|    20h         |
-| David Castro González. | - Preparación del repositorio y estructura del proyecto. <br>- Refactor del componente Motor de Emparejamiento. <br>- Apoyo al equipo. <br>- Documentación de los resultados.  | 8h |
-| Luis Padilla | - Creación del componente Motor de Emparejamiento.  | 4h |
-| Edinson Morales | - Creación microservicio Perfiles <br>- Preparación de los datos de entrada  <br>- Alistamiento de evidencias. <br>- Análisis de resultados <br>- Documentación de los resultados  | 20h |
+| Nelson Alonso Barreto Pastrana | - Creación del componente Validador <br>- Creación de las pruebas con Postman. <br>- Preparacion pruebas JMeter. <br>- Documentación de los resultados|    5h         |
+| David Castro González. | - Preparación del repositorio y estructura del proyecto. <br>- Refactor del componente Motor de Emparejamiento. <br>- Apoyo al equipo. <br>- Documentación de los resultados.  | 1h |
+| Luis Padilla | - Creación del componente Motor de Emparejamiento.  | 1h |
+| Edinson Morales | - Creación microservicio Perfiles <br>- Preparación de los datos de entrada  <br>- Alistamiento de evidencias. <br>- Análisis de resultados <br>- Documentación de los resultados  | 5h |
 
 Total: 52 horas
 
