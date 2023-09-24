@@ -25,7 +25,7 @@ Se construyeron los 3 microservicios usando Flask/Python y se desplegaron en con
 | motor-emparejamiento-1 | 5001   | Realiza un procesamiento de una lista de canditos y retorna una lista filtrada que cumplen mejor con el perfil solicitadode acuerdo a una puntuación por cada hábilidad             |
 | motor-emparejamiento-2 | 5002   | Realiza un procesamiento de una lista de canditos y retorna una lista filtrada que cumplen mejor con el perfil solicitado de acuerdo a una puntuación por cada hábilidad         | 
 | motor-emparejamiento-3 | 5003   | Realiza un procesamiento de una lista de canditos y retorna una lista filtrada que cumplen mejor con el perfil solicitado de acuerdo a una puntuación por cada hábilidad           | 
-| perfiles               | 5004   | Retorna una lista de candidatos que cumple con los criterios de busqueda           | 
+| perfiles               | 5004   | Retorna una lista de candidatos que cumple con los criterios de búsqueda. Estos los consulta de una base de datos PostgreSQL en AWS o desde caché almacenado en Redis.           | 
 | validador              | 5005   | Compara el resultado de las tres instancias del motor de emparejamiento y evalua si hay diferencias para determinar si alguno se encuentra en falla. El cirtierio de decisión debe ser igual o mayor al 66%, es decir que 2 o más respuestas son identicas. En caso contrario responde con el mensaje: "_En este momento no es posible realizar la búsqueda candidatos solicitada, vuelva a intentarlo._" |           
 
 A continuación se muestra la evidencia de los 3 microservicos funcionando individualmente. 
