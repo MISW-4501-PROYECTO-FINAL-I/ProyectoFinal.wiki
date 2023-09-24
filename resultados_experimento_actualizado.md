@@ -28,7 +28,7 @@ Se construyeron los 3 microservicios usando Flask/Python y se desplegaron en con
 | motor-emparejamiento-3 | 5003   | Realiza un procesamiento de una lista de candidatos y retorna una lista filtrada que cumplen mejor con el perfil solicitado de acuerdo a una puntuación por cada habilidad           | 
 | perfiles               | 5004   | Retorna una lista de candidatos que cumple con los criterios de búsqueda. Estos los consulta de una base de datos PostgreSQL en AWS o desde caché almacenado en Redis.           | 
 | validador              | 5005   | Compara el resultado de las tres instancias del motor de emparejamiento y evalúa si hay diferencias para determinar si alguno se encuentra en falla. El criterio de decisión debe ser igual o mayor al 66%, es decir que 2 o más respuestas son idénticas. En caso contrario responde con el mensaje: "_En este momento no es posible realizar la búsqueda candidatos solicitada, vuelva a intentarlo._" | 
-| redis | Componente que se encarga de almacenar en caché el resultado de la búsqueda de candidatos dado un perfil dado. |          
+| redis | 6379 |Componente que se encarga de almacenar en caché el resultado de la búsqueda de candidatos dado un perfil dado. |          
 
 A continuación se muestra la evidencia de los 3 microservicios funcionando individualmente. 
 
