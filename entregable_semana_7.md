@@ -9,14 +9,14 @@
 - [Plan de trabajo y tablero](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1/views/2)
 
 ### Historias de Usuario
-[Historias](https://proyecto-final-15.atlassian.net/jira/software/projects/MISOPY/boards/1/backlog?issueType=10001)
-[Sprint 1](https://proyecto-final-15.atlassian.net/jira/software/projects/HU0/boards/1)
+- [Historias](https://proyecto-final-15.atlassian.net/jira/software/projects/MISOPY/boards/1/backlog?issueType=10001)
+- [Sprint 1](https://proyecto-final-15.atlassian.net/jira/software/projects/HU0/boards/1)
 
 ### Plan de trabajo y tablero 
-[Board](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1)
+- [Board](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1)
 
 ### Video con evidencias
-[Showcase](https://uniandes.voicethread.com/share/24372654/)
+- [Showcase](https://uniandes.voicethread.com/share/24372654/)
 
 
 ### Pendiente preguntar / validar
