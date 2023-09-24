@@ -52,19 +52,14 @@ Tiempo de respuesta con base de datos, 4.3 segundos
 
 Tiempo de respuesta con Redis, 31 milisegundos
 
-![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/bc02e58f-51c3-445d-a5b4-1b7506ba3ae5)
+### Resultados tiempos de respuesta
+- Tiempo de respuesta sin implementar Redis, tomado de experimento 1
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/7e6699d0-0f04-4c52-af63-1edcf8703159)
 
-Respuesta con las lista de candidatos. Esto sucede si 2 o más instancias del microservicios tiene una respuesta idéntica. 
+- Híbrido con consulta a base de datos y el cache, aleatoriamente.
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/cdc0994b-b082-4999-a6eb-eba3ce1871a7)
 
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/1a7a2120-afa6-4bed-9a69-3da398d2e282)
-
-En caso de que las respuesta de las instancias de los microservicios motor-emparajamiento sea distinta, se responde con el mensaje que aparece en la imagen
-
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/a81ea4a7-d52d-4295-85b7-cb141bd138ec)
-
-Igualmente, el microservicio Validador guarda en un log los registros de las valoraciones de acuerdo con las respuestas de las instancias de los microservicios motor-emparajemiento. La evidencia consiste en capturar la fecha y hora, la instancia o instancias que fallaron.
-
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/572b6c5b-7c08-4b87-8a9a-689116f73751)
+- Implementación enfocada en cache
 
 ## Análisis de Resultados
 
