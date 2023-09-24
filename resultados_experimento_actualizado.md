@@ -40,7 +40,12 @@ Se construyeron los 3 microservicios usando Flask/Python y se desplegaron en con
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/3aa4815d-a877-46d3-aa24-7ab9f2b55fd3)
 
-**Microservicios funcionando individualmente** 
+### Hilos de Ejecución y Enmascaramiento de la falla
+Se busca que la falla no llegue al usuario, se crea lógica en Validador para controlar cada caso y evitar al máximo errores como "Internal server error".
+
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/56473be2-a130-4774-b128-26a2cd198798)
+
+### Microservicios funcionando individualmente
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/acb89472-2556-4769-9637-d5baafd16107)
 
