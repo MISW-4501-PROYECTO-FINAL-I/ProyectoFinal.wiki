@@ -54,7 +54,7 @@ Tiempo de respuesta con Redis, 31 milisegundos
 
 ### Resultados tiempos de respuesta
 - Tiempo de respuesta sin implementar Redis, tomado de experimento 1
-![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/7e6699d0-0f04-4c52-af63-1edcf8703159)
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/96622c87-d848-4fb3-bbbd-6c8e385d0fb7)
 
 - Híbrido con consulta a base de datos y el cache, aleatoriamente.
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/cdc0994b-b082-4999-a6eb-eba3ce1871a7)
