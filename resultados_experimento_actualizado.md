@@ -30,6 +30,16 @@ Se construyeron los 3 microservicios usando Flask/Python y se desplegaron en con
 | validador              | 5005   | Compara el resultado de las tres instancias del motor de emparejamiento y evalúa si hay diferencias para determinar si alguno se encuentra en falla. El criterio de decisión debe ser igual o mayor al 66%, es decir que 2 o más respuestas son idénticas. En caso contrario responde con el mensaje: "_En este momento no es posible realizar la búsqueda candidatos solicitada, vuelva a intentarlo._" | 
 | redis | 6379 |Componente que se encarga de almacenar en caché el resultado de la búsqueda de candidatos dado un perfil dado. |          
 
+### Implementación Caché
+
+** Docker-Compose
+
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/311cc4b6-86e9-4d54-aa78-7c33b6760e9f)
+
+** Microservicio Perfiles
+
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/3aa4815d-a877-46d3-aa24-7ab9f2b55fd3)
+
 A continuación se muestra la evidencia de los 3 microservicios funcionando individualmente. 
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/cf2b1a19-8b45-400f-be14-dce0a16f1947)
