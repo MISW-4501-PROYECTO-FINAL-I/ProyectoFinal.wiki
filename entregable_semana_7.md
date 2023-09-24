@@ -1,5 +1,6 @@
 # Entregable Semana 7
 
+- [Prototipo Web](https://github.com/MISW-4501-PROYECTO-FINAL-I/ABC-Jobs-Web)
 1. Versión final del prototipo (20 puntos)
 a. Versión web que incluye navegación a la funcionalidad definida y
 condiciones de usabilidad (10 puntos)
