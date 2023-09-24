@@ -32,17 +32,17 @@ Se construyeron los 3 microservicios usando Flask/Python y se desplegaron en con
 
 ### Implementación Caché
 
-** Docker-Compose
+**Docker-Compose**
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/311cc4b6-86e9-4d54-aa78-7c33b6760e9f)
 
-** Microservicio Perfiles
+**Microservicio Perfiles**
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/3aa4815d-a877-46d3-aa24-7ab9f2b55fd3)
 
-A continuación se muestra la evidencia de los 3 microservicios funcionando individualmente. 
+**Microservicios funcionando individualmente** 
 
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/cf2b1a19-8b45-400f-be14-dce0a16f1947)
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/acb89472-2556-4769-9637-d5baafd16107)
 
 ### Configuración JMeter
 
