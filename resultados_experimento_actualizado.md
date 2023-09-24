@@ -46,10 +46,12 @@ Carga útil de la petición: es un objeto que contiene 3 listas con id's de las 
 
 
 # Resultados Obtenidos
-Tiempo de respuesta con base de datos
+Tiempo de respuesta con base de datos, 4.3 segundos
+
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/6b5f4879-715a-4e66-9263-85e605cd29b2)
 
-Tiempo de respuesta con Redis
+Tiempo de respuesta con Redis, 31 milisegundos
+
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/bc02e58f-51c3-445d-a5b4-1b7506ba3ae5)
 
 Respuesta con las lista de candidatos. Esto sucede si 2 o más instancias del microservicios tiene una respuesta idéntica. 
