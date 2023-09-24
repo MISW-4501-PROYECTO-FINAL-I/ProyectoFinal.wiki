@@ -50,8 +50,9 @@ Tiempo de respuesta con base de datos, 4.3 segundos
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/6b5f4879-715a-4e66-9263-85e605cd29b2)
 
-Tiempo de respuesta con Redis, 31 milisegundos
+Tiempo de respuesta con Redis, 22 milisegundos
 
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/f74327a1-d900-43d8-84c3-0442c73a9d7a)
 
 ### Resultados tiempos de respuesta
 - Tiempo de respuesta sin implementar Redis, tomado de experimento 1
@@ -62,7 +63,18 @@ Tiempo de respuesta con Redis, 31 milisegundos
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/7b2a0583-1bfb-4b3a-b122-39162462f8c0)
 
-- Implementación enfocada en cache
+### Enmascaramiento de la respuesta
+Escenario 1. 99% Grado de compatibilidad, la respuesta de los tres Motor de Emparejamiento son iguales
+
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/c75a167f-dadf-4807-8e9d-2342f1eac320)
+
+Escenario 2. 66% Grado de compatibilidad, un Motor de Emparejamiento responde distinto, o inconsistencia eventual causada por alguna modificación del usuario en base de datos (con el cache se disminuye la probabilidad de error por esta casuística)
+
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/bcb9c0fa-06d1-4614-bc84-c448942ad4f6)
+
+Escenario 3. 0 % Grado de compatibilidad, los tres Motor de Emparejamiento dan una respuesta distinta, sea por fallo o por inconsistencia eventual. En cuyo caso se retorna las coincidencias que existan por lo menos en tres, o dos de ellos.
+
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/46ea278f-1ae3-428a-a365-ca391625a8bc)
 
 ## Análisis de Resultados
 
