@@ -6,7 +6,8 @@
 
 ## Disposición de la arquitectura implementada en el experimento
 
-![modelo_experimento-Funcional drawio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/be06a39e-8331-4605-9566-c97092a05a3a)
+![modelo_funcional_experimento drawio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/4fa7cca2-5e94-4cb2-9854-d98071a14c44)
+
 # Configuración del ambiente de pruebas
 
 ### Escenarios de pruebas
