@@ -41,7 +41,7 @@ Se construyeron los 3 microservicios usando Flask/Python y se desplegaron en con
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/3aa4815d-a877-46d3-aa24-7ab9f2b55fd3)
 
 ### Hilos de Ejecución y Enmascaramiento de la falla
-Se busca que la falla no llegue al usuario, se crea lógica en Validador para controlar cada caso y evitar al máximo errores como "Internal server error".
+Se busca que la falla no llegue al usuario, se crea lógica en Validador para controlar cada caso y evitar al máximo errores como "Internal server error". Esto puede ser por inconsistencia eventual entre los datos de cada consulta en los Motor de Emparejamiento o porque alguno de ellos o todos están fuera de servicio.
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/56473be2-a130-4774-b128-26a2cd198798)
 
