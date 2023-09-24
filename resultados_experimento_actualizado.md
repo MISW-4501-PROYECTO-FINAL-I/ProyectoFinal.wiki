@@ -52,6 +52,7 @@ Tiempo de respuesta con base de datos, 4.3 segundos
 
 Tiempo de respuesta con Redis, 31 milisegundos
 
+
 ### Resultados tiempos de respuesta
 - Tiempo de respuesta sin implementar Redis, tomado de experimento 1
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/96622c87-d848-4fb3-bbbd-6c8e385d0fb7)
