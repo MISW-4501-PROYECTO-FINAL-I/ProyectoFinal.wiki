@@ -19,7 +19,6 @@
 
 ## Backlog
 - [Historias de usuario](https://proyecto-final-15.atlassian.net/jira/software/projects/MISOPY/boards/1/backlog?issueType=10001)
-- [Sprint 1](https://proyecto-final-15.atlassian.net/jira/software/projects/HU0/boards/1)
 - [Velocidad del equipo](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Velocidad-del-equipo)
 - [Plan de trabajo sprint 1](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1)
 - [Plan de trabajo sprint 1, 2 y 3](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1/backlog)
