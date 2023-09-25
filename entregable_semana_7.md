@@ -24,7 +24,7 @@
 - [Plan de trabajo sprint 1, 2 y 3](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1/backlog)
 
 ## Plan de trabajo y tablero 
-- [Board](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1)
+- [Board Semana 7](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1)
 
 ## Video con evidencias
 - [Showcase](https://voicethread.com/share/24507827)
