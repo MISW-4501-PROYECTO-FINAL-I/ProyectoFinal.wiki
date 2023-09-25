@@ -26,10 +26,3 @@
 ## Video con evidencias
 - [Showcase](https://uniandes.voicethread.com/share/24372654/)
 
-
-
-### Pendiente preguntar / validar
-4. Versión inicial del plan de trabajo Proyecto Final 2 (20 puntos)
-b. Versión inicial del plan de trabajo para los sprints 1, 2 y 3 de Proyecto
-Final 2 (10 puntos)
-
