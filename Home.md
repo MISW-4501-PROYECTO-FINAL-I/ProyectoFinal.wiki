@@ -20,4 +20,4 @@ En el lado derecho se encuentran todos los elementos que hacen parte de la docum
 - [Entregable Semana 5](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/entregable_semana_5)
 - [Entregable Semana 6](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/entregable_semana_6)
 - [Entregable Semana 7](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/entregable_semana_7)
-- [Entregable Semana 7](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/entregable_semana_8)
+- [Entregable Semana 8](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/entregable_semana_8)
