@@ -7,14 +7,16 @@
 2. Sprint 1 Proyecto 2 
 - [Historias de usuario](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1/backlog)
 
-3. Presentación del prototipo web/móvil final (30 puntos)
-a. Se incluyen el prototipo final (20 puntos)
-b. Se incluye la documentación técnica (5 puntos)
-c. Se incluye la guía de usuario (5 puntos)
-4. Documento de lecciones aprendidas Proyecto I (10 puntos)
-a. Se incluye el documento de lecciones aprendidas (10 puntos)
-5. Plan de trabajo y tablero cerrados (10 puntos)
-a. Se evidencia actualización del plan de trabajo y tablero en la plataforma
-seleccionada por el equipo (Azure DevOps, Jira, Otro)
-6. Showcase (10 puntos)
-a. Se entrega video con evidencias (10 puntos)
+3. Presentación del Prototipo.
+- [Repositorio prototipo final Web](https://github.com/MISW-4501-PROYECTO-FINAL-I/ABC-Jobs-Web)
+- [Repositorio prototipo final Movil](https://github.com/MISW-4501-PROYECTO-FINAL-I/ABC-Jobs-Movil)
+- [Video Demostración](https://uniandes.sharepoint.com/:v:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%207
+- [Documentación Técnico](https://uniandes.sharepoint.com/:b:/s/ProyectoFinal179/EXtMg9JBtgBBqySDG9LrCTQBlwagMW72kooeaPHl8Zw3Gg?e=PmMO3y)
+- [Guía de usuario Web](https://uniandes.sharepoint.com/:b:/s/ProyectoFinal179/EfPxRmXPikxLlA0YCLeE-cIBUZPkmgRwPn-wBzM3mnme_g?e=UofE7d)
+- [Guía de usuario Móvil](https://uniandes.sharepoint.com/:b:/s/ProyectoFinal179/EX_qwlJbBtdHsXy5ZxGn4-sBfwhvdKTzzbNLiTHCIXVPDw?e=LBRf2n)
+
+4. Lecciones aprendidas Proyecto I
+[Lecciones](https://uniandes.sharepoint.com/:b:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%208/lecciones%20aprendidas.pdf?csf=1&web=1&e=4gOZ19)
+- [Plan de trabajo y tablero](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1/views/2)
+- [Plan de trabajo Sprint 1](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1)
+
