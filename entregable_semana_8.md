@@ -16,7 +16,7 @@
 - [Guía de usuario Móvil](https://uniandes.sharepoint.com/:b:/s/ProyectoFinal179/EX_qwlJbBtdHsXy5ZxGn4-sBfwhvdKTzzbNLiTHCIXVPDw?e=LBRf2n)
 
 4. Lecciones aprendidas Proyecto I
-[Lecciones](https://uniandes.sharepoint.com/:b:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%208/lecciones%20aprendidas.pdf?csf=1&web=1&e=4gOZ19)
+- [Lecciones](https://uniandes.sharepoint.com/:b:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%208/lecciones%20aprendidas.pdf?csf=1&web=1&e=4gOZ19)
 - [Plan de trabajo y tablero](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1/views/2)
 - [Plan de trabajo Sprint 1](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1)
 
