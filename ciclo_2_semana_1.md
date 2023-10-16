@@ -4,6 +4,9 @@
 ### Servicios Infraestructura AWS
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/8d031652-c748-4356-968d-4cc2894d7721)
 
+### Parametrización de integración continua / despliegue continuo
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/38111e83-cedc-4819-bcbd-008d0c3bfdc5)
+
     Parametrización de integración continua / despliegue continuo (10 puntos) 
 
     Sprint Backlog y asignación por integrante (10 puntos) 
