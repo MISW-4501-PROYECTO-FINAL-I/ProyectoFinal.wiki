@@ -15,7 +15,11 @@ Commits / pullrequest (15 puntos)
 
 Flujo de trabajo y estrategia de versionamiento (10 puntos) 
 
-Ejecución de pruebas  (10 puntos) 
+## Ejecución de pruebas
+
+### Pruebas Frontend Web
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/05007db5-b0de-4e4e-b772-2d28dc8e235e)
+
 
 
 ## Evidencias de avance semanal
