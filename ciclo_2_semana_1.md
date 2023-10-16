@@ -1,6 +1,10 @@
 # Entregrable Semana 1
 
 ## Configuración del ambiente de trabajo DevOps
+
+![Infraestructura](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/bf88f751-6dde-40b7-8501-e0aba5ed5974)
+
+
 ### Servicios Infraestructura AWS
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/8d031652-c748-4356-968d-4cc2894d7721)
 
