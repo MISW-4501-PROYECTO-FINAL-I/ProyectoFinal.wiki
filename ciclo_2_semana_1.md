@@ -20,7 +20,8 @@ Flujo de trabajo y estrategia de versionamiento (10 puntos)
 ### Pruebas Frontend Web
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/05007db5-b0de-4e4e-b772-2d28dc8e235e)
 
-
+### Pruebas Apis
+![test api](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/bff47958-4af3-469d-94f5-28f29aa5e16a)
 
 ## Evidencias de avance semanal
 
