@@ -1,7 +1,7 @@
 # Proyecto
 
 * [Home](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki)
-* [Definición del proyecto](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/definicion_proyecto)
+* [Entregables ciclo 1](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/entregables_ciclo_1)
 
 ## Definición
 * [Acta de Constitucion](https://uniandes.sharepoint.com/:b:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%201/Acta-de-Constitucion.pdf?csf=1&web=1&e=PJ27re)
