@@ -1,6 +1,8 @@
 # Entregrable Semana 1
 
-    Configuración del ambiente de trabajo DevOps (55 puntos) 
+## Configuración del ambiente de trabajo DevOps
+### Servicios Infraestructura AWS
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/8d031652-c748-4356-968d-4cc2894d7721)
 
     Parametrización de integración continua / despliegue continuo (10 puntos) 
 
