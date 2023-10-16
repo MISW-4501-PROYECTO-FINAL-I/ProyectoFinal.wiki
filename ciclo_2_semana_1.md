@@ -7,20 +7,20 @@
 ### Parametrización de integración continua / despliegue continuo
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/38111e83-cedc-4819-bcbd-008d0c3bfdc5)
 
-Parametrización de integración continua / despliegue continuo (10 puntos) 
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/7288bc38-6fa5-49c5-9bb0-75d982773838)
 
-Sprint Backlog y asignación por integrante (10 puntos) 
+### Commits / Pull Request
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/6b0e2da5-6a54-498a-a21c-f1c5a313e3c1)
 
-Commits / pullrequest (15 puntos) 
-
-Flujo de trabajo y estrategia de versionamiento (10 puntos) 
+### Flujo de trabajo y estrategia de versionamiento
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/40e34865-11cb-4469-9345-7397308fa373)
 
 ## Ejecución de pruebas
 
 ### Pruebas Frontend Web
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/05007db5-b0de-4e4e-b772-2d28dc8e235e)
 
-### Pruebas Apis
+### Pruebas APIs
 ![test api](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/bff47958-4af3-469d-94f5-28f29aa5e16a)
 
 ## Evidencias de avance semanal
