@@ -7,28 +7,29 @@
 ### Parametrización de integración continua / despliegue continuo
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/38111e83-cedc-4819-bcbd-008d0c3bfdc5)
 
-    Parametrización de integración continua / despliegue continuo (10 puntos) 
+Parametrización de integración continua / despliegue continuo (10 puntos) 
 
-    Sprint Backlog y asignación por integrante (10 puntos) 
+Sprint Backlog y asignación por integrante (10 puntos) 
 
-    Commits / pullrequest (15 puntos) 
+Commits / pullrequest (15 puntos) 
 
-    Flujo de trabajo y estrategia de versionamiento (10 puntos) 
+Flujo de trabajo y estrategia de versionamiento (10 puntos) 
 
-    Ejecución de pruebas  (10 puntos) 
+Ejecución de pruebas  (10 puntos) 
 
-    Peer review (opcional) 
 
-    Revisión automática de código (opcional) 
+## Evidencias de avance semanal
 
-    Evidencias de avance semanal (15 puntos) 
+### Burndown chart
 
-    Burndown chart (5 puntos) 
+![burndown chart](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/92b38ca9-af51-46c4-9197-2ae3691d77c6)
 
-    Velocity chart (5 puntos) 
+### Velocity chart
 
-    Value chart (5 puntos) 
+![velocity chart](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/77ad3d70-ecba-4b79-937a-3bba1555a72b)
 
-    Tablero del Proyecto (15 puntos) 
+### Value chart
 
-    Video con evidencias (15 puntos)
+![business value chart](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/92e3ae44-08ba-46a1-a270-d9899bdba400)
+
+Video con evidencias
