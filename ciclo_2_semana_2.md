@@ -77,6 +77,8 @@ Cuando un codigo que se quiere hacer merge no cumple con lo requerido el revisor
 
 ##    Releaseburndown chart 
 
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/d8b0fc18-22df-4a30-b34f-f23723adb432)
+
 ##    Codecoverage chart 
 
 ![Codecoverage chart](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/f46e623b-321f-41df-befa-5d46ad801cd4)
