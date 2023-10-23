@@ -4,7 +4,7 @@ Criterios de revisión
 
 A continuación encuentra los criterios que serán evaluados en la entrega:
 
-#    Evidencias de avance DevOps (25 puntos) 
+#    Evidencias de avance DevOps
 
 ##    Commits / PullRequest
 Se muestra evidencias del microservicio Candidates. Para los otros microservicios se sigue la misma estrategia.
@@ -29,12 +29,18 @@ Se muestra evidencias del microservicio Candidates. Para los otros microservicio
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/eb6ca941-ce04-46a3-b214-319ff1ca1fc2)
 
-##    Ejecución de pruebas  (10 puntos) 
+##    Ejecución de pruebas 
 * En ambiente local del desarrollador
-
+#### Microservicio Empresas (Companies)
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/f05483f8-45cd-42ce-9d81-97351cbf2523)
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/34d99f37-64b2-4e69-ab80-99554132c292)
+
+#### Pruebas App móvil
+![coverage mobile](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/4a0329ac-8c77-430b-837d-79604514a3ee)
+
+#### Pruebas App Web
+![coverage web](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/98473ba5-fdfe-4934-9f7b-28fd7acab0f6)
 
 * En la etapa Test del Pipeline
 
@@ -58,17 +64,28 @@ Cuando un codigo que se quiere hacer merge no cumple con lo requerido el revisor
 
 #    Evidencias de cierre sprint (30 puntos) 
 
-##    Burndown chart (5 puntos) 
+##    Burndown chart
 
-##    Velocity chart (5 puntos) 
+![burndown_chart](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/907bd72c-e0ea-4917-9c94-d0e1f21d674d)
 
-##    Value chart (5 puntos) 
+##    Velocity chart
 
-##    Releaseburndown chart (5 puntos) 
+![Velocity_chart](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/f850b27f-3175-4dc5-ba06-a8c198192501)
 
-##    Codecoverage chart (5 puntos) 
+##    Value chart
 
-##    Retrospectiva (5 puntos) 
+![value_chart](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/e66d4d31-39a7-4d70-91c4-2513b33270cd)
+
+##    Releaseburndown chart 
+
+##    Codecoverage chart 
+
+![Codecoverage chart](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/f46e623b-321f-41df-befa-5d46ad801cd4)
+
+##    Retrospectiva
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/67359067-cbe8-44cb-8135-9ffb1e82f7f4)
+
 
 #    Historias de usuario detalladas del Sprint 2 (20 puntos) 
 
@@ -79,4 +96,6 @@ Cuando un codigo que se quiere hacer merge no cumple con lo requerido el revisor
 * [Tablero Sprint 1](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1)
 * [Tablero Tareas GitHub](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1)
 
-#    Video con evidencias incluido funcionalidad (15 puntos) 
+#    Video con evidencias incluido funcionalidad
+
+[Video](https://voicethread.com/share/25147155/)
