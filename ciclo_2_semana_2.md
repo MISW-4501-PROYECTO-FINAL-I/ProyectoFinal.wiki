@@ -6,7 +6,9 @@ A continuación encuentra los criterios que serán evaluados en la entrega:
 
 #    Evidencias de avance DevOps (25 puntos) 
 
-##    Commits / pullrequest (10 puntos) 
+##    Commits / PullRequest
+Se muestra evidencias del microservicio Candidates. Para los otros microservicios se sigue la misma estrategia.
+
 * Historico Pull Request
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/1b6d7f53-038b-4a6d-a3bf-90a70e8d5c49)
