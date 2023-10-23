@@ -17,7 +17,8 @@ Se muestra evidencias del microservicio Candidates. Para los otros microservicio
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/188bff74-e06d-40ed-9d9d-b21c445fcedc)
 
-##    Flujo de trabajo y estrategia de versionamiento  (5 puntos) 
+##    Flujo de trabajo y estrategia de versionamiento
+
 * El versionamiento del codigo fuente se realiza sobre CodeCommit de AWS para facilitar las tareas de CI/CD con CodePipeline. La infraestructura completa del proyecto la gestionamos sobre los servicios de AWS.
 * El flujo de trabajo se realiza sobre una rama feature/<rama_desarrollo> creada a partir de develop. Luego se hace un merge sobre develop cuando el integrante considera que cumple con lo que pide la HU y, ademas, pasa los test y un minimo de cobertura de codigo
 * La cobertura de codigo esta definido en un 90% para los microservicios. 
@@ -53,8 +54,6 @@ Cuando un codigo que se quiere hacer merge no cumple con lo requerido el revisor
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/7bb027e0-37d7-4b52-89df-0e8d6879cdda)
 
-##    Revisión automática de código (opcional) 
-
 ## Flujo completo Pipeline
 
 * [Enlace al video](https://uniandes.sharepoint.com/:f:/s/ProyectoFinal179/EjBlln57s29PteT48bRk1UQBkAHZDmFm-26h2g5wxAdWlg?e=3MTlQz) 
@@ -62,7 +61,7 @@ Cuando un codigo que se quiere hacer merge no cumple con lo requerido el revisor
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/f322a8be-15d5-4fa2-b080-83e6ff91a6d8)
 
 
-#    Evidencias de cierre sprint (30 puntos) 
+#    Evidencias de cierre sprint
 
 ##    Burndown chart
 
