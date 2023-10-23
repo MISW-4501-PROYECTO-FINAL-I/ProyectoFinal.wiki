@@ -34,8 +34,7 @@ Se muestra evidencias del microservicio Candidates. Para los otros microservicio
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/34d99f37-64b2-4e69-ab80-99554132c292)
 
-![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/f6bbeddf-68a8-4da1-b78e-1b0fbc62413f)
-
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/2dd95965-f0b2-4a28-a9e8-053232059bca)
 
 ##    Peer review (opcional) 
 
