@@ -77,6 +77,6 @@ Cuando un codigo que se quiere hacer merge no cumple con lo requerido el revisor
 #    Tablero del Proyecto (10 puntos)
 
 * [Tablero Sprint 1](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1)
-* [Link al tablero GitHub](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1)
+* [Tablero Tareas GitHub](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1)
 
 #    Video con evidencias incluido funcionalidad (15 puntos) 
