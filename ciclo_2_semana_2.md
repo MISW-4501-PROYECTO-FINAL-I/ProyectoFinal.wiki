@@ -30,10 +30,12 @@ Se muestra evidencias del microservicio Candidates. Para los otros microservicio
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/eb6ca941-ce04-46a3-b214-319ff1ca1fc2)
 
 ##    Ejecución de pruebas  (10 puntos) 
+* En ambiente local del desarrollador
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/f05483f8-45cd-42ce-9d81-97351cbf2523)
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/34d99f37-64b2-4e69-ab80-99554132c292)
 
+* En la etapa Test del Pipeline
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/2dd95965-f0b2-4a28-a9e8-053232059bca)
 
 ## Peer Review
