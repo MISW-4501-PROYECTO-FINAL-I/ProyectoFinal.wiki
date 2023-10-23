@@ -13,7 +13,7 @@ En el lado derecho se encuentran todos los elementos que hacen parte de la docum
 ## Entregables
 
 - [Entregable Semana 1](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/ciclo_2_semana_1)
-- [Entregable Semana 2](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/ciclo_2_semana_1)
+- [Entregable Semana 2](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/ciclo_2_semana_2)
 - [Entregable Semana 3](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/ciclo_2_semana_1)
 - [Entregable Semana 4](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/ciclo_2_semana_1)
 - [Entregable Semana 5](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/ciclo_2_semana_1)
