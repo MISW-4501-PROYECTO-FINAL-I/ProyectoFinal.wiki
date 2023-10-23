@@ -74,6 +74,8 @@ Cuando un codigo que se quiere hacer merge no cumple con lo requerido el revisor
 
 ##    Detalle de las historias de usuario del Spint 2 (20 puntos) 
 
-#    Tablero del Proyecto (10 puntos) 
+#    Tablero del Proyecto (10 puntos)
+
+[Link al tablero GitHub](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1)
 
 #    Video con evidencias incluido funcionalidad (15 puntos) 
