@@ -53,6 +53,8 @@ Cuando un codigo que se quiere hacer merge no cumple con lo requerido el revisor
 
 * [Enlace al video](https://uniandes.sharepoint.com/:f:/s/ProyectoFinal179/EjBlln57s29PteT48bRk1UQBkAHZDmFm-26h2g5wxAdWlg?e=3MTlQz) 
 
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/f322a8be-15d5-4fa2-b080-83e6ff91a6d8)
+
 
 #    Evidencias de cierre sprint (30 puntos) 
 
