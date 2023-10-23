@@ -7,6 +7,11 @@ A continuación encuentra los criterios que serán evaluados en la entrega:
 #    Evidencias de avance DevOps (25 puntos) 
 
 ##    Commits / pullrequest (10 puntos) 
+* Historico Pull Request
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/1b6d7f53-038b-4a6d-a3bf-90a70e8d5c49)
+
+* Detalle de aprovacion de un pull request
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/188bff74-e06d-40ed-9d9d-b21c445fcedc)
 
 ##    Flujo de trabajo y estrategia de versionamiento  (5 puntos) 
 
