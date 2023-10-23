@@ -37,10 +37,12 @@ Se muestra evidencias del microservicio Candidates. Para los otros microservicio
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/34d99f37-64b2-4e69-ab80-99554132c292)
 
 * En la etapa Test del Pipeline
+
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/2dd95965-f0b2-4a28-a9e8-053232059bca)
 
 ## Peer Review
 Cuando un codigo que se quiere hacer merge no cumple con lo requerido el revisor rechaza el pull request, deja un comentario con el cambio que se debe realizar.
+
 * [Link evidencias](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/candidate/pull-requests/35/activity?region=us-east-1)
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/7bb027e0-37d7-4b52-89df-0e8d6879cdda)
@@ -48,6 +50,7 @@ Cuando un codigo que se quiere hacer merge no cumple con lo requerido el revisor
 ##    Revisión automática de código (opcional) 
 
 ## Flujo completo Pipeline
+
 * [Enlace al video](https://uniandes.sharepoint.com/:f:/s/ProyectoFinal179/EjBlln57s29PteT48bRk1UQBkAHZDmFm-26h2g5wxAdWlg?e=3MTlQz) 
 
 
