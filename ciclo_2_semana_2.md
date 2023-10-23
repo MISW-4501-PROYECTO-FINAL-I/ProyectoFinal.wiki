@@ -63,6 +63,9 @@ Cuando un codigo que se quiere hacer merge no cumple con lo requerido el revisor
 
 #    Evidencias de cierre sprint
 
+![sprint1_closed](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/8d1ce67c-2858-41c9-8820-8df1caa922cc)
+
+
 ##    Burndown chart
 
 ![burndown_chart](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/907bd72c-e0ea-4917-9c94-d0e1f21d674d)
