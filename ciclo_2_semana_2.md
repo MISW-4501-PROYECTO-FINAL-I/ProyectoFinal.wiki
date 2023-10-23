@@ -16,7 +16,7 @@ A continuación encuentra los criterios que serán evaluados en la entrega:
 
 ##    Revisión automática de código (opcional) 
 
--[Ejecucion completa Pipeline](https://uniandes.sharepoint.com/:f:/s/ProyectoFinal179/EjBlln57s29PteT48bRk1UQBkAHZDmFm-26h2g5wxAdWlg?e=3MTlQz) 
+* [Ejecucion completa Pipeline](https://uniandes.sharepoint.com/:f:/s/ProyectoFinal179/EjBlln57s29PteT48bRk1UQBkAHZDmFm-26h2g5wxAdWlg?e=3MTlQz) 
 
 
 #    Evidencias de cierre sprint (30 puntos) 
