@@ -86,10 +86,9 @@ Cuando un codigo que se quiere hacer merge no cumple con lo requerido el revisor
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/67359067-cbe8-44cb-8135-9ffb1e82f7f4)
 
+#    Historias de usuario detalladas del Sprint 2
 
-#    Historias de usuario detalladas del Sprint 2 (20 puntos) 
-
-##    Detalle de las historias de usuario del Spint 2 (20 puntos) 
+[Backlog HU](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1/backlog?epics=visible)
 
 #    Tablero del Proyecto (10 puntos)
 
