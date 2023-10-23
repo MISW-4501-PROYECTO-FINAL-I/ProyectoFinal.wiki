@@ -19,6 +19,8 @@ Se muestra evidencias del microservicio Candidates. Para los otros microservicio
 
 ##    Flujo de trabajo y estrategia de versionamiento
 
+![Imagen de WhatsApp 2023-10-23 a las 00 13 42_3815588e](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/eb9ec953-3051-4843-ae55-d867a9739a82)
+
 * El versionamiento del codigo fuente se realiza sobre CodeCommit de AWS para facilitar las tareas de CI/CD con CodePipeline. La infraestructura completa del proyecto la gestionamos sobre los servicios de AWS.
 * El flujo de trabajo se realiza sobre una rama feature/<rama_desarrollo> creada a partir de develop. Luego se hace un merge sobre develop cuando el integrante considera que cumple con lo que pide la HU y, ademas, pasa los test y un minimo de cobertura de codigo
 * La cobertura de codigo esta definido en un 90% para los microservicios. 
