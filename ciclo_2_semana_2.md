@@ -31,6 +31,7 @@ Se muestra evidencias del microservicio Candidates. Para los otros microservicio
 
 ##    Ejecución de pruebas  (10 puntos) 
 * En ambiente local del desarrollador
+
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/f05483f8-45cd-42ce-9d81-97351cbf2523)
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/34d99f37-64b2-4e69-ab80-99554132c292)
