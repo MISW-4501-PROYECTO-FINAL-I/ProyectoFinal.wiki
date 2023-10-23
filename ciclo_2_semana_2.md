@@ -94,9 +94,9 @@ Cuando un codigo que se quiere hacer merge no cumple con lo requerido el revisor
 
 [Backlog HU](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1/backlog?epics=visible)
 
-#    Tablero del Proyecto (10 puntos)
+#    Tablero del Proyecto 
 
-* [Tablero Sprint 1](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1)
+* [Tablero Sprint 2](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1)
 * [Tablero Tareas GitHub](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1)
 
 #    Video con evidencias incluido funcionalidad
