@@ -22,3 +22,21 @@ Una vez que un PR a master es aprobado, el merge en la rama master inicia autom�
 Este enfoque garantiza que el código implementado cumpla con los estándares de calidad y, al mismo tiempo, automatiza el proceso de integración y despliegue, lo que contribuye a una mayor eficiencia y confiabilidad en el ciclo de desarrollo. Además, la infraestructura completa del proyecto se administra en AWS, lo que brinda un entorno confiable y escalable para respaldar este proceso.
 
 ![gitflow](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/a4c465ad-b578-499b-9683-61b824ef20e7)
+
+# Acuerdos para el Desarrollo de Microservicios
+
+1. **Tecnología FastAPI:** Todos los microservicios deben ser desarrollados utilizando el framework FastAPI. FastAPI proporciona una eficiente y moderna infraestructura para la creación de APIs web, lo que garantiza un alto rendimiento y facilidad de desarrollo.
+
+2. **Estructura de Carpetas Estándar:** Los microservicios deben seguir la misma estructura de carpetas del proyecto base "MS Profiles". Esta uniformidad facilita la navegación, el mantenimiento y la colaboración entre los desarrolladores.
+
+3. **Respuesta Predeterminada:** Los endpoints de los microservicios deben retornar un código de estado 200 (OK) por defecto. Esto asegura que las operaciones se completen exitosamente, a menos que se indique lo contrario.
+
+4. **Patrón de Respuesta Estándar:** Las respuestas generadas por los microservicios deben seguir el patrón Result. En la definición de la respuesta, se debe incluir un objeto ResponseDto que contenga los siguientes campos:
+
+* message: Un mensaje que describa la operación realizada.
+* data: Los datos generados por el microservicio.
+* errors: Cualquier información relacionada con errores o excepciones.
+
+5. **Documentación con Swagger:** Cada microservicio debe estar debidamente documentado utilizando Swagger versión 3.0.0. La documentación Swagger proporciona información detallada sobre los endpoints, los parámetros de entrada, los tipos de respuesta y ejemplos, lo que facilita la comprensión y el consumo de los servicios por parte de otros equipos y desarrolladores.
+
+Estos acuerdos garantizan la consistencia, la calidad y la accesibilidad de los microservicios desarrollados, lo que contribuye a un proceso de desarrollo más eficiente y colaborativo. Además de facilitar las tareas de CI/CD en AWS, específicamente lo relacionado con el Api Gateway.
