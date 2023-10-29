@@ -63,31 +63,19 @@ microservice_template/
 ```
 En donde:
 
-`microservice_template/`: directorio raíz del microservicio.
-
-`src/`: directorio con el código de la aplicación FastAPI.
-
-`application.py`: archivo principal o punto de entrada de la aplicación FastAPI.
-
-`databases/`: archivo que contiene la configuración y la gestión de bases de datos.
-
-`routers/`: Este directorio alberga los enrutadores de FastAPI que definen las rutas y manejadores de endpoints.
-
-`models/`: directorio donde se definen los modelos de datos utilizados por el microservicio.
-
-`buildspec.yml`: archivo que contiene las instrucciones que permiten ejecutar el proceso de compilación del microservicio: generar imagen Docker y publicarla en el servicio de `AWS ECR`, a partir de código fuente que se encuentra en `AWS CodeCommit`.
-
-`deployment.yml`: archivo que contiene las instrucciones que permiten ejecutar el proceso de despliegue del microservicio en `AWS CodeBuild`: obtener la imagen Docker del servicio `AWS ECR` y publicarla en el culster de Kuberntes mediante el servicio `AWS EKS`
-
-`k8s-service.yml`: archivo que contiene la definición del servicio de Kubernetes. 
-
-`testspec.yml`: archivo que contiene las instrucciones que permiten ejecutar las pruebas unitarias del microservicio.
-
-`Dockerfile`: archivo que contiene las instrucciones para generar la imagen del microservicio.
-
-`requirements.txt`: archivo que enumera las dependencias de Python necesarias para el proyecto.
-
-`.env`: archivo que contiene las variables de entorno, como las credenciales de la base de datos o la configuración de la aplicación.
+* `microservice_template/`: directorio raíz del microservicio.
+* `src/`: directorio con el código de la aplicación FastAPI.
+* `application.py`: archivo principal o punto de entrada de la aplicación FastAPI.
+* `databases/`: archivo que contiene la configuración y la gestión de bases de datos.
+* `routers/`: Este directorio alberga los enrutadores de FastAPI que definen las rutas y manejadores de endpoints.
+* `models/`: directorio donde se definen los modelos de datos utilizados por el microservicio.
+* `buildspec.yml`: archivo que contiene las instrucciones que permiten ejecutar el proceso de compilación del microservicio: generar imagen Docker y publicarla en el servicio de `AWS ECR`, a partir de código fuente que se encuentra en `AWS CodeCommit`.
+* `deployment.yml`: archivo que contiene las instrucciones que permiten ejecutar el proceso de despliegue del microservicio en `AWS CodeBuild`: obtener la imagen Docker del servicio `AWS ECR` y publicarla en el culster de Kuberntes mediante el servicio `AWS EKS`
+* `k8s-service.yml`: archivo que contiene la definición del servicio de Kubernetes. 
+* `testspec.yml`: archivo que contiene las instrucciones que permiten ejecutar las pruebas unitarias del microservicio.
+* `Dockerfile`: archivo que contiene las instrucciones para generar la imagen del microservicio.
+* `requirements.txt`: archivo que enumera las dependencias de Python necesarias para el proyecto.
+* `.env`: archivo que contiene las variables de entorno, como las credenciales de la base de datos o la configuración de la aplicación.
 
 3. **Respuesta Predeterminada:** Los endpoints de los microservicios deben retornar un código de estado `200` (OK) por defecto. Esto asegura que las operaciones se completen exitosamente, a menos que se indique lo contrario.
 
@@ -102,11 +90,9 @@ En donde:
 ```
 En donde:
 
-`message`: Un mensaje que describa la operación realizada.
-
-`data`: los datos generados por el microservicio.
-
-`errors`: cualquier información relacionada con errores o excepciones.
+* `message`: un mensaje que describa la operación realizada.
+* `data`: los datos generados por el microservicio.
+* `errors`: cualquier información relacionada con errores o excepciones.
 
 5. **Documentación con Swagger:** Cada microservicio debe estar debidamente documentado utilizando `Swagger` versión 3.0.0. La documentación `Swagger` proporciona información detallada sobre los endpoints, los parámetros de entrada, los tipos de respuesta y ejemplos, lo que facilita la comprensión y el consumo de los servicios por parte de otros equipos y desarrolladores.
 
