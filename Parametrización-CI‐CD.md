@@ -15,7 +15,7 @@
 
 ## Descripción General
 
-Este documento proporciona una guía completa sobre cómo implementar y gestionar microservicios en AWS CodePipeline. CodePipeline es una herramienta de automatización de extremo a extremo que permite a los equipos de desarrollo implementar de manera eficiente aplicaciones en la nube.
+Este documento proporciona una guía completa sobre cómo implementamos y gestionamos los microservicios del proyecto en AWS CodePipeline. CodePipeline es una herramienta de automatización de extremo a extremo que nos permite a los equipos de desarrollo implementar de manera eficiente aplicaciones en la nube.
 
 ## Proceso de Despliegue
 
