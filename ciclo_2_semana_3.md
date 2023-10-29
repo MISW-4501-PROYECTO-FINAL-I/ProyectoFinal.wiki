@@ -5,8 +5,8 @@
 * [Acuerdos Estrategia de pruebas](https://uniandes.sharepoint.com/:w:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/estrategia-pruebas_ciclo2.docx?d=w4dad76de9fe841ec9aa47687ada0ad57&csf=1&web=1&e=dALh4F)
 
 # Configuración del ambiente de trabajo DevOps
-* [Flujo de trabajo y estrategia de versionamiento](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/gitflow)
 * [Repositorios del proyecto](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-1)
+* [Flujo de trabajo y estrategia de versionamiento](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/gitflow)
 ## Parametrización de integración continua / despliegue continuo (10 puntos) 
 
 ## Sprint Backlog y asignación por integrante (10 puntos) 
