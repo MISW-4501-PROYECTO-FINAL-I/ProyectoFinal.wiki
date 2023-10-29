@@ -1,7 +1,7 @@
 # Generales
 
 * [Repositorios del proyecto](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-1)
-* [Acuerdos documento de pruebas](#)
+* [Acuerdos Estrategia de pruebas](https://uniandes.sharepoint.com/:w:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/estrategia-pruebas_ciclo2.docx?d=w4dad76de9fe841ec9aa47687ada0ad57&csf=1&web=1&e=dALh4F)
 
 # Configuración del ambiente de trabajo DevOps
 
