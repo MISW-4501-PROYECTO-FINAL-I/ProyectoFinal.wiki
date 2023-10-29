@@ -12,9 +12,48 @@
 * [Video resumen](https://uniandes.sharepoint.com/:v:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/Videos/Demo_pipeline.mp4?csf=1&web=1&e=Tb4lrb)
 * [Ver detalle del pipeline](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Parametrizaci%C3%B3n-CI%E2%80%90CD)
 
-## Sprint Backlog y asignación por integrante (10 puntos) 
+## Sprint Backlog y asignación por integrante
 
-## Commits / pullrequest (15 puntos) 
+[Backlog Sprint 2 Jira](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1/backlog?epics=visible&issueType=10001)
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/07842aa5-b75f-4881-bebd-256669ec0b3d)
+
+## Commits / pullrequest
+### Microservicio candidates
+
+[pull-request](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/candidates/pull-requests?region=us-east-1&pull-requests-meta=eyJmIjp7InRleHQiOiIifSwicyI6e30sIm4iOjEwLCJpIjoxfQ)
+
+[commits](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/candidates/graph?region=us-east-1)
+
+### Microservicio profiles
+
+[pull-request](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/profiles/pull-requests?region=us-east-1&pull-requests-meta=eyJmIjp7InRleHQiOiIifSwicyI6e30sIm4iOjEwLCJpIjowfQ)
+
+[commits](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/profiles/graph?region=us-east-1)
+
+### Microservicio companies
+
+[pull-requests](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/companies/pull-requests?region=us-east-1&pull-requests-meta=eyJmIjp7InRleHQiOiIifSwicyI6e30sIm4iOjEwLCJpIjowfQ)
+
+[commits](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/companies/graph?region=us-east-1)
+
+### Microservicio interviews
+
+[pull-requests](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/interviews/pull-requests?region=us-east-1&pull-requests-meta=eyJmIjp7InRleHQiOiIifSwicyI6e30sIm4iOjEwLCJpIjowfQ)
+
+[commits](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/interviews/graph?region=us-east-1)
+
+### Proyecto Web
+
+[pull-requests](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/web-frontend/pull-requests?region=us-east-1&pull-requests-meta=eyJmIjp7InRleHQiOiIifSwicyI6e30sIm4iOjEwLCJpIjowfQ)
+
+[commits](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/web-frontend/graph?region=us-east-1)
+
+### Proyecto Móvil
+
+[pull-requests](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/mobile-frontend/pull-requests?region=us-east-1&pull-requests-meta=eyJmIjp7InRleHQiOiIifSwicyI6e30sIm4iOjEwLCJpIjowfQ)
+
+[commits](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/mobile-frontend/graph?region=us-east-1)
 
 ## Ejecución de pruebas  (10 puntos) 
 
