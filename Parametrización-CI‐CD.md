@@ -5,8 +5,10 @@
 * [Pipeline Companies](https://us-east-1.console.aws.amazon.com/codesuite/codepipeline/pipelines/companies-pipeline/view?region=us-east-1)
 * [Pipeline Web](https://us-east-1.console.aws.amazon.com/amplify/home?region=us-east-1#/d3oxrj24xavama)
 
+## Microservicios
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/fe5033e7-2ced-4a97-8e18-ee4d62a34ee4)
 
+## Web
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/45e7ab1b-5ec5-4c5b-beaa-2ac5b89f0d95)
 
 # Documentación de Microservicios en AWS CodePipeline
