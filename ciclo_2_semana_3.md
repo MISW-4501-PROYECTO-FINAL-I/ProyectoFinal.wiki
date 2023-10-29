@@ -1,5 +1,5 @@
 # Configuración del ambiente de trabajo DevOps
-* [Repositorios del proyecto](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/repositorios)
+* [Repositorios del proyecto](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-1)
 
 ## Parametrización de integración continua / despliegue continuo (10 puntos) 
 
