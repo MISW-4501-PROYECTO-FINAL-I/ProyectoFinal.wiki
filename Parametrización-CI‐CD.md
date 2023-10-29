@@ -61,11 +61,28 @@ La etapa Build se encarga de la creación de la imagen de la aplicación y su al
 
 La configuración de esta etapa se encuentra en el archivo `buildspec.yml`.
 
+* Archivo de configuración
+
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/a467c336-b7da-4869-adfc-521bc929b0ad)
+
+* Logs de ejecución
+
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/1fb924f8-da93-4fdd-9b5c-f5ea387e826e)
+
+
 ### Etapa Deploy
 
 En la etapa Deploy, la aplicación se despliega en el servicio de orquestación de contenedores Kubernetes de AWS (EKS). Utilizamos la imagen más reciente etiquetada como "latest" generada en la etapa Build.
 
 Los archivos de configuración para esta etapa son `deployment.yml` y `k8s-service.yml`.
+
+* Archivo de configuración
+
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/f7ef433c-9711-4dd6-ac9a-8dfc997750e5)
+
+* Logs de ejecución
+
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/5858dfcb-ba72-48b2-a882-1859b8af43ba)
 
 ### Configuración Manual en AWS API Gateway
 
