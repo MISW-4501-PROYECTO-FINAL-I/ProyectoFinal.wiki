@@ -47,7 +47,13 @@ Los comandos ejecutados son:
 
 La configuración de esta etapa se encuentra en el archivo `testspec.yml`.
 
+* Archivo de configuración
+
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/f03f95c0-3553-4e4a-9304-6133aede54d4)
+
+* Logs de ejecución
+
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/6ddeae78-8f42-45db-b860-d94ad1a1be70)
 
 ### Etapa Build
 
