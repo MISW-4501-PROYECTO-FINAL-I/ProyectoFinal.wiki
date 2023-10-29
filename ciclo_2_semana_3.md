@@ -22,13 +22,21 @@
 
 ## Revisión automática de código (opcional) 
 
-# Evidencias de avance semanal (15 puntos) 
+# Evidencias de avance semanal
 
-## Burndown chart (5 puntos) 
+[Datos graficas](https://uniandes.sharepoint.com/:x:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/Graficas%20evidencias.xlsx?d=we13c6d6608ef4bdc8e5ec00d8a8d80b8&csf=1&web=1&e=n1zLnf)
 
-## Velocity chart (5 puntos) 
+## Burndown chart
 
-## Value chart (5 puntos) 
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/4692deaa-3be8-4dc0-acc8-4aca636cd0e0)
+
+## Velocity chart
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/a59c4ca6-28b6-4fb5-a5b9-87874168ad4d)
+
+## Business Value chart
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/47d602a3-ff57-464d-bd6b-89a494dc396f)
 
 # Tableros del Proyecto
 ## Tareas Generales
