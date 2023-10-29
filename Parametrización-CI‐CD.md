@@ -47,6 +47,8 @@ Los comandos ejecutados son:
 
 La configuración de esta etapa se encuentra en el archivo `testspec.yml`.
 
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/f03f95c0-3553-4e4a-9304-6133aede54d4)
+
 ### Etapa Build
 
 La etapa Build se encarga de la creación de la imagen de la aplicación y su almacenamiento en el registro de imágenes de contenedor Elastic Container Register (ECR) de AWS. Cada versión de la imagen se etiqueta como "latest," y la versión anterior se guarda sin etiqueta.
