@@ -22,6 +22,13 @@
 
 ## Value chart (5 puntos) 
 
-# Tablero del Proyecto (15 puntos) 
+# Tableros del Proyecto
+## Tareas Generales
+* [Video resumen](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1)
+* [Tareas generales](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1) 
+
+## Tareas Historias de usuario
+* [Video resumen](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1)
+* [Historias de usuario](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1)
 
 # Video con evidencias (15 puntos)
