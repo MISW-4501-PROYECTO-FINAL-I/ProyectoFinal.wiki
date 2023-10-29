@@ -19,7 +19,7 @@ El proceso de Peer Review se activa cuando se solicita la aprobación de un PR. 
 6. **Despliegue Automatizado:** 
 Una vez que un PR a master es aprobado, el merge en la rama master inicia automáticamente el Pipeline de CI/CD. En este Pipeline, se automatizan las pruebas, y si alguna prueba falla o no se cumple con el requisito mínimo de cobertura de código, el despliegue de la característica no avanza.
 
-7. **Gestión de Versiones y Corrección de Errores:** Al final de cada sprint, se crea una rama release con el número de sprint correspondiente. Dado que se llevarán a cabo tres sprints, las versiones se etiquetarán como release/1.0, release/2.0 y release/3.0. Además, para abordar correcciones de errores, se crearán ramas fix correspondientes.
+7. **Gestión de Versiones y Corrección de Errores:** Al final de cada sprint, se crea una rama release con el número de sprint correspondiente. Dado que se llevarán a cabo tres sprints, las versiones se etiquetarán como **release/1.0.0**, **release/2.0.0** y **release/3.0.0**. Además, para abordar correcciones de errores, se crearán ramas fix correspondientes.
 
 Este enfoque garantiza que el código implementado cumpla con los estándares de calidad y, al mismo tiempo, automatiza el proceso de integración y despliegue, lo que contribuye a una mayor eficiencia y confiabilidad en el ciclo de desarrollo. Además, la infraestructura completa del proyecto se administra en AWS, lo que brinda un entorno confiable y escalable para respaldar este proceso.
 
