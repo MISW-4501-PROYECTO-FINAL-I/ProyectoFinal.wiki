@@ -1,4 +1,5 @@
-El proceso de "Flujo de trabajo y estrategia de versionamiento" en este proyecto se encuentra altamente optimizado utilizando AWS CodeCommit y siguiendo la metodología Gitflow. Aquí se detallan los aspectos clave de este proceso:
+# Flujo de trabajo y Estrategia de versionamiento
+En este proyecto se encuentra altamente optimizado utilizando AWS CodeCommit y siguiendo la metodología Gitflow. Aquí se detallan los aspectos clave de este proceso:
 
 1. **Gestión del Código Fuente en CodeCommit:** 
 El versionamiento del código fuente se lleva a cabo en AWS CodeCommit, lo que proporciona una plataforma segura y escalable para el almacenamiento y gestión de repositorios de Git. Esto permite un control efectivo del código y habilita las tareas de Integración Continua/Entrega Continua (CI/CD) a través de AWS CodePipeline.
