@@ -23,7 +23,13 @@ El proceso de despliegue de microservicios se divide en cuatro etapas principale
 
 ### Etapa Source
 
-En esta etapa, el código fuente de la aplicación se extrae de un repositorio de CodeCommit. Es el punto de partida de todo el proceso de despliegue.
+En esta etapa, el código fuente de la aplicación se extrae de un repositorio de CodeCommit, desde la rama master. Es el punto de partida de todo el proceso de despliegue.
+
+#### Repositorios
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/8e48a7e2-3ea2-4cd5-b196-1d6aceccf06c)
+
+#### Contenido
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/9a2140c6-1a8b-429a-9b84-e10481718f72)
 
 ### Etapa Test
 
