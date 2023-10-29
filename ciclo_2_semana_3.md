@@ -31,4 +31,5 @@
 * [Video resumen](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1)
 * [Historias de usuario](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1)
 
-# Video con evidencias (15 puntos)
+# Video con evidencias
+* [Showcase](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1)
