@@ -10,6 +10,57 @@
 ## Etapas de ejecución Pipeline del microservicio Companies
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/5c5c6237-4a69-4aa4-a909-56f30632072b)
 
+# Documentación de Microservicios en AWS CodePipeline
+
+## Descripción General
+
+Este documento proporciona una guía completa sobre cómo implementar y gestionar microservicios en AWS CodePipeline. CodePipeline es una herramienta de automatización de extremo a extremo que permite a los equipos de desarrollo implementar de manera eficiente aplicaciones en la nube.
+
+## Proceso de Despliegue
+
+El proceso de despliegue de microservicios se divide en cuatro etapas principales:
+
+### Etapa Source
+
+En esta etapa, el código fuente de la aplicación se extrae de un repositorio de CodeCommit. Es el punto de partida de todo el proceso de despliegue.
+
+### Etapa Test
+
+La etapa Test se enfoca en garantizar la calidad del código a través de pruebas unitarias y de cobertura. Utilizamos las siguientes bibliotecas y versiones:
+
+- pytest==7.4.2
+- coverage==7.3.2
+
+Los comandos ejecutados son:
+
+1. `coverage run -m pytest`: Este comando ejecuta pruebas unitarias utilizando pytest y registra información de cobertura.
+2. `coverage report -m --fail-under=80`: Este comando genera un informe de cobertura y verifica que el código cumpla con un umbral mínimo del 80%. Si no se cumple, el despliegue se detiene.
+
+La configuración de esta etapa se encuentra en el archivo `testspec.yml`.
+
+### Etapa Build
+
+La etapa Build se encarga de la creación de la imagen de la aplicación y su almacenamiento en el registro de imágenes de contenedor Elastic Container Register (ECR) de AWS. Cada versión de la imagen se etiqueta como "latest," y la versión anterior se guarda sin etiqueta.
+
+La configuración de esta etapa se encuentra en el archivo `buildspec.yml`.
+
+### Etapa Deploy
+
+En la etapa Deploy, la aplicación se despliega en el servicio de orquestación de contenedores Kubernetes de AWS (EKS). Utilizamos la imagen más reciente etiquetada como "latest" generada en la etapa Build.
+
+Los archivos de configuración para esta etapa son `deployment.yml` y `k8s-service.yml`.
+
+### Configuración Manual en AWS API Gateway
+
+La última etapa implica la configuración manual de los servicios en el AWS API Gateway. En esta fase, se importa un Swagger con la documentación de los servicios que expone el microservicio. También se configura la gestión de políticas CORS (Cross-Origin Resource Sharing) y se definen manualmente los parámetros necesarios para los servicios.
+
+Para facilitar esta etapa, hemos documentado previamente un conjunto de acuerdos para el desarrollo de microservicios.
+
+## Beneficios
+
+Este proceso ofrece un marco organizado y automatizado para desarrollar, probar y desplegar microservicios en un entorno AWS. Asegura la calidad del código, la documentación adecuada y la gestión eficiente del despliegue. El uso de AWS CodePipeline garantiza una implementación segura y confiable de tus microservicios en la nube.
+
+
 
 
 
