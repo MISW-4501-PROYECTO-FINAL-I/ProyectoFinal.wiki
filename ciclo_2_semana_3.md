@@ -9,7 +9,7 @@
 * [Video Estrategia de versionamiento](https://uniandes.sharepoint.com/:v:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/Videos/gitflow.mp4?csf=1&web=1&e=YPX8f5)
 * [Flujo de trabajo y estrategia de versionamiento](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/gitflow)
 ## Parametrización de Integración Continua / Despliegue Continuo
-* [Video resumen](#)
+* [Video resumen](https://uniandes.sharepoint.com/:v:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/Videos/Demo_pipeline.mp4?csf=1&web=1&e=Tb4lrb)
 * [Ver Detalle](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Parametrizaci%C3%B3n-CI%E2%80%90CD)
 
 ## Sprint Backlog y asignación por integrante (10 puntos) 
