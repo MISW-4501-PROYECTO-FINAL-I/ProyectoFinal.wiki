@@ -5,7 +5,7 @@ En este proyecto se encuentra altamente optimizado utilizando AWS CodeCommit y s
 El versionamiento del código fuente se lleva a cabo en AWS CodeCommit, lo que proporciona una plataforma segura y escalable para el almacenamiento y gestión de repositorios de Git. Esto permite un control efectivo del código y habilita las tareas de Integración Continua/Entrega Continua (CI/CD) a través de AWS CodePipeline.
 
 2. **Flujo de Trabajo Basado en Gitflow:** 
-El flujo de trabajo se adhiere al estándar Gitflow, donde se trabaja en una rama feature/<rama_desarrollo> que se crea a partir de la rama develop. Los cambios se implementan en esta rama de características, y se fusionan en develop una vez que un integrante considera que el trabajo cumple con los requisitos de la Historia de Usuario (HU), pasa exitosamente las pruebas y alcanza un nivel mínimo del 90% de cobertura de código, en particular para los microservicios.
+El flujo de trabajo se adhiere al estándar Gitflow, donde se trabaja en una rama feature/<rama_desarrollo> que se crea a partir de la rama develop. Los cambios se implementan en esta rama de características, y se fusionan en develop una vez que un integrante considera que el trabajo cumple con los requisitos de la Historia de Usuario (HU), pasa exitosamente las pruebas y alcanza un nivel mínimo del 80% de cobertura de código, en particular para los microservicios. Tal como lo definimos para la estrategia de pruebas.
 
 3. **Creación de Pull Requests a Master:** 
 Cuando el código está listo para su despliegue, se crea un Pull Request (PR) dirigido a la rama master. A diferencia de un requisito estricto de aprobaciones, la aprobación del PR se basa en la revisión de un integrante del equipo, lo que permite una mayor flexibilidad y colaboración.
