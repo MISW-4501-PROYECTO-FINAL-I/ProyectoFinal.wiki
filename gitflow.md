@@ -33,9 +33,9 @@ Este enfoque garantiza que el código implementado cumpla con los estándares de
 
 4. **Patrón de Respuesta Estándar:** Las respuestas generadas por los microservicios deben seguir el patrón Result. En la definición de la respuesta, se debe incluir un objeto ResponseDto que contenga los siguientes campos:
 
-    * message: Un mensaje que describa la operación realizada.
-    * data: Los datos generados por el microservicio.
-    * errors: Cualquier información relacionada con errores o excepciones.
+    * **message:** Un mensaje que describa la operación realizada.
+    * **data:** Los datos generados por el microservicio.
+    * **errors:** Cualquier información relacionada con errores o excepciones.
 
 5. **Documentación con Swagger:** Cada microservicio debe estar debidamente documentado utilizando Swagger versión 3.0.0. La documentación Swagger proporciona información detallada sobre los endpoints, los parámetros de entrada, los tipos de respuesta y ejemplos, lo que facilita la comprensión y el consumo de los servicios por parte de otros equipos y desarrolladores.
 
