@@ -96,9 +96,9 @@ Para facilitar esta etapa, hemos documentado previamente un conjunto de acuerdos
 
 Este proceso ofrece un marco organizado y automatizado para desarrollar, probar y desplegar microservicios en un entorno AWS. Asegura la calidad del código, la documentación adecuada y la gestión eficiente del despliegue. El uso de AWS CodePipeline garantiza una implementación segura y confiable de tus microservicios en la nube.
 
-
 ## Etapas de ejecución Pipeline del microservicio Companies
-![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/5c5c6237-4a69-4aa4-a909-56f30632072b)
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/f34578aa-a638-4f89-9865-86dc5bb8431f)
+
 
 
 
