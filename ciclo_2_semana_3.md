@@ -1,6 +1,10 @@
-# Configuración del ambiente de trabajo DevOps
+# Generales
+
 * [Repositorios del proyecto](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-1)
 * [Acuerdos documento de pruebas](#)
+
+# Configuración del ambiente de trabajo DevOps
+
 ## Parametrización de integración continua / despliegue continuo (10 puntos) 
 
 ## Sprint Backlog y asignación por integrante (10 puntos) 
