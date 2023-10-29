@@ -1,26 +1,27 @@
-    #Configuración del ambiente de trabajo DevOps (55 puntos)
-    ##Parametrización de integración continua / despliegue continuo (10 puntos) 
+    # Configuración del ambiente de trabajo DevOps (55 puntos)
+tsa
+    ## Parametrización de integración continua / despliegue continuo (10 puntos) 
+fasf
+    ## Sprint Backlog y asignación por integrante (10 puntos) 
+fasdf
+    ## Commits / pullrequest (15 puntos) 
+fsdaf
+    ## Flujo de trabajo y estrategia de versionamiento (10 puntos) 
+fasdf
+    ## Ejecución de pruebas  (10 puntos) 
 
-    ##Sprint Backlog y asignación por integrante (10 puntos) 
+    ## Peer review (opcional) 
 
-    ##Commits / pullrequest (15 puntos) 
+    ## Revisión automática de código (opcional) 
 
-    ##Flujo de trabajo y estrategia de versionamiento (10 puntos) 
+    # Evidencias de avance semanal (15 puntos) 
 
-    ##Ejecución de pruebas  (10 puntos) 
+    ## Burndown chart (5 puntos) 
 
-    ##Peer review (opcional) 
+    ## Velocity chart (5 puntos) 
 
-    ##Revisión automática de código (opcional) 
+    ## Value chart (5 puntos) 
 
-    #Evidencias de avance semanal (15 puntos) 
+    # Tablero del Proyecto (15 puntos) 
 
-    ##Burndown chart (5 puntos) 
-
-    ##Velocity chart (5 puntos) 
-
-    ##Value chart (5 puntos) 
-
-    #Tablero del Proyecto (15 puntos) 
-
-    #Video con evidencias (15 puntos)
+    # Video con evidencias (15 puntos)
