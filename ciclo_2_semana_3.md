@@ -1,5 +1,4 @@
-    #Configuración del ambiente de trabajo DevOps (55 puntos) 
-
+    #Configuración del ambiente de trabajo DevOps (55 puntos)
     ##Parametrización de integración continua / despliegue continuo (10 puntos) 
 
     ##Sprint Backlog y asignación por integrante (10 puntos) 
