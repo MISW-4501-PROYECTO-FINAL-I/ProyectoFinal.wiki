@@ -1,4 +1,5 @@
 # Configuración del ambiente de trabajo DevOps (55 puntos)
+* [Repositorios del proyecto](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/repositorios)
 
 ## Parametrización de integración continua / despliegue continuo (10 puntos) 
 
