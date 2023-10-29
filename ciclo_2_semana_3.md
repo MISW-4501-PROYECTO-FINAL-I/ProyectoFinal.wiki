@@ -8,8 +8,10 @@
 * [Repositorios del proyecto](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-1)
 * [Video Estrategia de versionamiento](https://uniandes.sharepoint.com/:v:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/Videos/gitflow.mp4?csf=1&web=1&e=YPX8f5)
 * [Flujo de trabajo y estrategia de versionamiento](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/gitflow)
-## Parametrización de integración continua / despliegue continuo (10 puntos) 
-* Parametrización de Integración Continua / Despliegue Continuo
+## Parametrización de Integración Continua / Despliegue Continuo
+* [Video resumen](#)
+* [Ver Detalle](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Parametrizaci%C3%B3n-CI%E2%80%90CD)
+
 ## Sprint Backlog y asignación por integrante (10 puntos) 
 
 ## Commits / pullrequest (15 puntos) 
