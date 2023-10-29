@@ -90,6 +90,8 @@ La última etapa implica la configuración manual de los servicios en el AWS API
 
 Para facilitar esta etapa, hemos documentado previamente un conjunto de acuerdos para el desarrollo de microservicios.
 
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/d6f83a59-3de5-4dd4-b680-4e8569229690)
+
 ## Beneficios
 
 Este proceso ofrece un marco organizado y automatizado para desarrollar, probar y desplegar microservicios en un entorno AWS. Asegura la calidad del código, la documentación adecuada y la gestión eficiente del despliegue. El uso de AWS CodePipeline garantiza una implementación segura y confiable de tus microservicios en la nube.
