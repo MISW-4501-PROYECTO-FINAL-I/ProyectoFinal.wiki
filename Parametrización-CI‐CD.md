@@ -7,6 +7,10 @@
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/fe5033e7-2ced-4a97-8e18-ee4d62a34ee4)
 
+## Etapas de ejecución Pipeline del microservicio Companies
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/5c5c6237-4a69-4aa4-a909-56f30632072b)
+
+
 
 
 
