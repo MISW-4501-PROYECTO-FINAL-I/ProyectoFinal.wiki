@@ -8,7 +8,7 @@
 ## Microservicios
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/fe5033e7-2ced-4a97-8e18-ee4d62a34ee4)
 
-## Web
+## Aplicación Web
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/45e7ab1b-5ec5-4c5b-beaa-2ac5b89f0d95)
 
 # Documentación de Microservicios en AWS CodePipeline
