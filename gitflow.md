@@ -9,7 +9,7 @@ El flujo de trabajo se adhiere al estándar Gitflow, donde se trabaja en una ram
 3. **Creación de Pull Requests a Master:** 
 Cuando el código está listo para su despliegue, se crea un Pull Request (PR) dirigido a la rama master. A diferencia de un requisito estricto de aprobaciones, la aprobación del PR se basa en la revisión de un integrante del equipo, lo que permite una mayor flexibilidad y colaboración.
 
-4.** Peer Review en los Pull Requests:** 
+4. ** Peer Review en los Pull Requests:** 
 El proceso de Peer Review se activa cuando se solicita la aprobación de un PR. Si un PR no cumple con los criterios de aprobación o no pasa la revisión, se rechaza temporalmente para que se realicen las correcciones necesarias. Esto asegura la calidad del código antes de su integración en la rama master.
 
 5. **Despliegue Automatizado:** 
