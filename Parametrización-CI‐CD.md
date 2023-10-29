@@ -5,7 +5,8 @@
 * [Pipeline Companies](https://us-east-1.console.aws.amazon.com/codesuite/codepipeline/pipelines/companies-pipeline/view?region=us-east-1)
 * [Pipeline Web](https://us-east-1.console.aws.amazon.com/amplify/home?region=us-east-1#/d3oxrj24xavama)
 
-![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/e24094c3-5bf0-4dba-95f4-17ab4113a804)
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/fe5033e7-2ced-4a97-8e18-ee4d62a34ee4)
+
 
 
 
