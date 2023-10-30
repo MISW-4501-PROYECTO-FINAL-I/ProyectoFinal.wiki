@@ -10,8 +10,9 @@
 
 # Configuración del ambiente de trabajo DevOps
 * [Repositorios del proyecto](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-1)
-* [Video Estrategia de versionamiento](https://uniandes.sharepoint.com/:v:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/Videos/gitflow.mp4?csf=1&web=1&e=YPX8f5)
+* [Video Estrategia de versionamiento](https://uniandes.sharepoint.com/:v:/s/ProyectoFinal179/Ea10ZH5Gy4xMqDuMlVnT_qUBQ0DFV6OXbnW_9ZHhyT4nTQ?e=UuflbB)
 * [Flujo de trabajo y estrategia de versionamiento](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/gitflow)
+
 ## Parametrización de Integración Continua / Despliegue Continuo
 * [Video resumen](https://uniandes.sharepoint.com/:v:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/Videos/Demo_pipeline.mp4?csf=1&web=1&e=Tb4lrb)
 * [Ver detalle del pipeline](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Parametrizaci%C3%B3n-CI%E2%80%90CD)
