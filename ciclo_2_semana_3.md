@@ -5,6 +5,7 @@
 * [Acuerdos Estrategia de pruebas](https://uniandes.sharepoint.com/:w:/s/ProyectoFinal179/Ed52rU3on-xBmqR2h62grVcBxEq5YE9SB4fgGKxd_jX5KA?e=Ha7acE)
 * [Propuesta alcance Proyecto final 2](https://uniandes.sharepoint.com/:w:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/Sprint%202/propuesta%20proyecto%20II.docx?d=w5e8061c3c6654383a9e2ce511faa17ad&csf=1&web=1&e=u9SSaP)
 # Productos
+* [Video demo versión móvil y web](https://uniandes.sharepoint.com/:v:/s/ProyectoFinal179/ETOdVGxVN_9LnvFArpkZhpwBIovWPZ5IfZuxbPsgWszfEg?e=1nH1VT)
 * [Aplicación Web](https://master.d3oxrj24xavama.amplifyapp.com/auth/login)
 * [APK](https://uniandes.sharepoint.com/:u:/s/ProyectoFinal179/EXldR9Xn8yZFnE_13jzVlLUBx1h_foE5fOaoA3oVxJYYRQ?e=uioPhz)
 
