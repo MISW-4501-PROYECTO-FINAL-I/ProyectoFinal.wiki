@@ -9,6 +9,18 @@
 * [Aplicación Web](https://master.d3oxrj24xavama.amplifyapp.com/auth/login)
 * [APK](https://uniandes.sharepoint.com/:u:/s/ProyectoFinal179/EXldR9Xn8yZFnE_13jzVlLUBx1h_foE5fOaoA3oVxJYYRQ?e=uioPhz)
 
+### Acceso a las aplicaciones
+
+Para poder ingresar y realizar pruebas en las aplicaciones, al momento de hacer login en el campo email debe estar la palabra "_compañia_", "_candidato_" o "_abcjobs_" para simular el acceso mediante roles. En el campo contraseña puede ir cualquier valor. por ejemplo: 
+
+* compañia: ingresar como una compañía
+* candidato: ingresar como candidato
+* abcjobs: ingresar como funcionario o empleado de ABC Jobs
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/9912a875-0518-499a-9200-e993b6c80076)
+
+**Nota:** pueden presentarse inconsistencias al momento de cambiar de rol debido a que se trata de una simple simulación, no es la implementación final de dicha funcionalidad.
+
 # Configuración del ambiente de trabajo DevOps
 * [Repositorios del proyecto](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-1)
 * [Video Estrategia de versionamiento](https://uniandes.sharepoint.com/:v:/s/ProyectoFinal179/Ea10ZH5Gy4xMqDuMlVnT_qUBQ0DFV6OXbnW_9ZHhyT4nTQ?e=UuflbB)
