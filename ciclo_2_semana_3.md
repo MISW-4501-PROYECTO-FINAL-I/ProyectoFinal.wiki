@@ -98,7 +98,7 @@ Por último, se menciona que se utilizó un **diseño y estetica minimalista** y
 
 # Evidencias de avance semanal
 
-[Datos graficas](https://uniandes.sharepoint.com/:x:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/Graficas%20evidencias.xlsx?d=we13c6d6608ef4bdc8e5ec00d8a8d80b8&csf=1&web=1&e=n1zLnf)
+[Datos graficas](https://uniandes.sharepoint.com/:x:/s/ProyectoFinal179/EWZtPOHvCNxLjl7ADYqNgLgB67d9mxiA5sjI_aCTKzunog?e=GkfWIi)
 
 ## Burndown chart
 
