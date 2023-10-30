@@ -79,9 +79,18 @@ En todas las vistas se implementó el **patrón visibilidad del estado del siste
 
 ### Pruebas de usabilidad aplicación Móvil
 
-En la vista de detalle de una prueba, se utilizó un menú de acordeón para agrupar las preguntas de una prueba. En caso de que el usuario despliegue (4) el acordeón, ve el detalle de la pregunta con sus opciones de respuestas (3). Por su parte, en el header del acordeón se muestra un icono de color que le indica al usuario si la pregunta fue correcta (1) o fallada (2), sin necesidad de expandir el detalle. 
+En la vista de detalle de una prueba, se utilizó un menú de acordeón para agrupar las preguntas de una prueba. En caso de que el usuario despliegue (4) el acordeón, ve el detalle de la pregunta con sus opciones de respuestas (3). Por su parte, en el header del acordeón se muestra un icono de check de color verde que le indica al usuario si la pregunta fue correcta (1) o un icono de equis (x) de color rojo si la pregunta fue fallada (2), sin necesidad de expandir el detalle. 
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/ab190356-e7cd-4ebf-80fc-9167e82fe311)
+
+Así como en la aplicación web, en la aplicación móvil se aplicó el **patrón retroalimentación de entrada** que premite prevenir errores al diligenciar información en los diferentes formularios, en este caso, al agrega una experiencia laboral.
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/cfcae3aa-e953-4422-834d-5438aa093ba9)
+
+Por último, se menciona que se utilizó un **diseño y estetica minimalista** y se tuvo en cuenta el uso de _estandares conocidos_, que permite al usuario operar la aplicación mediante tabs tanto en el menú principal (2) como en el detalle de su información (1). También se dispuso de un botón flotante para acceder rápidamente a la creación de un recurso (4). Desde todas las vistas o pantallas, se tiene acceso al menú principal (3) en la parte superior izquierda, o desplazando de izquierda a derecha en cualquier parte tactil de la aplicación. 
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/23879311-f816-4d6a-a5da-b9fd95d4923a)
+
 
 
 ## Peer review (opcional) 
