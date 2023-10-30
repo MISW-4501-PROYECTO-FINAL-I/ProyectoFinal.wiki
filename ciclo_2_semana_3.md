@@ -119,7 +119,7 @@ Por último, se menciona que se utilizó un **diseño y estetica minimalista** y
 * [Tareas generales](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1) 
 
 ## Tareas Historias de usuario
-* [Video resumen](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1)
+* [Video resumen](https://uniandes.sharepoint.com/:v:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/Videos/tablero%20jira.mp4?csf=1&web=1&e=mbTKsp)
 * [Historias de usuario](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1)
 
 # Video con evidencias
