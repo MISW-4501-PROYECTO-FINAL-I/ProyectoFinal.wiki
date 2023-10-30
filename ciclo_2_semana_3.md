@@ -115,7 +115,7 @@ Por último, se menciona que se utilizó un **diseño y estetica minimalista** y
 
 # Tableros del Proyecto
 ## Tareas Generales
-* [Video resumen](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1)
+* [Video resumen](https://uniandes.sharepoint.com/:v:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/Videos/tablero%20github.mp4?csf=1&web=1&e=GfXrug)
 * [Tareas generales](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1) 
 
 ## Tareas Historias de usuario
