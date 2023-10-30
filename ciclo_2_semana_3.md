@@ -3,6 +3,8 @@
 * [Planeación Sprint 2](https://uniandes.sharepoint.com/:w:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/Sprint%202/propuesta%20proyecto%20II.docx?d=w5e8061c3c6654383a9e2ce511faa17ad&csf=1&web=1&e=vW3eqA)
 * [Velocidad del equipo](https://uniandes.sharepoint.com/:x:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/Sprint%202/MISW-DA-CalculoVelocidad.xlsx?d=w9e02f30c845d46c68f85bd1bc8f0b0f7&csf=1&web=1&e=uQWlN6)
 * [Acuerdos Estrategia de pruebas](https://uniandes.sharepoint.com/:w:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/estrategia-pruebas_ciclo2.docx?d=w4dad76de9fe841ec9aa47687ada0ad57&csf=1&web=1&e=dALh4F)
+* [Aplicación Web](https://master.d3oxrj24xavama.amplifyapp.com/auth/login)
+* [APK]()
 
 # Configuración del ambiente de trabajo DevOps
 * [Repositorios del proyecto](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-1)
