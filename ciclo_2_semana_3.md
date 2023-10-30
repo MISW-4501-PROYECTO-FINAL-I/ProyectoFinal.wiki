@@ -92,11 +92,6 @@ Por último, se menciona que se utilizó un **diseño y estetica minimalista** y
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/23879311-f816-4d6a-a5da-b9fd95d4923a)
 
 
-
-## Peer review (opcional) 
-
-## Revisión automática de código (opcional) 
-
 # Evidencias de avance semanal
 
 [Datos graficas](https://uniandes.sharepoint.com/:x:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/Graficas%20evidencias.xlsx?d=we13c6d6608ef4bdc8e5ec00d8a8d80b8&csf=1&web=1&e=n1zLnf)
