@@ -55,7 +55,34 @@
 
 [commits](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/mobile-frontend/graph?region=us-east-1)
 
-## Ejecución de pruebas  (10 puntos) 
+## Ejecución de pruebas
+
+De acuerdo con el plan de pruebas establecido, en esta se implementaron pruebas de usabilidad para ambas aplicaciones (web y móvil). A continuación mostramos los resultados:
+
+### Pruebas de usabilidad aplicación Web
+
+Como se muestra en la imagen, aplicamos el **patrón de retroalimentación de entrada** que permite la prevención de errores y dar visibilidad del estado del sistema. En este caso en particular se muestra al usuario los errores para cada uno de los inputs del formulario.
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/21da35f3-b73a-469a-8505-c732364a0e91)
+
+Igualmente, se muestran alertas que permiten notificar al usuario el cambio o estado de una acción en concreto, como la creación exitosa de un proyecto.
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/b1806f83-d53b-4669-a064-24c431a46e3c)
+
+Por otra parte, se implementó el **patrón alternar colores en las filas** que permite separar visualmente las filas de aspecto similar en tabla que lista las entrevistas del usuario para identificar los valores de cada fila
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/b49b1603-73c8-4761-be76-3706b01f25a2)
+
+En todas las vistas se implementó el **patrón visibilidad del estado del sistema** que permite al usuario identificar en dónde se encuentra ubicado mientras navega por las diferente opciones. Como se observa en la figura, el usuario se encuentra posicionado en la ruta Home -> Proyectos-> Editar proyecto, permitiendo volver facilmente a una ubicación anterior.
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/2bc2beb1-9dee-4e5b-8de4-8e0df361eb9a)
+
+### Pruebas de usabilidad aplicación Móvil
+
+En la vista de detalle de una prueba, se utilizó un menú de acordeón para agrupar las preguntas de una prueba. En caso de que el usuario despliegue (4) el acordeón, ve el detalle de la pregunta con sus opciones de respuestas (3). Por su parte, en el header del acordeón se muestra un icono de color que le indica al usuario si la pregunta fue correcta (1) o fallada (2), sin necesidad de expandir el detalle. 
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/ab190356-e7cd-4ebf-80fc-9167e82fe311)
+
 
 ## Peer review (opcional) 
 
