@@ -124,4 +124,4 @@ Por último, se menciona que se utilizó un **diseño y estetica minimalista** y
 * [Historias de usuario](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1)
 
 # Video con evidencias
-* [Showcase](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1)
+* [Showcase](https://voicethread.com/share/25192830/)
