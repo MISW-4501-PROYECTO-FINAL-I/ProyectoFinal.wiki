@@ -28,12 +28,15 @@
 # Retrospectiva (5 puntos) 
 ## Retrospective Template
 
-| Drop    | Add     | Keep               | Improve               |
-|---------|---------|--------------------|-----------------------|
-| * Example | * Example | * Example            | * Example               |
-| * Example | * Example | * Example            | * Example               |
-| * Example | * Example | * Example            | * Example               |
+## Retrospective Template
 
+| Drop                                      | Add                                                     | Keep                                         | Improve                                                                      |
+|-------------------------------------------|---------------------------------------------------------|----------------------------------------------|------------------------------------------------------------------------------|
+| - Hacer tareas que no están en el backlog | - Adquirir más conocimientos sobre las herramientas que se van a necesitar en el sprint y de las cuales no se tiene conocimiento. | - Mantener la intensity de trabajo semanal, to not accumulate activities over the weekend. | - Start with the highest-value tasks. - Follow the agreements for naming variables and development components. - If there are inconsistencies in user stories, address them. - Prioritize higher-value user stories. - Properly document user stories. - Review the details of user stories before starting them. |
+| - No mirar lo que está maquetado contra lo que está en los modelos de arquitectura. |                                                 | - Periodic synchronous meetings.              | -                                                                          |
+|                                           |                                                         | - Initiative with assigned tasks.             | -                                                                          |
+|                                           |                                                         | - Proactivity.                                | -                                                                          |
+|                                           |                                                         | - Teamwork.                                   | -                                                                          |
 
 # Historias de usuario detalladas del Sprint 3 (20 puntos) 
 
