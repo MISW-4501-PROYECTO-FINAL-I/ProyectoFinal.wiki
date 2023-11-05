@@ -1,14 +1,12 @@
-# Evidencias de avance DevOps (25 puntos) 
+# Evidencias de avance DevOps (25 puntos)
 
-* Commits / pull request (10 puntos) 
-
+* Commits / pull request (10 puntos)
 * Flujo de trabajo y estrategia de versionamiento  (5 puntos) 
-
+* Peer review (opcional)
+* Revisión automática de código (opcional) 
 # Ejecución de pruebas  (10 puntos) 
 
-* Peer review (opcional) 
-
-* Revisión automática de código (opcional) 
+* [Implementación Pruebas De Usabilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/implementacion_pruebas_de_usabilidad)
 
 # Evidencias de cierre sprint (30 puntos) 
 
