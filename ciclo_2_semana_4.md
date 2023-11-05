@@ -26,6 +26,14 @@
 * Code coverage chart (5 puntos) 
 
 # Retrospectiva (5 puntos) 
+## Retrospective Template
+
+| Drop    | Add     | Keep               | Improve               |
+|---------|---------|--------------------|-----------------------|
+| * Example | * Example | * Example            | * Example               |
+| * Example | * Example | * Example            | * Example               |
+| * Example | * Example | * Example            | * Example               |
+
 
 # Historias de usuario detalladas del Sprint 3 (20 puntos) 
 
