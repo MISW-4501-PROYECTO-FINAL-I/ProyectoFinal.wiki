@@ -2,6 +2,9 @@
 
 * [Enlace wiki](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/ciclo_2_semana_4)
 
+# Avances Atributos de Calidad
+* [Disponibilidad](#)
+
 # Evidencias de avance DevOps
 
 * [Repositorios del proyecto](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-1)
