@@ -19,6 +19,8 @@
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/04d9bf0e-e513-4d69-b247-10d4157c4a15)
 
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/75996d57-c504-4023-8b44-10047d7e2091)
+
 * [Otra]()
 
 
