@@ -1,6 +1,6 @@
-# Evidencias de avance DevOps (25 puntos)
+# Evidencias de avance DevOps
 
-* Commits / pull request (10 puntos)
+* Commits / pull request
 * [Flujo de trabajo y estrategia de versionamiento](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/gitflow)
 * Peer review (opcional)
 * [Revisión automática de código](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/analisis_estatico_de_codigo)
@@ -12,26 +12,26 @@
 * [Implementación pruebas de usabilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/implementacion_pruebas_de_usabilidad)
 * [Pruebas de rendimiento](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/pruebas_de_rendimiento)
 
-# Evidencias de cierre sprint (30 puntos) 
+# Evidencias de cierre sprint
 
-* Burndown chart (5 puntos) 
+* Burndown chart
 
-* Velocity chart (5 puntos) 
+* Velocity chart
 
-* Value chart (5 puntos) 
+* Value chart
 
-* Release burndown chart (5 puntos) 
+* Release burndown chart
 
-* Code coverage chart (5 puntos) 
+* Code coverage chart
 
 # Retrospectiva
 
 * [Retrospectiva Feedback](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/retrospectiva)
 
-# Historias de usuario detalladas del Sprint 3 (20 puntos) 
+# Historias de usuario detalladas del Sprint 3
 
-# Detalle de las historias de usuario del Sprint 3 (20 puntos) 
+# Detalle de las historias de usuario del Sprint 3
 
-# Tablero del Proyecto (10 puntos) 
+# Tablero del Proyecto
 
-# Video con evidencias incluido funcionalidad (15 puntos)
+# Video con evidencias incluido funcionalidad
