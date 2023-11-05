@@ -1,5 +1,11 @@
 # Pipeline Microservicios Api REST y Web
 
+* [Pipelines](https://us-east-1.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-1&pipelines-meta=eyJmIjp7InRleHQiOiIifSwicyI6eyJwcm9wZXJ0eSI6InVwZGF0ZWQiLCJkaXJlY3Rpb24iOi0xfSwibiI6MTAsImkiOjB9)
+
+* [Api Gateway](https://us-east-1.console.aws.amazon.com/apigateway/main/apis/1v3km6juul/resources?api=1v3km6juul&region=us-east-1)
+
+## Microservicios
+
 * [Pipeline Tests](https://us-east-1.console.aws.amazon.com/codesuite/codepipeline/pipelines/tests-pipeline/view?region=us-east-1)
 * [Pipeline Matchmaking Engine](https://us-east-1.console.aws.amazon.com/codesuite/codepipeline/pipelines/matchmaking-engine-pipeline/view?region=us-east-1)
 * [Pipeline Validators](https://us-east-1.console.aws.amazon.com/codesuite/codepipeline/pipelines/validators-pipeline/view?region=us-east-1)
@@ -12,8 +18,7 @@
 * [Pipeline Companies](https://us-east-1.console.aws.amazon.com/codesuite/codepipeline/pipelines/companies-pipeline/view?region=us-east-1)
 * [Pipeline Web](https://us-east-1.console.aws.amazon.com/amplify/home?region=us-east-1#/d3oxrj24xavama)
 
-## Microservicios
-![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/fe5033e7-2ced-4a97-8e18-ee4d62a34ee4)
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/5956acb1-cb68-439e-a72a-a6d5fabbaedc)
 
 ## Aplicación Web
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/45e7ab1b-5ec5-4c5b-beaa-2ac5b89f0d95)
