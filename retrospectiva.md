@@ -1,14 +1,14 @@
-## Retrospective Feedback
+# Retrospective Feedback - Semana 4
 
-### Drop
+## Drop
 - Tareas que no están en el backlog: Evitar realizar tareas que no están planificadas en el backlog para mantener el enfoque en las metas establecidas.
 
 - Comparación entre maquetado y modelos de arquitectura: No descuidar la verificación de que el trabajo de maquetado sea coherente con los modelos de arquitectura para evitar desviaciones.
 
-### Add
+## Add
 - Adquirir más conocimientos sobre herramientas: Buscar oportunidades para adquirir conocimientos sobre las herramientas necesarias para el sprint cuando haya carencias en ese aspecto.
 
-### Improve
+## Improve
 - Priorizar tareas de mayor valor: Dar prioridad a las tareas que aportan un mayor valor al proyecto para optimizar la entrega.
 
 - Cumplir acuerdos de nombramiento: Seguir de manera rigurosa los acuerdos establecidos para el nombramiento de variables y componentes en desarrollo.
@@ -21,7 +21,7 @@
 
 - Revisar el detalle de las historias de usuario antes de iniciarlas: Realizar una revisión minuciosa de las historias de usuario antes de comenzar su desarrollo.
 
-### Keep
+## Keep
 - Mantener intensidad de trabajo semanal: Continuar con el ritmo de trabajo semanal para evitar acumulación de actividades hacia el fin de semana.
 
 - Reuniones sincrónicas periódicas: Mantener reuniones periódicas para una comunicación efectiva y seguimiento del progreso.
