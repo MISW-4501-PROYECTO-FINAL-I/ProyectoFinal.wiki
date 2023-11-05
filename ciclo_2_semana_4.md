@@ -43,7 +43,14 @@
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/fbba04fe-3d8a-4f87-94a6-61a0de9385ba)
 
-#### Evidencias resumen ejecución de los test para cada uno de los proyectos
+#### Evidencias resumen ejecución de los test unitarios para cada uno de los proyectos
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/ee57ed50-354f-4945-b1f4-65fea360059e)
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/2c8ae18e-f87c-411a-bc19-efe77996a05d)
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/965c4c42-8d6f-463d-84c5-3ddd87794b73)
+
 
 # Retrospectiva
 
