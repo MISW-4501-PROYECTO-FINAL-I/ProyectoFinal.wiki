@@ -30,13 +30,29 @@
 
 ## Retrospective Template
 
-| Drop                                      | Add                                                     | Keep                                         | Improve                                                                      |
-|-------------------------------------------|---------------------------------------------------------|----------------------------------------------|------------------------------------------------------------------------------|
-| - Hacer tareas que no están en el backlog | - Adquirir más conocimientos sobre las herramientas que se van a necesitar en el sprint y de las cuales no se tiene conocimiento. | - Mantener la intensity de trabajo semanal, to not accumulate activities over the weekend. | - Start with the highest-value tasks. - Follow the agreements for naming variables and development components. - If there are inconsistencies in user stories, address them. - Prioritize higher-value user stories. - Properly document user stories. - Review the details of user stories before starting them. |
-| - No mirar lo que está maquetado contra lo que está en los modelos de arquitectura. |                                                 | - Periodic synchronous meetings.              | -                                                                          |
-|                                           |                                                         | - Initiative with assigned tasks.             | -                                                                          |
-|                                           |                                                         | - Proactivity.                                | -                                                                          |
-|                                           |                                                         | - Teamwork.                                   | -                                                                          |
+## Retrospective Feedback
+
+### Drop
+- Hacer tareas que no están en el backlog
+- No mirar lo que está maquetado contra lo que está en los modelos de arquitectura.
+
+### Add
+- Adquirir más conocimientos sobre las herramientas que se van a necesitar en el sprint y de las cuales no se tiene conocimiento.
+
+### Improve
+- Iniciar por las tareas de más valor.
+- Seguir los acuerdos para el nombramiento de variables y componentes en desarrollo.
+- Si hay inconsistencias en las historias de usuario, manifestarlo.
+- Priorizar las historias de usuario de más valor.
+- Documentar adecuadamente las historias de usuarios.
+- Revisar el detalle de las historias de usuario antes de iniciarlas.
+
+### Keep
+- Mantener la intensidad de trabajo semanal, para no llegar al fin de semana con actividades acumuladas.
+- Reuniones sincrónicas periódicas.
+- Iniciativa con las tareas asignadas.
+- Proactividad.
+- Trabajo en equipo.
 
 # Historias de usuario detalladas del Sprint 3 (20 puntos) 
 
