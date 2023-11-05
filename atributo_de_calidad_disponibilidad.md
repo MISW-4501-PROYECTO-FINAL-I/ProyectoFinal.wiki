@@ -22,6 +22,11 @@
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/75996d57-c504-4023-8b44-10047d7e2091)
 
 * [ABCJ-65: Motor de emparejamiento fuera de operación](https://proyecto-final-15.atlassian.net/browse/ABCJ-65)
+**Punto de sensibilidad:** Se busca que el Motor de Emparejamiento (**Matchmaking Engine**) se recupere ante la falla automáticamente, esto para garantizar la alta disponibilidad y producir el mínimo de errores.
+
+**Estrategia:** Se configura el numero de replicas del componente para que si falla, automáticamente la carga se pase a la replica. Esto se consigue con las estrategias de despliegue de EKS de AWS. Esta configuración se encuentra en el archivo **k8s-service.yml** del repositorio. 
+
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/cc99d4b1-b685-4084-ab70-c0b47b91acd3)
 
 
 Como estrategia para controlar cuando un Motor de Emparejamiento produce se hace una serie de validaciones
