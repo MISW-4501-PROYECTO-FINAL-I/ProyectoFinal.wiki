@@ -35,9 +35,13 @@ Se ejecutó  manualmente el proyecto de CodeBuild para asegurarnos  de que todo 
 
 En esta imagen podemos observar que el microservicio se encuentra en un estado "Passed", no hay errores críticos en el código, pero hay que tomar remediaciones en cuanto a la seguridad, ya que se han encontrado 6 vulnerabilidades. Es importante revisar las vulnerabilidades y seguridad del código.
 
+#### Configuración de SonarCloud para la Aplicación Web:
+
+Se llevó a cabo un proceso similar para la aplicación web, asegurándose de integrar el análisis estático de código a través de SonarCloud.
+Los detalles específicos de la configuración se encuentran documentados en el panel de proyecto correspondiente en SonarCloud, accesible mediante el enlace proporcionado en la interfaz de usuario.
+
+En el repositorio "app-web-fronted" ha fallado en el análisis de calidad del código, ya que se han encontrado 28 errores críticos. Aunque no se han encontrado vulnerabilidades críticas y no hay Bad Smells de código, sin embargo se necesita una mejora en la calidad del código. La cobertura de pruebas es mejor en comparación con el proyecto anterior, pero aún se puede mejorar. Se debe abordar los errores identificados para garantizar la calidad del código.
 
 
 
-
-### Perfilamiento App Móvil con Android Studio 
 
