@@ -29,7 +29,7 @@ Se ejecutó  manualmente el proyecto de CodeBuild para asegurarnos  de que todo 
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/9b00f721-6298-4f3e-b285-e9d52c5a9693)
 
-Finalizado el proceso ya tenemos disponibles los resultados en SonarCloud 
+4. Finalizado el proceso ya tenemos disponibles los resultados en SonarCloud 
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/132424e0-4611-451e-90f5-0f0761699df9)
 
