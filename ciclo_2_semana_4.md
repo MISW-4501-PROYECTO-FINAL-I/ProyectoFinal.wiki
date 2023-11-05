@@ -26,31 +26,40 @@
 * Code coverage chart (5 puntos) 
 
 # Retrospectiva (5 puntos) 
----
-## Drop
-- Hacer tareas que no están en el backlog
-- No mirar lo que está maquetado contra lo que está en los modelos de arquitectura.
+## Retrospective Feedback
 
----
-## Add
-- Adquirir más conocimientos sobre las herramientas que se van a necesitar en el sprint y de las cuales no se tiene conocimiento.
+### Drop
+- Tareas que no están en el backlog: Evitar realizar tareas que no están planificadas en el backlog para mantener el enfoque en las metas establecidas.
 
----
-## Improve
-- Iniciar por las tareas de más valor.
-- Seguir los acuerdos para el nombramiento de variables y componentes en desarrollo.
-- Si hay inconsistencias en las historias de usuario, manifestarlo.
-- Priorizar las historias de usuario de más valor.
-- Documentar adecuadamente las historias de usuarios.
-- Revisar el detalle de las historias de usuario antes de iniciarlas.
+- Comparación entre maquetado y modelos de arquitectura: No descuidar la verificación de que el trabajo de maquetado sea coherente con los modelos de arquitectura para evitar desviaciones.
 
----
-## Keep
-- Mantener la intensidad de trabajo semanal, para no llegar al fin de semana con actividades acumuladas.
-- Reuniones sincrónicas periódicas.
-- Iniciativa con las tareas asignadas.
-- Proactividad.
-- Trabajo en equipo.
+### Add
+- Adquirir más conocimientos sobre herramientas: Buscar oportunidades para adquirir conocimientos sobre las herramientas necesarias para el sprint cuando haya carencias en ese aspecto.
+
+### Improve
+- Priorizar tareas de mayor valor: Dar prioridad a las tareas que aportan un mayor valor al proyecto para optimizar la entrega.
+
+- Cumplir acuerdos de nombramiento: Seguir de manera rigurosa los acuerdos establecidos para el nombramiento de variables y componentes en desarrollo.
+
+- Comunicar inconsistencias en historias de usuario: Fomentar la comunicación de inmediato en caso de detectar inconsistencias en las historias de usuario.
+
+- Priorizar historias de usuario de alto valor: Enfocarse en priorizar las historias de usuario que aportan el mayor valor al producto.
+
+- Documentar adecuadamente las historias de usuario: Asegurarse de que las historias de usuario estén debidamente documentadas para una comprensión clara.
+
+- Revisar el detalle de las historias de usuario antes de iniciarlas: Realizar una revisión minuciosa de las historias de usuario antes de comenzar su desarrollo.
+
+### Keep
+- Mantener intensidad de trabajo semanal: Continuar con el ritmo de trabajo semanal para evitar acumulación de actividades hacia el fin de semana.
+
+- Reuniones sincrónicas periódicas: Mantener reuniones periódicas para una comunicación efectiva y seguimiento del progreso.
+
+- Iniciativa con las tareas asignadas: Fomentar la iniciativa en la ejecución de las tareas asignadas.
+
+- Proactividad: Seguir promoviendo la proactividad en el equipo.
+
+- Trabajo en equipo: Continuar fomentando un ambiente de trabajo en equipo colaborativo.
+
 
 # Historias de usuario detalladas del Sprint 3 (20 puntos) 
 
