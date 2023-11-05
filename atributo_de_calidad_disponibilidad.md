@@ -31,10 +31,13 @@
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/cc99d4b1-b685-4084-ab70-c0b47b91acd3)
 
+* [ABCJ-66: Motor de emparejamiento enmascara error](https://proyecto-final-15.atlassian.net/browse/ABCJ-66)
 
-Como estrategia para controlar cuando un Motor de Emparejamiento produce se hace una serie de validaciones
+**Punto de sensibilidad:** Se desea que si hay un error al realizar una busqueda de candidatos el usuario no se entere de que lo hubo.
 
-![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/7147c6ff-0dd2-4815-bbca-786b5d985a27)
-* []()
+**Estrategia:** Para cada una de las peticiones que se hace desde Validador hacia el motor de emparejamiento, si hay un error este se capture y se enmascare. Ademas, si llegase a fallar uno, la respuesta se obtiene de los otros dos Motor.
+
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/71049f7c-7002-4975-a5dc-ce221f33bec2)
+
 
 
