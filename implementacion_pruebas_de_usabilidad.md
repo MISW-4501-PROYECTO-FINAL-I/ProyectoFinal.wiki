@@ -1,4 +1,14 @@
-### Pruebas de usabilidad aplicación Web
+# Pruebas de Usabilidad
+Destacamos varios patrones de diseño y características que mejoran la usabilidad y la experiencia del usuario en la aplicación, tanto en la versión web como en la versión móvil.
+
+* Retroalimentación de entrada
+* Patrón de alternar colores en las filas de la tabla
+* Visibilidad del estado del sistema
+* Menú de acordeón en la vista de detalle de una prueba
+* Retroalimentación de entrada en la aplicación móvil
+* Diseño minimalista y uso de estándares conocidos
+
+## Pruebas de usabilidad aplicación Web
 
 Como se muestra en la imagen, aplicamos el **patrón de retroalimentación de entrada** que permite la prevención de errores y dar visibilidad del estado del sistema. En este caso en particular se muestra al usuario los errores para cada uno de los inputs del formulario.
 
@@ -16,7 +26,7 @@ En todas las vistas se implementó el **patrón visibilidad del estado del siste
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/2bc2beb1-9dee-4e5b-8de4-8e0df361eb9a)
 
-### Pruebas de usabilidad aplicación Móvil
+## Pruebas de usabilidad aplicación Móvil
 
 En la vista de detalle de una prueba, se utilizó un menú de acordeón para agrupar las preguntas de una prueba. En caso de que el usuario despliegue (4) el acordeón, ve el detalle de la pregunta con sus opciones de respuestas (3). Por su parte, en el header del acordeón se muestra un icono de check de color verde que le indica al usuario si la pregunta fue correcta (1) o un icono de equis (x) de color rojo si la pregunta fue fallada (2), sin necesidad de expandir el detalle. 
 
