@@ -26,20 +26,17 @@
 * Code coverage chart (5 puntos) 
 
 # Retrospectiva (5 puntos) 
-## Retrospective Template
-
-## Retrospective Template
-
-## Retrospective Feedback
-
-### Drop
+---
+## Drop
 - Hacer tareas que no están en el backlog
 - No mirar lo que está maquetado contra lo que está en los modelos de arquitectura.
 
-### Add
+---
+## Add
 - Adquirir más conocimientos sobre las herramientas que se van a necesitar en el sprint y de las cuales no se tiene conocimiento.
 
-### Improve
+---
+## Improve
 - Iniciar por las tareas de más valor.
 - Seguir los acuerdos para el nombramiento de variables y componentes en desarrollo.
 - Si hay inconsistencias en las historias de usuario, manifestarlo.
@@ -47,7 +44,8 @@
 - Documentar adecuadamente las historias de usuarios.
 - Revisar el detalle de las historias de usuario antes de iniciarlas.
 
-### Keep
+---
+## Keep
 - Mantener la intensidad de trabajo semanal, para no llegar al fin de semana con actividades acumuladas.
 - Reuniones sincrónicas periódicas.
 - Iniciativa con las tareas asignadas.
