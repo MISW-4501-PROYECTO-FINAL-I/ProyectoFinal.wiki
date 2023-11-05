@@ -9,6 +9,9 @@
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/3a112d6d-4ac4-47e8-af53-461cc4a08bf8)
 
 **Validar la respuesta de los tres componentes**
+* Caso 1: Los tres componentes retornan la misma respuesta
+* Caso 2: Uno de los tres da una respuesta distinta
+* Caso 3: Los tres dan una respuesta distinta
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/72440863-5600-411c-804a-1768906d265a)
 
