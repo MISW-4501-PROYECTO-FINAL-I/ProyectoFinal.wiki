@@ -7,7 +7,7 @@
 * [Repositorios del proyecto](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-east-1)
 * [Commits / Pull Request](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/commits_and_pull_request)
 * [Flujo de trabajo y estrategia de versionamiento](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/gitflow)
-* Peer review (opcional)
+* [Peer Review](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/peer_review)
 * [Revisión automática de código](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/analisis_estatico_de_codigo)
 * [Pipelines del proyecto](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Parametrizaci%C3%B3n-CI%E2%80%90CD)
 
