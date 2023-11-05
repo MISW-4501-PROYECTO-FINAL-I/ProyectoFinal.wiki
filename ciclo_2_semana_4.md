@@ -5,7 +5,7 @@
 * Peer review (opcional)
 * Revisión automática de código (opcional) 
 # Ejecución de pruebas  (10 puntos) 
-
+* [Análisis Estático de Código](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/analisis_estatico_de_codigo)
 * [Implementación Pruebas De Usabilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/implementacion_pruebas_de_usabilidad)
 
 # Evidencias de cierre sprint (30 puntos) 
