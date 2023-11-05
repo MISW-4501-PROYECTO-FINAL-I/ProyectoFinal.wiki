@@ -4,7 +4,7 @@
 
 # Evidencias de avance DevOps
 
-* Commits / pull request
+* [Commits / Pull Request](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/commits_and_pull_request)
 * [Flujo de trabajo y estrategia de versionamiento](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/gitflow)
 * Peer review (opcional)
 * [Revisión automática de código](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/analisis_estatico_de_codigo)
