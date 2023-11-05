@@ -1,10 +1,17 @@
-# atributo_de_calidad_disponibilidad
+# Atributo Disponibilidad
 
 # Historias de arquitectura
 * [ABCJ-68: Motor de emparejamiento produce respuesta errónea](https://proyecto-final-15.atlassian.net/browse/ABCJ-68)
 
+**Punto de sensibilidad:** Se busca que el componente validador (**Validator**) detecte las respuestas erróneas producidas por la lógica del motor el 100% de las veces. Este segundo componente se comunica con el componente perfiles (**Profiles**), encargado de la consulta de los candidatos en la base de datos con las coincidencias. A medida que crece la base de clientes el motor de emparejamiento (**Matchmaking Engine**) puede fallar y el componente validador debe garantizar que esto no ocurra.
 
+**Despliegue de los tres Motor de Emparejamiento**
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/3a112d6d-4ac4-47e8-af53-461cc4a08bf8)
+
+**Validar la respuesta de los tres componentes**
+
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/72440863-5600-411c-804a-1768906d265a)
+
 
 
 * [Otra]()
