@@ -9,7 +9,7 @@
 * [Flujo de trabajo y estrategia de versionamiento](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/gitflow)
 * Peer review (opcional)
 * [Revisión automática de código](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/analisis_estatico_de_codigo)
-* [Pipeline del proyecto](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Parametrizaci%C3%B3n-CI%E2%80%90CD)
+* [Pipelines del proyecto](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Parametrizaci%C3%B3n-CI%E2%80%90CD)
 
 # Ejecución de pruebas
 
