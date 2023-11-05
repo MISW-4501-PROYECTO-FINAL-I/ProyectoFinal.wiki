@@ -1,6 +1,6 @@
 # Análisis estático de código
 
-De acuerdo con el plan de pruebas establecido para la semana 4, se implementó la configuración necesaria para integrar el análisis de uno de nuestros microservicios, así como de la app web, en el caso de la versión móvil usamos Android Studio para el perfilamiento:
+Integrar el análisis de uno de nuestros microservicios y de la aplicación web utilizando SonarCloud. La configuración y perfilamiento se llevaron a cabo utilizando Android Studio para la versión móvil y otros medios específicos para los microservicios y la aplicación web.
 
 ### Integración con SonarCloud
 
@@ -8,20 +8,26 @@ Con el fin de realizar esta actividad se implementaron los siguientes pasos:
 
 #### Configurar SonarCloud microservicio test
 
-1. Para ver los detalles del dashboard del proyecto ingresar al siguiente enlace https://sonarcloud.io/project/overview?id=abcjobs_ms-tests, importante iniciar sesión con una cuenta de github.
+1. Se procedió a configurar el análisis estático de código para el microservicio de pruebas mediante SonarCloud.
+La configuración se realizó a través de la interfaz de usuario de SonarCloud, accediendo al panel del proyecto mediante el enlace: https://sonarcloud.io/project/overview?id=abcjobs_ms-tests.
+Es importante destacar que el acceso a este enlace requiere la autenticación mediante una cuenta de GitHub.
+
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/454c323e-51df-45c9-a12f-13cfb8e94df8)
 
 
-2. Seguido a esto se configuró esta información en el archivo testspect.yml en aws para que en cada ejecución de los pipeline se realice este análisis 
+2. Este punto detalla la configuración realizada en el archivo testspect.yml en AWS para automatizar el análisis del proyecto en SonarCloud en cada ejecución de los pipelines. 
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/8c8307e2-97a1-4ba3-a470-c91a5c15f512)
 
 3. Implementación CodeBuild en AWS
+Se ejecutó  manualmente el proyecto de CodeBuild 
+Para asegurarnos  de que todo esté configurado correctamente. Se verificó  que las pruebas se ejecutarán  y que el análisis de código se realizó  como se espera.
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/a08c23e4-fc18-4be8-ba9e-bf8d09494d20)
 
-al lanzar un nuevo pull request podemos ver como se ejecuta dentro del pipeline  analisis del codigo usando sonar scanner
+Al lanzar un nuevo pull request podemos ver como se ejecuta dentro del pipeline  analisis del codigo usando sonar scanner
+
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/9b00f721-6298-4f3e-b285-e9d52c5a9693)
 
