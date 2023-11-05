@@ -8,7 +8,7 @@
 # Ejecución de pruebas  (10 puntos) 
 
 * [Estrategia de pruebas](https://uniandes.sharepoint.com/:w:/s/ProyectoFinal179/Ed52rU3on-xBmqR2h62grVcBxEq5YE9SB4fgGKxd_jX5KA?e=Ha7acE)
-* [Pruebas unitarias](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/pruebas_unitarias)
+* [Pruebas unitarias y coverage](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/pruebas_unitarias)
 * [Implementación pruebas de usabilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/implementacion_pruebas_de_usabilidad)
 * [Pruebas de rendimiento](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/pruebas_de_rendimiento)
 
