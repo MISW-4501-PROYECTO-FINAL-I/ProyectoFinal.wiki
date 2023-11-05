@@ -5,7 +5,7 @@
 * Peer review (opcional)
 * [Revisión automática de código](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/analisis_estatico_de_codigo)
 
-# Ejecución de pruebas  (10 puntos) 
+# Ejecución de pruebas
 
 * [Estrategia de pruebas](https://uniandes.sharepoint.com/:w:/s/ProyectoFinal179/Ed52rU3on-xBmqR2h62grVcBxEq5YE9SB4fgGKxd_jX5KA?e=Ha7acE)
 * [Pruebas unitarias y coverage](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/pruebas_unitarias)
