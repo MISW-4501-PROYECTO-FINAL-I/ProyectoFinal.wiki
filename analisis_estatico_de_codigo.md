@@ -24,7 +24,7 @@ Es importante destacar que el acceso a este enlace requiere la autenticación me
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/a08c23e4-fc18-4be8-ba9e-bf8d09494d20)
 
-Se ejecutó  manualmente el proyecto de CodeBuild para asegurarnos  de que todo esté configurado correctamente. Se verificó  que las pruebas se ejecutarán  y que el análisis de código se realizó  como se espera esta tarea queda configurada para ejecutarse cada vez que se realice un nuevo pull request
+Se ejecutó manualmente el proyecto de CodeBuild para asegurarnos de que todo esté configurado correctamente. Se verificó  que las pruebas se ejecutarán  y que el análisis de código se realizó como se espera. Esta tarea queda configurada para ejecutarse cada vez que se realice un nuevo pull request
 
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/9b00f721-6298-4f3e-b285-e9d52c5a9693)
