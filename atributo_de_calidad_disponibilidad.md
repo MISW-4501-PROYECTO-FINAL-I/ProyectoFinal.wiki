@@ -40,6 +40,7 @@
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/71049f7c-7002-4975-a5dc-ce221f33bec2)
 
 * [ABCJ-67: Motor de Emparejamiento re intento respuesta correcta](https://proyecto-final-15.atlassian.net/browse/ABCJ-67)
+
 El problema ABCJ-67, que trata sobre el motor de emparejamiento y su reintento de respuesta correcta, ha sido revisado. En lugar de abordarlo, se ha decidido implementar una solución alternativa. Se ha optado por la estrategia de replicación, lo que significa que ahora tenemos tres instancias del Motor de Emparejamiento.
 
 Este enfoque de replicación se ha adoptado para introducir redundancia en la arquitectura. En otras palabras, se hemos duplicado el Motor de Emparejamiento en tres instancias diferentes para garantizar una mayor fiabilidad y disponibilidad del servicio. Esta estrategia proporciona una capa adicional de resiliencia y asegura que, en caso de una falla en una de las instancias, las otras dos puedan continuar funcionando sin problemas, garantizando así una respuesta correcta y una experiencia de usuario ininterrumpida.
