@@ -29,7 +29,7 @@ Finalizado el proceso ya tenemos disponibles los resultados en SonarCloud
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/132424e0-4611-451e-90f5-0f0761699df9)
 
-En esta imagen podemos observar que el 
+En esta imagen podemos observar que el microservicio se encuentra en un estado "Passed", no hay errores críticos en el código, pero hay que tomar remediaciones en cuanto a la seguridad, ya que se han encontrado 6 vulnerabilidades. Es importante revisar las vulnerabilidades y seguridad del código.
 
 
 
