@@ -21,7 +21,7 @@
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/75996d57-c504-4023-8b44-10047d7e2091)
 
-* [Otra]()
+* [ABCJ-65: Motor de emparejamiento fuera de operación](https://proyecto-final-15.atlassian.net/browse/ABCJ-65)
 
 
 Como estrategia para controlar cuando un Motor de Emparejamiento produce se hace una serie de validaciones
