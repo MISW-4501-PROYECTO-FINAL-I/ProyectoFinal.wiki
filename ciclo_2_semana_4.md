@@ -20,15 +20,26 @@
 
 # Evidencias de cierre sprint
 
-* Burndown chart
+### Burndown chart
 
-* Velocity chart
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/c1ceea72-24a1-44ad-b025-0990cb4a4454)
 
-* Value chart
+### Velocity chart
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/8ab91f11-3d0e-427a-9204-83c5bca7e52a)
 
-* Release burndown chart
+### Value chart
 
-* Code coverage chart
+
+
+
+### Release burndown chart
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/f0038b87-200d-4fbd-8144-b911558840f0)
+
+### Code coverage chart
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/cf24d845-1039-4b8f-8706-b9a77a29cab3)
+
+#### Evidencias resumen ejecución de los test para cada uno de los proyectos
 
 # Retrospectiva
 
