@@ -40,7 +40,8 @@
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/f0038b87-200d-4fbd-8144-b911558840f0)
 
 ### Code coverage chart
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/cf24d845-1039-4b8f-8706-b9a77a29cab3)
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/fbba04fe-3d8a-4f87-94a6-61a0de9385ba)
 
 #### Evidencias resumen ejecución de los test para cada uno de los proyectos
 
