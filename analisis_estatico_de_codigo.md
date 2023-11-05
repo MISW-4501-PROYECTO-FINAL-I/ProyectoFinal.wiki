@@ -38,7 +38,24 @@ En esta imagen podemos observar que el microservicio se encuentra en un estado "
 #### Configuración de SonarCloud para la Aplicación Web:
 
 Se llevó a cabo un proceso similar para la aplicación web, asegurándose de integrar el análisis estático de código a través de SonarCloud.
-Los detalles específicos de la configuración se encuentran documentados en el panel de proyecto correspondiente en SonarCloud, accesible mediante el enlace proporcionado en la interfaz de usuario.
+Los detalles específicos de la configuración se encuentran documentados en el panel de proyecto correspondiente en SonarCloud, accesible mediante el enlace https://sonarcloud.io/project/overview?id=abcjobs_app-web-fronted.
+
+1. Configuración proyecto SonarCloud
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/7d11c2b5-0966-4d4b-9cd1-7a6aa959b62e)
+
+2. Configuración testspec.yml
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/e8ec7c92-cd93-451e-a861-0e1cf52b302e)
+
+3. Configuración CodeBuild
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/6fb1c4e0-e35f-408d-aa13-2cee4d0eb372)
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/b70828d1-eb89-4823-94c5-54d9ce4dfb2a)
+
+4. Finalizado el proceso ya tenemos disponibles los resultados en SonarCloud 
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/bdfc4c18-4744-4752-b984-864522179a43)
+
+
 
 En el repositorio "app-web-fronted" ha fallado en el análisis de calidad del código, ya que se han encontrado 28 errores críticos. Aunque no se han encontrado vulnerabilidades críticas y no hay Bad Smells de código, sin embargo se necesita una mejora en la calidad del código. La cobertura de pruebas es mejor en comparación con el proyecto anterior, pero aún se puede mejorar. Se debe abordar los errores identificados para garantizar la calidad del código.
 
