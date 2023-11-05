@@ -6,9 +6,11 @@
 * Revisión automática de código (opcional) 
 
 # Ejecución de pruebas  (10 puntos) 
-* [Estrategia de Pruebas](https://uniandes.sharepoint.com/:w:/s/ProyectoFinal179/Ed52rU3on-xBmqR2h62grVcBxEq5YE9SB4fgGKxd_jX5KA?e=Ha7acE)
-* [Análisis Estático de Código](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/analisis_estatico_de_codigo)
-* [Implementación Pruebas De Usabilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/implementacion_pruebas_de_usabilidad)
+
+* [Acuerdo estrategia de pruebas](https://uniandes.sharepoint.com/:w:/s/ProyectoFinal179/Ed52rU3on-xBmqR2h62grVcBxEq5YE9SB4fgGKxd_jX5KA?e=Ha7acE)
+* [Flujo de trabajo y estrategia de versionamiento](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/gitflow)
+* [Análisis estático de código](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/analisis_estatico_de_codigo)
+* [Implementación pruebas de usabilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/implementacion_pruebas_de_usabilidad)
 
 # Evidencias de cierre sprint (30 puntos) 
 
