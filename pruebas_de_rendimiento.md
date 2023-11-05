@@ -1,1 +1,1 @@
-# pruebas_de_rendimiento
+# [Perfilamiento App Móvil con Android Studio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/analisis_estatico_de_codigo#perfilamiento-app-m%C3%B3vil-con-android-studio)
