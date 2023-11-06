@@ -16,10 +16,10 @@
 
 # Ejecución de pruebas
 
-* [Estrategia de pruebas](https://uniandes.sharepoint.com/:w:/s/ProyectoFinal179/Ed52rU3on-xBmqR2h62grVcBxEq5YE9SB4fgGKxd_jX5KA?e=Ha7acE)
-* [Pruebas unitarias y coverage](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/pruebas_unitarias)
-* [Implementación pruebas de usabilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/implementacion_pruebas_de_usabilidad)
-* [Pruebas de rendimiento](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/pruebas_de_rendimiento)
+* [Documento Estrategia de Pruebas](https://uniandes.sharepoint.com/:w:/s/ProyectoFinal179/Ed52rU3on-xBmqR2h62grVcBxEq5YE9SB4fgGKxd_jX5KA?e=Ha7acE)
+* [Semana 1 y 2: Pruebas unitarias y coverage](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/pruebas_unitarias)
+* [Semana 3: Implementación pruebas de usabilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/implementacion_pruebas_de_usabilidad)
+* [Semana 4: Pruebas de rendimiento](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/pruebas_de_rendimiento)
 
 # Evidencias de cierre sprint
 
@@ -31,9 +31,7 @@
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/8ab91f11-3d0e-427a-9204-83c5bca7e52a)
 
 ### Value chart
-
-
-
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/a4080b5a-4d5d-4ed5-8838-de5a69942fe9)
 
 ### Release burndown chart
 
