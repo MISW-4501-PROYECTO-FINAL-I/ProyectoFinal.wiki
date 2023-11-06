@@ -41,7 +41,7 @@
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/fbba04fe-3d8a-4f87-94a6-61a0de9385ba)
 
-#### Evidencias resumen ejecución de los test unitarios para cada uno de los proyectos
+#### Evidencias resumen ejecución de los coverage para cada uno de los proyectos
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/ee57ed50-354f-4945-b1f4-65fea360059e)
 
