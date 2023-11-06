@@ -55,6 +55,7 @@
 * [Retrospectiva Feedback](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/retrospectiva)
 
 # Historias de usuario detalladas del Sprint 3
+* [Backlog historias de usuario](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1/backlog?issueType=10001)
 
 # Detalle de las historias de usuario del Sprint 3
 
