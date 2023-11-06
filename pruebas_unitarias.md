@@ -62,5 +62,17 @@
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/4b737a64-43ee-4d06-a11b-d78237a2b602)
 
+## Resultados de las Pruebas Entrevistas
 
+- Los casos de prueba se encuentran en dos archivos: "test/test_interviews.py" y "test/test_ping.py".
+  - En "test/test_interviews.py", se ejecutaron 3 casos de prueba que pasaron exitosamente (75% completado).
+  - En "test/test_ping.py", se ejecutó 1 caso de prueba que pasó exitosamente (100% completado).
+- El tiempo total de ejecución de las 4 pruebas fue de 1.82 segundos.
+
+
+## Resultados de las Pruebas Perfiles
+- Los casos de prueba se encuentran en seis archivos diferentes: "test/test_candidates.py", "test/test_personality_traits.py", "test/test_ping.py", "test/test_projects.py", "test/test_soft_skills.py" y "test/test_technical_skills.py".
+- Cada archivo representa un área diferente de pruebas (candidatos, rasgos de personalidad, ping, proyectos, habilidades blandas y habilidades técnicas).
+- Todos los 6 casos de prueba pasaron exitosamente, lo que se refleja en el 100% de éxito.
+- El tiempo total de ejecución de las 6 pruebas fue de 2.02 segundos.
 
