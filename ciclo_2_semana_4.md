@@ -4,6 +4,19 @@
 * [Aplicación Web](https://master.d3oxrj24xavama.amplifyapp.com/auth/login)
 * [APK](https://uniandes.sharepoint.com/:u:/s/ProyectoFinal179/EQs-zdGKvuRDpRWcy9jZ8CgBfWGmSVSZgzJtNk03iG9Lew?e=XQI0Fr)
 
+## Acceso a las aplicaciones
+
+Para poder ingresar y realizar pruebas en las aplicaciones, al momento de hacer login en el campo email debe estar la palabra "_compañia_", "_candidato_" o "_abcjobs_" para simular el acceso mediante roles. En el campo contraseña puede ir cualquier valor. por ejemplo: 
+
+* compañia: ingresar como una compañía
+* candidato: ingresar como candidato
+* abcjobs: ingresar como funcionario o empleado de ABC Jobs
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/9912a875-0518-499a-9200-e993b6c80076)
+
+**Nota:** pueden presentarse inconsistencias al momento de cambiar de rol debido a que se trata de una simple simulación, no es la implementación final de dicha funcionalidad.
+
+
 # Avances Atributos de Calidad
 * [Disponibilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/atributo_de_calidad_disponibilidad)
 
