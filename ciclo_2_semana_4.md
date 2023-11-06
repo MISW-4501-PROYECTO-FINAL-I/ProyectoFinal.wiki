@@ -23,6 +23,8 @@
 
 # Evidencias de cierre sprint
 
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/3f0b12f7-bd85-4908-a594-6846bc3ca170)
+
 ### Burndown chart
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/c1ceea72-24a1-44ad-b025-0990cb4a4454)
@@ -48,7 +50,6 @@
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/2c8ae18e-f87c-411a-bc19-efe77996a05d)
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/965c4c42-8d6f-463d-84c5-3ddd87794b73)
-
 
 # Retrospectiva
 
