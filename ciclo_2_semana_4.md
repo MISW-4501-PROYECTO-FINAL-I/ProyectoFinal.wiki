@@ -66,7 +66,7 @@ Para poder ingresar y realizar pruebas en las aplicaciones, al momento de hacer 
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/965c4c42-8d6f-463d-84c5-3ddd87794b73)
 
-</br>
+<br>
 
 ![web coverage](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/67fe12e0-3b10-453f-9bf5-d5b0b349ec7e)
 
