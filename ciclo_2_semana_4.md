@@ -57,8 +57,9 @@
 # Historias de usuario detalladas del Sprint 3
 * [Backlog historias de usuario](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1/backlog?issueType=10001)
 
-# Detalle de las historias de usuario del Sprint 3
-
 # Tablero del Proyecto
+
+* [Backlog Jira](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1/backlog?issueType=10003%2C10006%2C10007%2C10002)
+* [Backlog GitHub](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1/views/2)
 
 # Video con evidencias incluido funcionalidad
