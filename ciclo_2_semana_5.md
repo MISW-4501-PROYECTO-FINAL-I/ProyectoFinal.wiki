@@ -38,8 +38,11 @@ Para poder ingresar y realizar pruebas en las aplicaciones, al momento de hacer 
 * [Semana 5: Pruebas de escalabilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/atributo_de_calidad_escalabilidad)
 
 # Evidencias de avance semanal 
+## Historias de usuario
 
-![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/3f0b12f7-bd85-4908-a594-6846bc3ca170)
+* [ABCJ-33: Registrar candidato (movil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-33)
+* [ABCJ-99: Registrar candidato (web)](https://proyecto-final-15.atlassian.net/browse/ABCJ-99)
+* [ABCJ-97: Registrar empresa](https://proyecto-final-15.atlassian.net/browse/ABCJ-97)
 
 ### Burndown chart
 
