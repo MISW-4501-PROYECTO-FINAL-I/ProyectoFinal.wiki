@@ -35,7 +35,7 @@ Para poder ingresar y realizar pruebas en las aplicaciones, al momento de hacer 
 * [Semana 3: Implementación pruebas de usabilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/implementacion_pruebas_de_usabilidad)
 * [Semana 4: Pruebas de rendimiento](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/pruebas_de_rendimiento)
 
-# Evidencias de cierre sprint
+# Evidencias de avance semanal 
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/3f0b12f7-bd85-4908-a594-6846bc3ca170)
 
