@@ -6,9 +6,13 @@
 
 ## Acceso a las aplicaciones
 
-De acuerdo al avance obtenido en la ultima semana, el acceso a la aplicación se debe realizar con usuario registrados. Por lo tanto, la manera en la que se accedía anteriormente ha quedado obsoleta. Auque es posible realizar el registro vía web de un candidato o una compañía, no es posible hacerlo para un  usuario o empleado de ABC Jobs, por esta razón, se comparten usuarios de prueba para ingresar usando los 3 roles actuales de la aplicación.
+De acuerdo al avance obtenido en la última semana, el acceso a la aplicación se debe realizar con usuario registrado. Por lo tanto, la manera en la que se accedía anteriormente ha quedado obsoleta. Auque es posible realizar el registro vía web de un candidato o una compañía, no es posible hacerlo para el rol de ABC Jobs, por esta razón, se comparte dicho usuario. Adicional se comparte un usuario de pruebas con rol candidato y rol empresa. 
 
 **Credenciales de acceso:**
+
+- **Para ingresar como empleado:**
+  - **Email:** `employee@gmail.com`
+  - **Contraseña:** `abcd1234**`
 
 - **Para ingresar como una empresa:**
   - **Email:** `company@gmail.com`
@@ -18,11 +22,7 @@ De acuerdo al avance obtenido en la ultima semana, el acceso a la aplicación se
   - **Email:** `candidate@gmail.com`
   - **Contraseña:** `abcd1234**`
 
-- **Para ingresar como empleado:**
-  - **Email:** `employee@gmail.com`
-  - **Contraseña:** `abcd1234**`
-
-Ten en cuenta que los usuarios con el rol "employee" se registran automáticamente a través de scripts en la base de datos y no requieren un proceso de registro convencional.
+Los usuarios con el rol "employee" se registran automáticamente a través de scripts en la base de datos y no requieren un proceso de registro convencional.
 
 **Nota:** la autenticación está totalmente implementada en la versión web pero no en la aplicación móvil, por lo tanto, para acceder a la aplicación móvil usando diferentes roles se debe continuar haciendo como en las versiones anteriores.
 
