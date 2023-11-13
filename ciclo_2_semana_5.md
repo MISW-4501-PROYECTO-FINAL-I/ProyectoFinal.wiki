@@ -60,7 +60,7 @@ Ten en cuenta que los usuarios con el rol "employee" se registran automáticamen
 * [ABCJ-130: Realizar login como empleado ABC Jobs (web)](https://proyecto-final-15.atlassian.net/browse/ABCJ-130)
 
 ## Internacionalización
-* [video demo internacionalización](https://uniandes.sharepoint.com/:v:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/Videos/Demo%20internacionalizacion.mp4?csf=1&web=1&e=hYFaoc)
+* [Video demo internacionalización](https://uniandes.sharepoint.com/:v:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/Videos/Demo%20internacionalizacion.mp4?csf=1&web=1&e=hYFaoc)
 * [Evidencias internacionalización](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/internacionalizacion)
 
 ### Burndown chart
