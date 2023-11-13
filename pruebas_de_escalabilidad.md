@@ -2,6 +2,20 @@
 
 En el presente documento, se proporciona una descripción detallada de la configuración y resultados de las pruebas de rendimiento realizadas en el sistema. Estas pruebas son esenciales para evaluar la disponibilidad, estabilidad y eficiencia del sistema bajo cargas específicas. A continuación, se presentan los puntos clave que se abordarán en este informe.
 
+
+## Componentes probados durante la ejecución de pruebas
+
+Las pruebas se enfocaron en validar la implementación del ASR donde se ve involucrados los componentes de Test, Scores y Broker SQS de AWS
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/4ff3ff67-d667-4792-99b4-dbf451713a8d)
+
+## Configuración SQS AWS
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/0281ac55-322e-4bcf-a8e7-b185cb9804f8)
+
+[Ver servicio en AWS](https://us-east-1.console.aws.amazon.com/sqs/v3/home?region=us-east-1#/queues/https%3A%2F%2Fsqs.us-east-1.amazonaws.com%2F435326705105%2Fanswers)
+
+
 ## Puntos Clave 
 * Configuración de la Prueba
 * Configuración de la Petición HTTP
