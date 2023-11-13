@@ -86,8 +86,6 @@ Ten en cuenta que los usuarios con el rol "employee" se registran automáticamen
 
 # Video con evidencias incluido funcionalidad
 
-* [Video Cierre del Sprint 2](https://uniandes.sharepoint.com/:v:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/Videos/semana%204/Tablero%20Jira.mp4?csf=1&web=1&e=lWSUbA)
-
-* [Demo aplicación Web y Movil](https://uniandes.sharepoint.com/:v:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/Videos/semana%204/Demo%20App%20WEB.mp4?csf=1&web=1&e=enJ0Va)
+* [Demo aplicación Web y Movil](https://uniandes.sharepoint.com/:v:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/Videos/DemoHistorias.mp4?csf=1&web=1&e=2S6RSQ)
 
 * [Showcase](https://uniandes.voicethread.com/share/25336048)
