@@ -12,7 +12,7 @@ Simplemente accede a la configuración de la herramienta y selecciona tu idioma 
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/24fe08ed-e6b5-46f7-acec-d2e8cacbcadf)
 
-# Ingles
+# Inglés
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/024532d3-7b1a-42bc-a8d4-a64130483ace)
 
