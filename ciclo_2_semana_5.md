@@ -47,6 +47,7 @@ Ten en cuenta que los usuarios con el rol "employee" se registran automáticamen
 * [Semana 3: Implementación pruebas de usabilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/implementacion_pruebas_de_usabilidad)
 * [Semana 4: Pruebas de rendimiento](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/pruebas_de_rendimiento)
 * [Semana 5: Pruebas de escalabilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/pruebas_de_escalabilidad)
+* [Semana 5: Demo pruebas de escalabilidad](https://uniandes.sharepoint.com/:v:/s/ProyectoFinal179/Ea8vORJlo99EkqaNRChvCVIBgDfb07T4eYpKG8X7n-PlEw?e=z5DHDN)
 
 # Evidencias de avance semanal 
 ## Historias de usuario
