@@ -9,11 +9,11 @@ En el presente documento, se proporciona una descripción detallada de la config
 * Registros de Respuestas
 * Conclusión y Recomendaciones
 
-# Configuración de la prueba
+## Configuración de la prueba
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/20650ea7-18bc-49ca-85ee-6b34e43db479)
 
-# Configuración Petición HTTP
+## Configuración Petición HTTP
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/dc0e1390-93c5-40f8-b28d-7d4fd85a5042)
 
