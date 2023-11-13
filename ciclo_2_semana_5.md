@@ -2,11 +2,11 @@
 
 * [Enlace wiki](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/ciclo_2_semana_4)
 * [Aplicación Web](https://master.d3oxrj24xavama.amplifyapp.com/auth/login)
-* [APK](https://uniandes.sharepoint.com/:u:/s/ProyectoFinal179/EQs-zdGKvuRDpRWcy9jZ8CgBfWGmSVSZgzJtNk03iG9Lew?e=XQI0Fr)
+* [APK](https://uniandes.sharepoint.com/:u:/s/ProyectoFinal179/EV1btIQDvftCm4razRH0J7EB6N5dWQyBdL_X1afnCBt4-w?e=t8mKh7)
 
 ## Acceso a las aplicaciones
 
-Para realizar pruebas de acceso en nuestras aplicaciones, al iniciar sesión, por favor utiliza las siguientes credenciales en el campo de correo electrónico, según el rol que desees simular: "compañia" para empresas registradas, "candidato" para perfiles técnicos u otros perfiles de interés para las empresas, y "abcjobs" para empleados que brindan soporte a todos los usuarios del portal.
+De acuerdo al avance obtenido en la ultima semana, el acceso a la aplicación se debe realizar con usuario registrados. Por lo tanto, la manera en la que se accedeía anteriormente ha quedado obsoleta. Auque es posible realizar el registro vía web de un candidato o compañía, no es posible hacerlo para un n usuario o empleado de ABC Jobs, por esta razón, se comparten unos usuarios de prueba para poder ingresar usando los 3 roles actuales de la aplicación.
 
 **Credenciales de acceso:**
 
@@ -26,7 +26,7 @@ Ten en cuenta que los usuarios con el rol "employee" se registran automáticamen
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/9912a875-0518-499a-9200-e993b6c80076)
 
-**Nota:** pueden presentarse inconsistencias al momento de cambiar de rol debido a que se trata de una simple simulación, no es la implementación final de dicha funcionalidad.
+**Nota:** la autenticación está totalmente implementado en la versión web pero no en la aplicación móvil, por lo tanto, para acceder a la apliacación móvil usando diferentes roles se debe continuar haciendo como en las versiones anteriores.
 
 # Avances Atributos de Calidad
 * [Disponibilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/atributo_de_calidad_disponibilidad)
@@ -65,27 +65,18 @@ Ten en cuenta que los usuarios con el rol "employee" se registran automáticamen
 
 ### Burndown chart
 
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/c1ceea72-24a1-44ad-b025-0990cb4a4454)
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/827a3103-7c90-4ab5-80cb-c2ccab323bb6)
 
 ### Velocity chart
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/8ab91f11-3d0e-427a-9204-83c5bca7e52a)
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/96ec28d6-6989-486c-a9bc-505259e9e81b)
 
 ### Value chart
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/a4080b5a-4d5d-4ed5-8838-de5a69942fe9)
 
-### Release burndown chart
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/84690e85-2872-479a-a13d-fcd5d0275785)
 
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/f0038b87-200d-4fbd-8144-b911558840f0)
-
-### Code coverage chart
-
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/fbba04fe-3d8a-4f87-94a6-61a0de9385ba)
 
 [Evidencias coverage](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/coverage)
-
-# Retrospectiva
-
-* [Retrospectiva Feedback](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/retrospectiva)
 
 # Historias de usuario detalladas del Sprint 3
 * [Backlog historias de usuario](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1/backlog?issueType=10001)
