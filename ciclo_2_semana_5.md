@@ -8,9 +8,8 @@
 
 Para realizar pruebas de acceso en nuestras aplicaciones, al iniciar sesión, por favor utiliza las siguientes credenciales en el campo de correo electrónico, según el rol que desees simular: "compañia" para empresas registradas, "candidato" para perfiles técnicos u otros perfiles de interés para las empresas, y "abcjobs" para empleados que brindan soporte a todos los usuarios del portal.
 
-**Campo Contraseña:** `abcd1234**`
+**Credenciales de acceso:**
 
-**Ejemplos de credenciales de acceso:**
 - **Para ingresar como una empresa:**
   - **Email:** `company@gmail.com`
   - **Contraseña:** `abcd1234**`
