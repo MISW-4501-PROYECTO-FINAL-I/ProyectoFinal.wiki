@@ -1,4 +1,6 @@
-# Resultados Pruebas Jmeter
+# Escalabilidad
+
+## Resultados Pruebas de escalabilidad  Jmeter
 
 Configuración de la prueba
 
