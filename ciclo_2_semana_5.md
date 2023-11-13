@@ -81,6 +81,8 @@ Ten en cuenta que los usuarios con el rol "employee" se registran automáticamen
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/fbba04fe-3d8a-4f87-94a6-61a0de9385ba)
 
+[Evidencias coverage] (https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/coverage)
+
 # Retrospectiva
 
 * [Retrospectiva Feedback](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/retrospectiva)
