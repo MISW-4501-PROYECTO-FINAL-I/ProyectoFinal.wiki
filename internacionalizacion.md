@@ -8,6 +8,8 @@ Nuestra herramienta está diseñada para adaptarse a las preferencias individual
 
 Simplemente accede a la configuración de la herramienta y selecciona tu idioma preferido.
 
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/6ee0396a-ce92-424e-9d39-11363b8a4f08)
+
 # Español
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/24fe08ed-e6b5-46f7-acec-d2e8cacbcadf)
