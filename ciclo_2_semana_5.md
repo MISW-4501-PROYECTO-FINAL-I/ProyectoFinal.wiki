@@ -30,7 +30,6 @@ Ten en cuenta que los usuarios con el rol "employee" se registran automáticamen
 
 # Avances Atributos de Calidad
 * [Disponibilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/atributo_de_calidad_disponibilidad)
-* [Escalabilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/atributo_de_calidad_escalabilidad)
 
 # Evidencias de avance DevOps
 
