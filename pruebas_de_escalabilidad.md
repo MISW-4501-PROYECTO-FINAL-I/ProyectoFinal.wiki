@@ -2,7 +2,7 @@
 
 En el presente documento, se proporciona una descripción detallada de la configuración y resultados de las pruebas de rendimiento realizadas en el sistema. Estas pruebas son esenciales para evaluar la disponibilidad, estabilidad y eficiencia del sistema bajo cargas específicas. A continuación, se presentan los puntos clave que se abordarán en este informe.
 
-# Puntos Clave 
+## Puntos Clave 
 * Configuración de la Prueba
 * Configuración de la Petición HTTP
 * Análisis de Rendimiento
