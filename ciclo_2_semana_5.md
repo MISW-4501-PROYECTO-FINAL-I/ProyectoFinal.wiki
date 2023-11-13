@@ -6,11 +6,24 @@
 
 ## Acceso a las aplicaciones
 
-Para poder ingresar y realizar pruebas en las aplicaciones, al momento de hacer login en el campo email debe estar la palabra "_compañia_", "_candidato_" o "_abcjobs_" para simular el acceso mediante roles. En el campo contraseña puede ir cualquier valor. por ejemplo: 
+Para realizar pruebas de acceso en nuestras aplicaciones, al iniciar sesión, por favor utiliza las siguientes credenciales en el campo de correo electrónico, según el rol que desees simular: "compañia" para empresas registradas, "candidato" para perfiles técnicos u otros perfiles de interés para las empresas, y "abcjobs" para empleados que brindan soporte a todos los usuarios del portal.
 
-* compañia: ingresar como una compañía
-* candidato: ingresar como candidato
-* abcjobs: ingresar como funcionario o empleado de ABC Jobs
+**Campo Contraseña:** `abcd1234**`
+
+**Ejemplos de credenciales de acceso:**
+- **Para ingresar como una empresa:**
+  - **Email:** `company@gmail.com`
+  - **Contraseña:** `abcd1234**`
+
+- **Para ingresar como candidato:**
+  - **Email:** `candidate@gmail.com`
+  - **Contraseña:** `abcd1234**`
+
+- **Para ingresar como empleado:**
+  - **Email:** `employee@gmail.com`
+  - **Contraseña:** `abcd1234**`
+
+Ten en cuenta que los usuarios con el rol "employee" se registran automáticamente a través de scripts en la base de datos y no requieren un proceso de registro convencional.
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/9912a875-0518-499a-9200-e993b6c80076)
 
