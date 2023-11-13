@@ -1,6 +1,6 @@
 # Entrega Semana 5
 
-* [Enlace wiki](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/ciclo_2_semana_4)
+* [Enlace wiki](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/ciclo_2_semana_5)
 * [Aplicación Web](https://master.d3oxrj24xavama.amplifyapp.com/auth/login)
 * [APK](https://uniandes.sharepoint.com/:u:/s/ProyectoFinal179/EV1btIQDvftCm4razRH0J7EB6N5dWQyBdL_X1afnCBt4-w?e=t8mKh7)
 
