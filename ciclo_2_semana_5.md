@@ -75,9 +75,6 @@ Ten en cuenta que los usuarios con el rol "employee" se registran automáticamen
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/84690e85-2872-479a-a13d-fcd5d0275785)
 
-
-[Evidencias coverage](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/coverage)
-
 # Historias de usuario detalladas del Sprint 3
 * [Backlog historias de usuario](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1/backlog?issueType=10001)
 
