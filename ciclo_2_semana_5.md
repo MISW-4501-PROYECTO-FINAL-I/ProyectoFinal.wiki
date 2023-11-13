@@ -88,4 +88,4 @@ Ten en cuenta que los usuarios con el rol "employee" se registran automáticamen
 
 * [Demo aplicación Web y Movil](https://uniandes.sharepoint.com/:v:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/Videos/DemoHistorias.mp4?csf=1&web=1&e=2S6RSQ)
 
-* [Showcase](https://uniandes.voicethread.com/share/25336048)
+* [Showcase](https://uniandes.voicethread.com/share/25389129)
