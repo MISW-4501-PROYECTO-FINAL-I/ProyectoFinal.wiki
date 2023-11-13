@@ -1,4 +1,4 @@
-# Pruebas de Escalabilidad
+# Pruebas de Escalabilidad con JMeter
 
 En el presente documento, se proporciona una descripción detallada de la configuración y resultados de las pruebas de rendimiento realizadas en el sistema. Estas pruebas son esenciales para evaluar la disponibilidad, estabilidad y eficiencia del sistema bajo cargas específicas. A continuación, se presentan los puntos clave que se abordarán en este informe.
 
@@ -9,13 +9,11 @@ En el presente documento, se proporciona una descripción detallada de la config
 * Registros de Respuestas
 * Conclusión y Recomendaciones
 
-## Resultados Pruebas de escalabilidad  Jmeter
-
-Configuración de la prueba
+# Configuración de la prueba
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/20650ea7-18bc-49ca-85ee-6b34e43db479)
 
-Configuración Petición HTTP
+# Configuración Petición HTTP
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/dc0e1390-93c5-40f8-b28d-7d4fd85a5042)
 
@@ -25,7 +23,6 @@ Configuración Petición HTTP
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/c88775ba-67c5-45a7-807d-87f9dd3935f0)
 
 La media de 253 indica el rendimiento promedio de las muestras. El mínimo de 0 y el máximo de 21478 proporcionan una visión de la variabilidad en el rendimiento, así mismo a desviación estándar de 1075.6 es relativamente alta. Esto indica una variabilidad significativa en los resultados de las pruebas, también es importante mencionar que el porcentaje error es de 0%, lo que sugiere una vista positiva desde la perspectiva de la disponibilidad del sistema
-
 
 ***
 
