@@ -44,6 +44,10 @@ Para poder ingresar y realizar pruebas en las aplicaciones, al momento de hacer 
 * [ABCJ-99: Registrar candidato (web)](https://proyecto-final-15.atlassian.net/browse/ABCJ-99)
 * [ABCJ-97: Registrar empresa](https://proyecto-final-15.atlassian.net/browse/ABCJ-97)
 * [ABCJ-130: Realizar login como empleado ABC Jobs (web)](https://proyecto-final-15.atlassian.net/browse/ABCJ-130)
+
+## Internacionalización
+* [Evidencias internacionalización](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/internacionalizacion)
+
 ### Burndown chart
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/c1ceea72-24a1-44ad-b025-0990cb4a4454)
