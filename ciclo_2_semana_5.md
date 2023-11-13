@@ -43,6 +43,8 @@ Para poder ingresar y realizar pruebas en las aplicaciones, al momento de hacer 
 * [ABCJ-33: Registrar candidato (movil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-33)
 * [ABCJ-99: Registrar candidato (web)](https://proyecto-final-15.atlassian.net/browse/ABCJ-99)
 * [ABCJ-97: Registrar empresa](https://proyecto-final-15.atlassian.net/browse/ABCJ-97)
+* [ABCJ-45: Realizar login como empresa (web)](https://proyecto-final-15.atlassian.net/browse/ABCJ-45)
+* [ABCJ-48: Realizar login como candidato (web)](https://proyecto-final-15.atlassian.net/browse/ABCJ-48)
 * [ABCJ-130: Realizar login como empleado ABC Jobs (web)](https://proyecto-final-15.atlassian.net/browse/ABCJ-130)
 
 ## Internacionalización
