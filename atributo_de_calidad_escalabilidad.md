@@ -1,1 +1,44 @@
-# atributo_de_calidad_escalabilidad
+# Resultados Pruebas Jmeter
+
+Configuración de la prueba
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/20650ea7-18bc-49ca-85ee-6b34e43db479)
+
+Configuración Petición HTTP
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/dc0e1390-93c5-40f8-b28d-7d4fd85a5042)
+
+
+***
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/c88775ba-67c5-45a7-807d-87f9dd3935f0)
+
+La media de 253 indica el rendimiento promedio de las muestras. El mínimo de 0 y el máximo de 21478 proporcionan una visión de la variabilidad en el rendimiento, así mismo a desviación estándar de 1075.6 es relativamente alta. Esto indica una variabilidad significativa en los resultados de las pruebas, también es importante mencionar que el porcentaje error es de 0%, lo que sugiere una vista positiva desde la perspectiva de la disponibilidad del sistema
+
+
+***
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/df2dbcd6-11b9-41cf-bcb0-836fc8a39f63)
+1.	Media y Desviación Estándar: La media es de 253, pero la desviación estándar es considerablemente alta (1075). Esto indica una variabilidad significativa en los datos. 
+2.	Rendimiento: El rendimiento de 962.835 transacciones por minuto es una métrica esencial en pruebas de carga. Esto satisface los requisitos de disponibilidad del sistema. 
+3.	Mediana: La mediana, que es 155, es otra medida de tendencia central. Al ser significativamente menor que la media, indica que puede haber valores más altos que están afectando la media
+4.	Pruebas de Disponibilidad: Dado que las pruebas están destinadas a evaluar la disponibilidad del sistema, es esencial considerar la estabilidad y el rendimiento del sistema bajo carga. 
+
+***
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/8a4fa06c-c2d6-4079-b98b-8f0115ccd6d0)
+
+Aquí podemos observar los primeros registros los cuales no generar error, con una muestra de 1000, con una media de 253 lo que indica el valor promedio de la muestra y una desviación 1075, puede ser un indicativo no tan satisfactorio en el rendimiento del sistema.
+
+*** 
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/bbdad753-bee9-4c62-af1c-075cc06cfce3)
+
+1.	Media: La media de los tiempos de respuesta es de 253 milisegundos. Esto significa que, en promedio, lo que puede considerarse tiempos óptimos de respuesta.
+2.	Mediana: La mediana es de 155 milisegundos. Esto significa que las respuestas del sistema están variando entre 100 y 250 milisegundos.
+
+*** 
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/30455daa-d1b0-45ab-92fb-e30e54bdeb22)
+
+En términos generales, la muestra comenzó a 200 milisegundos y se mantuvo constante hasta las 17:30:00. Luego, experimentó un aumento gradual hasta alcanzar su máximo de 450 milisegundos a las 17:30:10, seguido de un rápido descenso a 170 milisegundos a las 17:30:20, donde se mantuvo constante. Lo que indica que en general la respuesta en los mejores tiempos0.15 segundos, lo que indica una respuesta apropiada para el proceso que se ejecutó. 
