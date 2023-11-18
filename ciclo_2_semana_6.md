@@ -54,7 +54,7 @@ A partir de este avance, el acceso a las dos aplicaciones, web y móvil, se debe
 
 * [ABCJ-38: Seleccionar un candidato y asigar a un proyecto (web)](https://proyecto-final-15.atlassian.net/browse/ABCJ-38)
 * [ABCJ-47: Realizar login como candidato (móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-47)
-* [ABCJ-46: Registrar empresa (móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-46)
+* [ABCJ-46: Realizar login como empresa (móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-46)
 * [ABCJ-50: Listar entrevista programada (candidato, móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-50)
 * [ABCJ-54: Listar entrevista programada (empresa, móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-54)
 * [ABCJ-44: Evaluar el desempeño de un candidato (empresa, móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-44)
