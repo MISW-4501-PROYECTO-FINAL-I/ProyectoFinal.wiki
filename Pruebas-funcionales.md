@@ -31,7 +31,7 @@
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/394a3e57-7aa9-45a2-a065-b3dae4c69cbf)
 
-##### Descripción
+#### Descripción
 
 Se realizan las pruebas E2E, ejecutándose de manera optima y sin errores, con cada una de las siguientes iteraciones. 
 1.	Se realiza la visita a la página de inicio de sesión y se espera 2 segundos para asegurar que la página se cargue.
@@ -41,5 +41,31 @@ Se realizan las pruebas E2E, ejecutándose de manera optima y sin errores, con c
 5.	Se marca una casilla de verificación.
 6.	Se verifica que el texto "Registrarme" esté presente en la caja de registro.
 7.	Se hace clic en el botón "Registrarme".
+
+
+### ABCJ-48 Realizar login como candidato
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/fd20ca1c-4598-4fc0-827e-99307e44d006)
+
+1.	Acceso del candidato
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/7308a9af-f3f9-4f53-acbc-84e1a4251c90)
+
+2.	Diligenciamiento de campos “usuarios” y “contraseña” 
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/e015b775-1be8-4925-9a01-55c6ca04608a)
+
+3.	Validación de candidato 
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/37f9b3cf-a97f-4e1f-a091-9bb1f2d94541)
+
+4.	Validación menú : Inicio, Perfil, Entrevistas y Pruebas
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/adc8800e-893e-4f6d-9248-ab869c1aae5c)
+
+#### Descripción
+
+1.	Se inicia sesión como candidato proporcionando credenciales previamente registradas.
+2.	Se verifica la navegación después del inicio de sesión, asegurándose de que se muestre las pestañas esperadas en la barra de navegación y en el menú izquierdo muestra al candidato el Inicio, Perfil, Entrevistas y Pruebas. 
 
 
