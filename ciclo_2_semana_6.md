@@ -56,12 +56,15 @@ Los usuarios con el rol "employee" se registran automáticamente a través de sc
 # Evidencias de avance semanal 
 ## Historias de usuario
 
-* [ABCJ-33: Registrar candidato (movil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-33)
-* [ABCJ-99: Registrar candidato (web)](https://proyecto-final-15.atlassian.net/browse/ABCJ-99)
-* [ABCJ-97: Registrar empresa](https://proyecto-final-15.atlassian.net/browse/ABCJ-97)
-* [ABCJ-45: Realizar login como empresa (web)](https://proyecto-final-15.atlassian.net/browse/ABCJ-45)
-* [ABCJ-48: Realizar login como candidato (web)](https://proyecto-final-15.atlassian.net/browse/ABCJ-48)
-* [ABCJ-130: Realizar login como empleado ABC Jobs (web)](https://proyecto-final-15.atlassian.net/browse/ABCJ-130)
+* [ABCJ-38: Seleccionar un candidato y asigar a un proyecto (web)](https://proyecto-final-15.atlassian.net/browse/ABCJ-38)
+* [ABCJ-47: Realizar login como candidato (móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-47)
+* [ABCJ-46: Registrar empresa (móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-46)
+* [ABCJ-50: Listar entrevista programada (candidato, móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-50)
+* [ABCJ-54: Listar entrevista programada (empresa, móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-54)
+* [ABCJ-44: Evaluar el desempeño de un candidato (empresa, móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-44)
+* [ABCJ-56: Listar resultado entrevista (empresa, móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-56)
+* [ABCJ-39: Seleccionar un candidato y asignar a un proyecto (móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-39)
+
 
 ## Internacionalización
 * [Video demo internacionalización](https://uniandes.sharepoint.com/:v:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/Videos/Demo%20internacionalizacion.mp4?csf=1&web=1&e=hYFaoc)
