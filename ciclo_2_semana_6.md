@@ -2,11 +2,11 @@
 
 * [Enlace wiki](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/ciclo_2_semana_5)
 * [Aplicación Web](https://master.d3oxrj24xavama.amplifyapp.com/auth/login)
-* [APK](https://uniandes.sharepoint.com/:u:/s/ProyectoFinal179/EV1btIQDvftCm4razRH0J7EB6N5dWQyBdL_X1afnCBt4-w?e=t8mKh7)
+* [APK](https://uniandes.sharepoint.com/:u:/s/ProyectoFinal179/EfgN2w7xhKlIuYLjVzmUlSYBrEfFC0GHzSFiCQvm7-9wlA?e=8lOrNE)
 
 ## Acceso a las aplicaciones
 
-De acuerdo al avance obtenido en la última semana, el acceso a la aplicación se debe realizar con usuario registrado. Por lo tanto, la manera en la que se accedía anteriormente ha quedado obsoleta. Auque es posible realizar el registro vía web de un candidato o una compañía, no es posible hacerlo para el rol de ABC Jobs, por esta razón, se comparte dicho usuario. Adicional se comparte un usuario de pruebas con rol candidato y rol empresa. 
+A partir de este avance, el acceso a las dos aplicaciones, web y móvil, se debe realizar con usuario registrado. A continuación se relaciona un usuario de prueba para cada rol. 
 
 **Credenciales de acceso:**
 
@@ -22,11 +22,7 @@ De acuerdo al avance obtenido en la última semana, el acceso a la aplicación s
   - **Email:** `candidate@gmail.com`
   - **Contraseña:** `abcd1234**`
 
-Los usuarios con el rol "employee" se registran automáticamente a través de scripts en la base de datos y no requieren un proceso de registro convencional.
-
-**Nota:** la autenticación está totalmente implementada en la versión web pero no en la aplicación móvil, por lo tanto, para acceder a la aplicación móvil usando diferentes roles se debe continuar haciendo como en las versiones anteriores.
-
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/9912a875-0518-499a-9200-e993b6c80076)
+**Nota:** Los usuarios con el rol "employee" se registran automáticamente a través de scripts en la base de datos y no requieren un proceso de registro convencional.
 
 # Avances Atributos de Calidad
 * [Disponibilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/atributo_de_calidad_disponibilidad)
@@ -54,7 +50,7 @@ Los usuarios con el rol "employee" se registran automáticamente a través de sc
 
 
 # Evidencias de avance semanal 
-## Historias de usuario
+## Historias de usuario finalizadas
 
 * [ABCJ-38: Seleccionar un candidato y asigar a un proyecto (web)](https://proyecto-final-15.atlassian.net/browse/ABCJ-38)
 * [ABCJ-47: Realizar login como candidato (móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-47)
@@ -65,22 +61,21 @@ Los usuarios con el rol "employee" se registran automáticamente a través de sc
 * [ABCJ-56: Listar resultado entrevista (empresa, móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-56)
 * [ABCJ-39: Seleccionar un candidato y asignar a un proyecto (móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-39)
 
-
 ## Internacionalización
 * [Video demo internacionalización](https://uniandes.sharepoint.com/:v:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/Videos/Demo%20internacionalizacion.mp4?csf=1&web=1&e=hYFaoc)
 * [Evidencias internacionalización](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/internacionalizacion)
 
 ### Burndown chart
 
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/7fc33eb5-57a4-4a37-9712-e065e3a50885)
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/b52eb06e-919c-4508-b3ac-6dbe94fef8b9)
 
 ### Velocity chart
 
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/07d60dc5-7e22-4c57-9312-51232d1a1617)
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/e0902c9c-13db-4467-b6fa-2736855f97f0)
 
 ### Value chart
 
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/5cf8f8e6-a90a-4f59-9687-38a926f5a239)
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/efdda68a-3a5e-41f4-a963-9f58565cb511)
 
 
 # Historias de usuario Sprint 3
