@@ -53,13 +53,13 @@ A partir de este avance, el acceso a las dos aplicaciones, web y móvil, se debe
 ## Historias de usuario finalizadas
 
 * [ABCJ-38: Seleccionar un candidato y asigar a un proyecto (web)](https://proyecto-final-15.atlassian.net/browse/ABCJ-38)
-* [ABCJ-47: Realizar login como candidato (móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-47)
+* [ABCJ-39: Seleccionar un candidato y asignar a un proyecto (móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-39)
+* [ABCJ-44: Evaluar el desempeño de un candidato (empresa, móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-44)
 * [ABCJ-46: Realizar login como empresa (móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-46)
+* [ABCJ-47: Realizar login como candidato (móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-47)
 * [ABCJ-50: Listar entrevista programada (candidato, móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-50)
 * [ABCJ-54: Listar entrevista programada (empresa, móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-54)
-* [ABCJ-44: Evaluar el desempeño de un candidato (empresa, móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-44)
 * [ABCJ-56: Listar resultado entrevista (empresa, móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-56)
-* [ABCJ-39: Seleccionar un candidato y asignar a un proyecto (móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-39)
 
 ## Internacionalización
 * [Video demo internacionalización](https://uniandes.sharepoint.com/:v:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/Videos/Demo%20internacionalizacion.mp4?csf=1&web=1&e=hYFaoc)
@@ -89,6 +89,6 @@ A partir de este avance, el acceso a las dos aplicaciones, web y móvil, se debe
 
 # Video con evidencias incluido funcionalidad
 
-* [Demo aplicación Web y Movil](https://uniandes.sharepoint.com/:v:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/Videos/DemoHistorias.mp4?csf=1&web=1&e=2S6RSQ)
+* [Demo aplicación Web y Movil]()
 
-* [Showcase](https://uniandes.voicethread.com/share/25389129)
+* [Showcase]()
