@@ -91,4 +91,4 @@ A partir de este avance, el acceso a las dos aplicaciones, web y móvil, se debe
 
 * [Demo aplicación Web y Movil](https://uniandes.sharepoint.com/:v:/s/ProyectoFinal179/EdxG2ElLBhRFhtq1oxypuWoBlQ-fFsUeFSEPQXwqd71MgA?e=o2VR0a)
 
-* [Showcase]()
+* [Showcase](https://uniandes.voicethread.com/share/25477635/)
