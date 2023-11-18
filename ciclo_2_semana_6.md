@@ -72,17 +72,15 @@ Los usuarios con el rol "employee" se registran automáticamente a través de sc
 
 ### Burndown chart
 
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/d81cde32-4171-4746-b029-08bfa9eafdf3)
-
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/7fc33eb5-57a4-4a37-9712-e065e3a50885)
 
 ### Velocity chart
 
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/ac6eac48-9f3c-449d-a7e4-f6b82c950720)
-
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/07d60dc5-7e22-4c57-9312-51232d1a1617)
 
 ### Value chart
 
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/c1e9eb8f-ee4f-40f9-b5b7-b182868b1f69)
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/5cf8f8e6-a90a-4f59-9687-38a926f5a239)
 
 
 # Historias de usuario Sprint 3
