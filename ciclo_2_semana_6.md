@@ -72,15 +72,18 @@ Los usuarios con el rol "employee" se registran automáticamente a través de sc
 
 ### Burndown chart
 
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/827a3103-7c90-4ab5-80cb-c2ccab323bb6)
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/d81cde32-4171-4746-b029-08bfa9eafdf3)
+
 
 ### Velocity chart
 
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/96ec28d6-6989-486c-a9bc-505259e9e81b)
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/ac6eac48-9f3c-449d-a7e4-f6b82c950720)
+
 
 ### Value chart
 
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/84690e85-2872-479a-a13d-fcd5d0275785)
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/c1e9eb8f-ee4f-40f9-b5b7-b182868b1f69)
+
 
 # Historias de usuario Sprint 3
 * [Backlog historias de usuario](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1/backlog?issueType=10001)
