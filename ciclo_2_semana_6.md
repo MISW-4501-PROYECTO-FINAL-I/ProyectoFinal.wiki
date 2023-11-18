@@ -48,6 +48,10 @@ Los usuarios con el rol "employee" se registran automáticamente a través de sc
 * [Semana 4: Pruebas de rendimiento](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/pruebas_de_rendimiento)
 * [Semana 5: Pruebas de escalabilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/pruebas_de_escalabilidad)
 * [Semana 5: Demo pruebas de escalabilidad](https://uniandes.sharepoint.com/:v:/s/ProyectoFinal179/Ea8vORJlo99EkqaNRChvCVIBgDfb07T4eYpKG8X7n-PlEw?e=z5DHDN)
+* [Semana 6: Pruebas funcionales](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/pruebas_de_escalabilidad)
+* [Semana 6: Demo pruebas con Cypress](https://uniandes.sharepoint.com/:v:/s/ProyectoFinal179/Ef6p8Jvp0qtAr5bNpk_VeHMBrS9n18JOe_l4R61gjBu34g?e=A1mIUo)
+
+
 
 # Evidencias de avance semanal 
 ## Historias de usuario
