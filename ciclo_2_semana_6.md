@@ -1,6 +1,6 @@
 # Entrega Semana 6
 
-* [Enlace wiki](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/ciclo_2_semana_5)
+* [Enlace wiki](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/ciclo_2_semana_6)
 * [Aplicación Web](https://master.d3oxrj24xavama.amplifyapp.com/auth/login)
 * [APK](https://uniandes.sharepoint.com/:u:/s/ProyectoFinal179/EfgN2w7xhKlIuYLjVzmUlSYBrEfFC0GHzSFiCQvm7-9wlA?e=8lOrNE)
 
@@ -52,7 +52,7 @@ A partir de este avance, el acceso a las dos aplicaciones, web y móvil, se debe
 # Evidencias de avance semanal 
 ## Historias de usuario finalizadas
 
-* [ABCJ-38: Seleccionar un candidato y asigar a un proyecto (web)](https://proyecto-final-15.atlassian.net/browse/ABCJ-38)
+* [ABCJ-38: Seleccionar un candidato y asignar a un proyecto (web)](https://proyecto-final-15.atlassian.net/browse/ABCJ-38)
 * [ABCJ-39: Seleccionar un candidato y asignar a un proyecto (móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-39)
 * [ABCJ-44: Evaluar el desempeño de un candidato (empresa, móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-44)
 * [ABCJ-46: Realizar login como empresa (móvil)](https://proyecto-final-15.atlassian.net/browse/ABCJ-46)
@@ -87,7 +87,7 @@ A partir de este avance, el acceso a las dos aplicaciones, web y móvil, se debe
 * [Tablero Jira](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1)
 * [Tablero GitHub](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1/views/2)
 
-# Video con evidencias incluido funcionalidad
+# Evidencias incluido funcionalidad
 
 * [Demo aplicación Web y Movil](https://uniandes.sharepoint.com/:v:/s/ProyectoFinal179/EdxG2ElLBhRFhtq1oxypuWoBlQ-fFsUeFSEPQXwqd71MgA?e=o2VR0a)
 
