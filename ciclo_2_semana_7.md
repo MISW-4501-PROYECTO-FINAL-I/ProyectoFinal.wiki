@@ -1,6 +1,6 @@
-# Entrega Semana 7
+# Cierre de Sprint 3
 
-* [Enlace wiki](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/ciclo_2_semana_7)
+* [Wiki](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/ciclo_2_semana_7)
 * [Aplicación Web](https://master.d3oxrj24xavama.amplifyapp.com/auth/login)
 * [APK](https://uniandes.sharepoint.com/:u:/s/ProyectoFinal179/EfgN2w7xhKlIuYLjVzmUlSYBrEfFC0GHzSFiCQvm7-9wlA?e=8lOrNE)
 
