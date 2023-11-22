@@ -18,7 +18,7 @@
 ## Visión de arquitectura
 * [Visión de arquitectura](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Documento-arquitectura)
 * [Justificación de arquitectura](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/justificacion_arquitectura)
-* [Modelo de contexto](https://uniandes.sharepoint.com/:i:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%202/Contexto.jpg?csf=1&web=1&e=gNrdCA)
+* [Modelo de contexto](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/diagrama_de_contexto)
 * [Modelo de dominio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/modelo_de_dominio)
 * [Vista de Informacion](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/vista_de_informacion)
 * [Vista Funcional](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/vista_funcional)
