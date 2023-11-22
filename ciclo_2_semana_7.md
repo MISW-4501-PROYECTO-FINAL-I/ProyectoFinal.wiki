@@ -45,7 +45,8 @@ A partir de este avance, el acceso a las dos aplicaciones, web y móvil, se debe
 # Ejecución de pruebas
 
 * [Documento Estrategia de Pruebas](https://uniandes.sharepoint.com/:w:/s/ProyectoFinal179/Ed52rU3on-xBmqR2h62grVcBxEq5YE9SB4fgGKxd_jX5KA?e=Ha7acE)
-* [Semana 1 y 2: Pruebas unitarias y coverage](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/pruebas_unitarias)
+* [Semana 1: Pruebas unitarias](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/pruebas_unitarias)
+* [Semana 2: Coverage](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/coverage)
 * [Semana 3: Implementación pruebas de usabilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/implementacion_pruebas_de_usabilidad)
 * [Semana 4: Pruebas de rendimiento](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/pruebas_de_rendimiento)
 * [Semana 5: Pruebas de escalabilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/pruebas_de_escalabilidad)
