@@ -47,7 +47,8 @@ A partir de este avance, el acceso a las dos aplicaciones, web y móvil, se debe
 * [Semana 6: Pruebas funcionales](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Pruebas-funcionales)
 * [Semana 6: Demo pruebas con Cypress](https://uniandes.sharepoint.com/:v:/s/ProyectoFinal179/Ef6p8Jvp0qtAr5bNpk_VeHMBrS9n18JOe_l4R61gjBu34g?e=A1mIUo)
 
-# Evidencias de avance semanal 
+# Evidencias de cierre sprint 3
+
 ## Historias de usuario finalizadas
 
 * [ABCJ-38: Seleccionar un candidato y asignar a un proyecto (web)](https://proyecto-final-15.atlassian.net/browse/ABCJ-38)
@@ -63,17 +64,42 @@ A partir de este avance, el acceso a las dos aplicaciones, web y móvil, se debe
 * [Video demo internacionalización](https://uniandes.sharepoint.com/:v:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/Videos/Demo%20internacionalizacion.mp4?csf=1&web=1&e=hYFaoc)
 * [Evidencias internacionalización](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/internacionalizacion)
 
+## Gráficas
+
 ### Burndown chart
 
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/b52eb06e-919c-4508-b3ac-6dbe94fef8b9)
+'''
+Insert image
+'''
 
 ### Velocity chart
 
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/e0902c9c-13db-4467-b6fa-2736855f97f0)
+'''
+Insert image
+'''
 
 ### Value chart
 
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/efdda68a-3a5e-41f4-a963-9f58565cb511)
+'''
+Insert image
+'''
+
+### Release burndown chart 
+
+'''
+Insert image
+'''
+
+### Code coverage char 
+
+'''
+Insert image
+'''
+
+## Retrospectiva
+
+* [Retrospective Feedback](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/retrospectiva)
+
 
 # Historias de usuario Sprint 3
 * [Backlog historias de usuario](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1/backlog?issueType=10001)
