@@ -30,7 +30,7 @@
 * [Priorización de escenarios](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Priorizacion)
 
 ## Historias de usuario
-* [Historias de usuario](https://proyecto-final-15.atlassian.net/jira/software/projects/MISOPY/boards/1/backlog)
+* [Historias de usuario](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1/backlog?issueType=10001)
 * [Velocidad del equipo](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Velocidad-del-equipo)
 
 ## Estrategia de pruebas
