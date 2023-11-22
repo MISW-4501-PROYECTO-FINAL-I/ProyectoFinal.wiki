@@ -1,6 +1,7 @@
 # Pruebas funcionales
 
-[Descarga archivo configuración](https://uniandes.sharepoint.com/:u:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/web.cy.js)
+* [Video demo](https://uniandes.sharepoint.com/:v:/s/ProyectoFinal179/Ef6p8Jvp0qtAr5bNpk_VeHMBrS9n18JOe_l4R61gjBu34g?e=A1mIUo)
+* [Descarga archivo configuración](https://uniandes.sharepoint.com/:u:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/web.cy.js)
 
 ## Historias de usuario validadas
 
