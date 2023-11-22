@@ -36,6 +36,6 @@ Ahora, en el segundo ciclo, estamos inmersos en la fase de implementaci√≥n. Aqu√
 
 ## Recursos del proyecto
 
-* [Teams - OneDrive - Entregables](https://uniandes.sharepoint.com/:f:/r/sites/ProyectoFinal179/Documentos%20compartidos/General?csf=1&web=1&e=ZOL3lX)
+* [Entregables en OneDrive](https://uniandes.sharepoint.com/:f:/r/sites/ProyectoFinal179/Documentos%20compartidos/General?csf=1&web=1&e=ZOL3lX)
 * [Diagramas Google Drive](https://drive.google.com/drive/folders/1TzL1-g0DdZigBxeIFF2yHgu0xkx5BG-R)
 * [Backlog Jira](https://proyecto-final-15.atlassian.net/jira/software/projects/MISOPY/boards/1/backlog)
