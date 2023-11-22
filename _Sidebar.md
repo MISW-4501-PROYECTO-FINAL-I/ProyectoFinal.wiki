@@ -25,7 +25,7 @@
 * [Justificación Arquitectura](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/justificacion_arquitectura)
 
 ## Escenarios de calidad
-* [ASR](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/escenarios_de_calidad_asr)
+* [ASR del proyecto](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/escenarios_de_calidad_asr)
 * [Escenarios de calidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/escenarios_de_calidad)
 * [Priorización de escenarios](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Priorizacion)
 
