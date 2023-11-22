@@ -52,6 +52,7 @@ A partir de este avance, el acceso a las dos aplicaciones, web y móvil, se debe
 * [Semana 5: Pruebas de escalabilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/pruebas_de_escalabilidad)
 * [Semana 6: Pruebas funcionales](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Pruebas-funcionales)
 * [Semana 7: Pruebas de seguridad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/pruebas_de_seguridad)
+* [Semana 7: Pruebas manuales exploratorias](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/pruebas_manuales_exploratorias)
 
 # Evidencias de cierre sprint 3
 
