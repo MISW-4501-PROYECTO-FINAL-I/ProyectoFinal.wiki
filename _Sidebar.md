@@ -1,15 +1,11 @@
 # Proyecto
 
 * [Home](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki)
+* [Backlog Jira](https://proyecto-final-15.atlassian.net/jira/software/projects/MISOPY/boards/1/backlog)
+* [Board GitHub](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1)
 
-## Definición
+## Definición y alcance
 * [Acta de Constitucion](https://uniandes.sharepoint.com/:b:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%201/Acta-de-Constitucion.pdf?csf=1&web=1&e=PJ27re)
-
-* [Board del proyecto](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1)
-* [Épicas y features](https://proyecto-final-15.atlassian.net/jira/software/projects/MISOPY/boards/1/backlog)
-* [Plan de trabajo y tablero](https://github.com/orgs/MISW-4501-PROYECTO-FINAL-I/projects/1)
-
-## Alcance
 * [EDT formato tabular](https://uniandes.sharepoint.com/:b:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%202/EDT%20-%20Formato%20Tabular.pdf?csf=1&web=1&e=eO4Pwb)
 * [EDT formato arbol](https://uniandes.sharepoint.com/:b:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Semana%202/EDT%20Formato%20Arbol.pdf?csf=1&web=1&e=Qf81aF)
 
