@@ -6,6 +6,12 @@
 
 * [commits](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/employees/graph?region=us-east-1)
 
+## Microservicio Scores
+
+* [pull-request](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/scores/pull-requests?region=us-east-1&pull-requests-meta=eyJmIjp7InRleHQiOiIifSwicyI6e30sIm4iOjEwLCJpIjowfQ)
+
+* [commits](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/scores/graph?region=us-east-1)
+
 ## Microservicio Tests
 
 * [pull-request](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/tests/pull-requests?region=us-east-1&pull-requests-meta=eyJmIjp7InRleHQiOiIifSwicyI6e30sIm4iOjEwLCJpIjowfQ)
