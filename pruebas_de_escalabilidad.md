@@ -1,5 +1,7 @@
 # Pruebas de Escalabilidad con JMeter
 
+* [Video demo](https://uniandes.sharepoint.com/:v:/s/ProyectoFinal179/Ea8vORJlo99EkqaNRChvCVIBgDfb07T4eYpKG8X7n-PlEw?e=z5DHDN)
+
 En el presente documento, se proporciona una descripción detallada de la configuración y resultados de las pruebas de rendimiento realizadas en el sistema. Estas pruebas son esenciales para evaluar la disponibilidad, estabilidad y eficiencia del sistema bajo cargas específicas. A continuación, se presentan los puntos clave que se abordarán en este informe.
 
 
