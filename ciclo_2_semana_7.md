@@ -47,12 +47,10 @@ A partir de este avance, el acceso a las dos aplicaciones, web y móvil, se debe
 * [Documento Estrategia de Pruebas](https://uniandes.sharepoint.com/:w:/s/ProyectoFinal179/Ed52rU3on-xBmqR2h62grVcBxEq5YE9SB4fgGKxd_jX5KA?e=Ha7acE)
 * [Semana 1: Pruebas unitarias](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/pruebas_unitarias)
 * [Semana 2: Coverage](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/coverage)
-* [Semana 3: Implementación pruebas de usabilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/implementacion_pruebas_de_usabilidad)
+* [Semana 3: Pruebas de usabilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/implementacion_pruebas_de_usabilidad)
 * [Semana 4: Pruebas de rendimiento](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/pruebas_de_rendimiento)
 * [Semana 5: Pruebas de escalabilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/pruebas_de_escalabilidad)
-* [Semana 5: Demo pruebas de escalabilidad](https://uniandes.sharepoint.com/:v:/s/ProyectoFinal179/Ea8vORJlo99EkqaNRChvCVIBgDfb07T4eYpKG8X7n-PlEw?e=z5DHDN)
 * [Semana 6: Pruebas funcionales](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Pruebas-funcionales)
-* [Semana 6: Demo pruebas con Cypress](https://uniandes.sharepoint.com/:v:/s/ProyectoFinal179/Ef6p8Jvp0qtAr5bNpk_VeHMBrS9n18JOe_l4R61gjBu34g?e=A1mIUo)
 
 # Evidencias de cierre sprint 3
 
