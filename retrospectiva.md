@@ -32,6 +32,7 @@
 
 - Trabajo en equipo: Continuar fomentando un ambiente de trabajo en equipo colaborativo.
 
+---
 
 # Retrospective Feedback Sprint 2
 
@@ -67,6 +68,7 @@
 
 - Trabajo en equipo: Continuar fomentando un ambiente de trabajo en equipo colaborativo.
 
+---
 
 # Retrospective Feedback Sprint 1
 
