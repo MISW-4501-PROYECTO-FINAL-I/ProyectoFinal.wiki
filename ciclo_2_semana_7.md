@@ -22,9 +22,9 @@ A partir de este avance, el acceso a las dos aplicaciones, web y móvil, se debe
   - **Email:** `candidate@gmail.com`
   - **Contraseña:** `abcd1234**`
 
-**Nota:** Los usuarios con el rol "employee" se registran automáticamente a través de scripts en la base de datos y no requieren un proceso de registro convencional.
+**Nota:** Los usuarios con el rol "employee" se registran a través de script en la base de datos, no requieren un proceso de registro convencional.
 
-# Avances Atributos de Calidad
+# Atributos de Calidad
 
 * [Disponibilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/atributo_de_calidad_disponibilidad)
 * [Escalabilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/atributo_de_calidad_escalabilidad)
