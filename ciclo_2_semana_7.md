@@ -78,6 +78,18 @@ A partir de este avance, el acceso a las dos aplicaciones, web y móvil, se debe
 # Historias de usuario Sprint 3
 * [Backlog historias de usuario](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1/backlog?issueType=10001)
 
+# Documentación del producto
+## Documentación técnica del producto
+
+* (Especificaciones Web)[#]
+* (Especificaciones Móvil)[#]
+
+## Instructivo de usuario para el uso del producto
+
+* (Instructivo Web)[#]
+* (Instructivo Móvil)[#]
+
+
 # Tablero del Proyecto
 
 * [Backlog Jira](https://proyecto-final-15.atlassian.net/jira/software/projects/ABCJ/boards/1/backlog?issueType=10003%2C10006%2C10007%2C10002)
