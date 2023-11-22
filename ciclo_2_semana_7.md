@@ -1,8 +1,8 @@
 # Cierre de Sprint 3
-
-* [Wiki](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/ciclo_2_semana_7)
+* [Wiki del proyecto](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki)
+* [Wiki semana 7](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/ciclo_2_semana_7)
 * [Aplicación Web](https://master.d3oxrj24xavama.amplifyapp.com/auth/login)
-* [APK](https://uniandes.sharepoint.com/:u:/s/ProyectoFinal179/EfgN2w7xhKlIuYLjVzmUlSYBrEfFC0GHzSFiCQvm7-9wlA?e=8lOrNE)
+* [Aplicacion Móvil (.apk)](https://uniandes.sharepoint.com/:u:/s/ProyectoFinal179/EfgN2w7xhKlIuYLjVzmUlSYBrEfFC0GHzSFiCQvm7-9wlA?e=8lOrNE)
 
 ## Acceso a las aplicaciones
 
