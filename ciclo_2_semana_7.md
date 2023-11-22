@@ -25,7 +25,9 @@ A partir de este avance, el acceso a las dos aplicaciones, web y móvil, se debe
 **Nota:** Los usuarios con el rol "employee" se registran automáticamente a través de scripts en la base de datos y no requieren un proceso de registro convencional.
 
 # Avances Atributos de Calidad
+
 * [Disponibilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/atributo_de_calidad_disponibilidad)
+* [Escalabilidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/atributo_de_calidad_escalabilidad)
 
 # Evidencias de avance DevOps
 
