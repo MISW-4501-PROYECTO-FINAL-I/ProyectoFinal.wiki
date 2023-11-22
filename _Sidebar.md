@@ -23,11 +23,11 @@
 * [Vista Funcional](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/vista_funcional)
 * [Vista de Despliegue](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/vista_de_despliegue)
 * [Justificación Arquitectura](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/justificacion_arquitectura)
+
 ## Escenarios de calidad
+* [ASR](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/escenarios_de_calidad_asr)
 * [Escenarios de calidad](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/escenarios_de_calidad)
 * [Priorización de escenarios](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Priorizacion)
-* [ASR](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/escenarios_de_calidad_asr)
-* [Historia de arquitectura](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Escenarios-de-Calidad)
 
 ## Historias de usuario
 * [Historias de usuario](https://proyecto-final-15.atlassian.net/jira/software/projects/MISOPY/boards/1/backlog)
