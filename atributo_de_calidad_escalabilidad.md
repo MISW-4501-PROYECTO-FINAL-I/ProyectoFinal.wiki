@@ -16,6 +16,7 @@
 * [HA ABCJ-69: Procesar pruebas de los aspirantes](https://proyecto-final-15.atlassian.net/browse/ABCJ-69)
 
 ### Punto de sensibilidad
+El sistema debe ser capaz de manejar un aumento significativo en la carga de trabajo, pasando de 30 a 100 usuarios por minuto y mantener esta eficiencia durante una hora continua. Representa un cambio crítico en la capacidad operativa del sistema.
 
 ### Estrategia de solución
 
