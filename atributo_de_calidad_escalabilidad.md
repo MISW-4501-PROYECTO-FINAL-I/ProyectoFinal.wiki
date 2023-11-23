@@ -2,7 +2,8 @@
 
 ## ASR ESC001: Procesar pruebas de los aspirantes
 
-### ASR
+### Enunciado del ASR
+
 | ID                                | ESC001                                        | Versión           | 1                   |
 | -------------  | ---------------  | ---------------  | ---------------  |
 | **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
