@@ -1,6 +1,6 @@
 # Escalabilidad
 
-## ASR ESC001: Procesar pruebas de los aspiranteS
+## ASR ESC001: Procesar pruebas de los aspirantes
 
 | ID                                | ESC001                                        | Versión           | 1                   |
 | -------------  | ---------------  | ---------------  | ---------------  |
