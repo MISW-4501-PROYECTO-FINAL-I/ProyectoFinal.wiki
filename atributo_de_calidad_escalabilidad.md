@@ -19,6 +19,11 @@
 El sistema debe ser capaz de manejar un aumento significativo en la carga de trabajo, pasando de 30 a 100 usuarios por minuto y mantener esta eficiencia durante una hora continua. Representa un cambio crítico en la capacidad operativa del sistema.
 
 ### Estrategia de solución
+Para abordar el desafío mencionado, se propone implementar una cola de mensajes SQS de AWS. Esta cola permitirá la transmisión eficiente de mensajes desde el microservicio de Pruebas (Tests) hasta el microservicio de Calificación de Pruebas (Scores). La estrategia implica delegar la responsabilidad de calificar las pruebas y persistir los resultados en la base de datos al microservicio Scores.
+
+En detalle, el microservicio Pruebas se encargará de recibir la respuesta a una pregunta y, en lugar de interactuar directamente con la base de datos, enviará esta información mediante la cola de mensajes SQS al microservicio Scores. El microservicio Scores, a su vez, realizará la calificación correspondiente y persistirá los resultados en la base de datos.
+
+Esta arquitectura permite una clara separación de responsabilidades entre los microservicios, optimizando la eficiencia del proceso. El microservicio Pruebas se concentra en gestionar las respuestas y determinar el siguiente nivel de dificultad de las preguntas, mientras que el microservicio Scores asume la tarea de calificación y almacenamiento en la base de datos. Este enfoque contribuirá a escalar la capacidad del sistema, abordando así el punto de sensibilidad identificado anteriormente.
 
 ### Diagrama de arquitectura
 ![diagramas_atributos_de_calidad drawio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/f1b1c2c5-bb7b-46fb-aac4-dcdafd8a1edc)
