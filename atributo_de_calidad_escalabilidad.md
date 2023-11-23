@@ -1,6 +1,6 @@
 # Escalabilidad
 
-<br>
+## ASR ESC001: Procesar las pruebas de los aspirante
 
 | ID                                | ESC001                                        | Versión           | 1                   |
 | -------------  | ---------------  | ---------------  | ---------------  |
@@ -9,18 +9,7 @@
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
 | Se generan satisfactoriamente los resultados de las calificaciones  | Se debe poder pasar de procesar 30 usuarios por minuto a 100 usuarios por minuto hasta por 60 minutos  |         |          |
 
-<br>
-
-| ID                                | ESC002                                        | Versión           | 1                   |
-| -------------  | ---------------  | ---------------  | ---------------  |
-| **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
-| Usuario    | Inicio de sesión    | El Sistema       | Operación normal |
-| **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
-| El usuario ingresa al sistema satisfactoriamente.  | Se debe poder pasar de procesar 1000 usuarios por segundo a 10,000 usuarios por segundo hasta por 10 minutos  |         |          |
-
-<br>
-
-## Resultados Pruebas de escalabilidad  Jmeter
+### Resultados Pruebas de escalabilidad  Jmeter
 
 Configuración de la prueba
 
@@ -64,3 +53,13 @@ Aquí podemos observar los primeros registros los cuales no generar error, con u
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/30455daa-d1b0-45ab-92fb-e30e54bdeb22)
 
 En términos generales, la muestra comenzó a 200 milisegundos y se mantuvo constante hasta las 17:30:00. Luego, experimentó un aumento gradual hasta alcanzar su máximo de 450 milisegundos a las 17:30:10, seguido de un rápido descenso a 170 milisegundos a las 17:30:20, donde se mantuvo constante. Lo que indica que en general la respuesta en los mejores tiempos0.15 segundos, lo que indica una respuesta apropiada para el proceso que se ejecutó. 
+
+## ASR ESC002: Inicio de sesión 
+
+| ID                                | ESC002                                        | Versión           | 1                   |
+| -------------  | ---------------  | ---------------  | ---------------  |
+| **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
+| Usuario    | Inicio de sesión    | El Sistema       | Operación normal |
+| **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
+| El usuario ingresa al sistema satisfactoriamente.  | Se debe poder pasar de procesar 1000 usuarios por segundo a 10,000 usuarios por segundo hasta por 10 minutos  |         |          |
+
