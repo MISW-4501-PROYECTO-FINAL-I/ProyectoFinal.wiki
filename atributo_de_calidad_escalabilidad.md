@@ -15,10 +15,15 @@
 
 * [HA ABCJ-69: Procesar pruebas de los aspirantes](https://proyecto-final-15.atlassian.net/browse/ABCJ-69)
 
+### Punto de sensibilidad
+
+### Estrategia de solución
+
 ### Diagrama de arquitectura
 ![diagramas_atributos_de_calidad drawio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/f1b1c2c5-bb7b-46fb-aac4-dcdafd8a1edc)
 
-### Resultados Pruebas de escalabilidad  Jmeter
+
+## Resultados Pruebas de escalabilidad  Jmeter
 
 Configuración de la prueba
 
