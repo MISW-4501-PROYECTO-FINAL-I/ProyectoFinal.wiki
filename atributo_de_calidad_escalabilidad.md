@@ -11,7 +11,8 @@
 | Se generan satisfactoriamente los resultados de las calificaciones  | Se debe poder pasar de procesar 30 usuarios por minuto a 100 usuarios por minuto hasta por 60 minutos  |         |          |
 
 ### Historias de Arquitectura
-*[HA ABCJ-69: Procesar pruebas de los aspirantes](https://proyecto-final-15.atlassian.net/browse/ABCJ-69)
+
+* [HA ABCJ-69: Procesar pruebas de los aspirantes](https://proyecto-final-15.atlassian.net/browse/ABCJ-69)
 
 ### Diagrama de arquitectura
 ![diagramas_atributos_de_calidad drawio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/f1b1c2c5-bb7b-46fb-aac4-dcdafd8a1edc)
