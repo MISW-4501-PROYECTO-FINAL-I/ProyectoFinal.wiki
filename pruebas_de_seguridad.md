@@ -43,23 +43,41 @@ En este caso hemos eliminado la función Python f-string en el retorno del endpo
 ## Seguridad
 
 1. 
+
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/06be6be7-6b64-4072-a285-cfa059af4792)
+
 2. 
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/0a9e22ff-7cbc-4628-8a08-3df9a9f467a2)
+
+3. 
+
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/4394b01e-dfb7-4959-9630-415f401642d7)
+
+4. 
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/2f0ab427-fe95-4ee6-b1ea-eb9a99cabf59)
+
+5. 
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/53bd262b-3a3d-45ce-ba5b-9f614d02ff85)
+
+
 
 ### Solución
 
 1. 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/6ff690d2-6630-45c1-bf06-f2de7faaaa50)
 
-Dentro de nuestro Cluste de Kubernetes se configura un nuevo secret para almacenar la cadena de conexión a nuestra base de datos.
+Dentro de nuestro Cluster de Kubernetes se configura un nuevo secret para almacenar la cadena de conexión a nuestra base de datos.
 
 2. 
+
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/af02c11f-2f46-4ff9-83bb-0e7a32d6326b)
+
 Dentro del archivo yaml se accede al secret guardado previamente para configurarlo como una variable de entorno
 
 3. 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/10f5b6fb-337d-4eb8-b701-478fdc23d25d)
+
 Se eliminan los registros dentro del archivo DockerFile
 
 4. 
@@ -67,17 +85,32 @@ Se eliminan los registros dentro del archivo DockerFile
 
 En el proyecto se importan las librerías necesarias para la lectura de las variables de entorno del POD en ejecución
 
+5. 
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/81ae2733-df8d-4e1e-a075-52abd3cf570d)
+
+Se hace uso del servicio de AWS llamado Secrets Manager  para la administración de información de conexión a SonarCloud y configuraciones de los Pipelines para cada micro servicio.
+
+6. 
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/5390b2b7-87aa-4da3-a9dd-947fd58e93b0)
+
+Dentro de los archivos yaml para cada etapa de los Pipeline se agrega las respectivas variables de entorno
+
+7. 
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/ea9a9696-de90-4a71-8506-087c1dce801f)
+
+Se reemplaza la función Random por Secrets de Python, esta proporciona una fuente más segura de generación de números aleatorios. Está diseñada específicamente para aplicaciones en las que la seguridad es esencial
 
 
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/0a9e22ff-7cbc-4628-8a08-3df9a9f467a2)
-
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/9ca3ac1d-1c90-46c0-9f26-7558eb6cdb70)
-
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/2f0ab427-fe95-4ee6-b1ea-eb9a99cabf59)
-
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/53bd262b-3a3d-45ce-ba5b-9f614d02ff85)
-
-
+## Coverage
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/f59d03fd-02fb-4da4-9e12-5792a18ba3b0)
+
+### Solución
+
+1. 
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/b9c61721-9beb-473e-bc00-02d2b752d552)
+
+Dentro del archivo testespec.yaml se incluye la instrucción para la generación del archivo xml tomado por SonarCloud
 
