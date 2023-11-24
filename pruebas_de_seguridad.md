@@ -23,6 +23,7 @@ Luego de realizar los cambios sugeridos por SonarCloud tenemos el siguiente resu
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/1a7b1b84-d8ec-4d63-b834-3bf83146f33f)
 
+# Descricpión y solución
 
 ## Code Smells
 
