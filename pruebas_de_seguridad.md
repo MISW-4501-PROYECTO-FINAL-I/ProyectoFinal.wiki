@@ -27,19 +27,20 @@ Luego de realizar los cambios sugeridos por SonarCloud tenemos el siguiente resu
 
 ## Code Smells
 
+La regla S2275 se refiere a casos en los que formatear una cadena generaría una excepción.
+Puede generar un problema si, por ejemplo, una cadena formateada con % no devuelve el texto esperado debido a que algunos argumentos no se utilizan correctamente.
+
+También cubre casos en los que una cadena formateada con str.format o una "f-string" no devuelve la cadena esperada debido a argumentos no utilizados.
+En el caso de los registradores, se destaca que generarán un error si el mensaje no está formateado correctamente.
+
+
 1. 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/5cd843a4-7b43-44ca-94a2-8514c58c4f0a)
 
 2.
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/aebfad6e-5b14-4385-853e-6b789566a6fe)
 
-Regla S2275: 
 
-La regla S2275 se refiere a casos en los que formatear una cadena generaría una excepción.
-Puede generar un problema si, por ejemplo, una cadena formateada con % no devuelve el texto esperado debido a que algunos argumentos no se utilizan correctamente.
-
-También cubre casos en los que una cadena formateada con str.format o una "f-string" no devuelve la cadena esperada debido a argumentos no utilizados.
-En el caso de los registradores, se destaca que generarán un error si el mensaje no está formateado correctamente.
 
 ### Solución 
 
@@ -49,6 +50,12 @@ En este caso hemos eliminado la función Python f-string en el retorno del endpo
 
 
 ## Seguridad
+
+El uso de ENV y ARG para manejar secretos puede dar lugar a la divulgación de información sensible en un ámbito inapropiado.
+
+Las instrucciones ARG y ENV en un archivo Dockerfile se utilizan para configurar la construcción de la imagen y el entorno del contenedor, respectivamente. Ambos pueden utilizarse durante el tiempo de construcción de la imagen, durante la ejecución de comandos en el contenedor, y ENV también se puede utilizar en tiempo de ejecución.
+
+En la mayoría de los casos, los límites de confianza se violan cuando un secreto se expone en un repositorio de código fuente o en un entorno de implementación no controlado. Personas no autorizadas que no necesitan conocer el secreto podrían obtener acceso a él. Posteriormente, podrían utilizarlo para obtener acceso no deseado a servicios o recursos asociados.
 
 1. 
 
@@ -68,11 +75,7 @@ En este caso hemos eliminado la función Python f-string en el retorno del endpo
 5. 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/53bd262b-3a3d-45ce-ba5b-9f614d02ff85)
 
-El uso de ENV y ARG para manejar secretos puede dar lugar a la divulgación de información sensible en un ámbito inapropiado.
 
-Las instrucciones ARG y ENV en un archivo Dockerfile se utilizan para configurar la construcción de la imagen y el entorno del contenedor, respectivamente. Ambos pueden utilizarse durante el tiempo de construcción de la imagen, durante la ejecución de comandos en el contenedor, y ENV también se puede utilizar en tiempo de ejecución.
-
-En la mayoría de los casos, los límites de confianza se violan cuando un secreto se expone en un repositorio de código fuente o en un entorno de implementación no controlado. Personas no autorizadas que no necesitan conocer el secreto podrían obtener acceso a él. Posteriormente, podrían utilizarlo para obtener acceso no deseado a servicios o recursos asociados.
 
 
 ### Solución
@@ -116,6 +119,8 @@ Se reemplaza la función Random por Secrets de Python, esta proporciona una fuen
 
 
 ## Coverage
+
+La cobertura de código mide la proporción del código fuente que es ejecutada durante la ejecución de las pruebas automatizadas. En otras palabras, indica cuántas líneas de código son evaluadas por las pruebas automatizadas en comparación con el total de líneas de código en el proyecto. Este análisis ayuda a identificar áreas del código que no están siendo probadas, lo que podría aumentar el riesgo de errores no detectados.
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/f59d03fd-02fb-4da4-9e12-5792a18ba3b0)
 
