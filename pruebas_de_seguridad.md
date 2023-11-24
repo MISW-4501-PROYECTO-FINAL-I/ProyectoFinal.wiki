@@ -1,6 +1,16 @@
 # pruebas_de_seguridad
 
+En este conjunto de pruebas de seguridad, exploraremos con SonarCloud el código de uno de los microservicios de ABC Jobs para la identificación y mitigación de riesgos de seguridad en el código fuente. Desde vulnerabilidades conocidas hasta prácticas de codificación inseguras se tomaran en cuenta para reducir el riesgo frente  a posibles ataques.
+
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/793c50a1-671f-44c2-893d-686607d60c66)
+
+En la imagen anterior podemos ver que el proyecto tiene una calificación general (A), lo cual es positivo. Sin embargo, se deben revisar temas relacionados con Seguridad, Bad Smells y Coverage. Esto lleva a que el análisis de código no pase para este micro servicio.
+
+Vulnerabilidades (8): Se identificaron ocho vulnerabilidades en el código. Estas deben abordarse cuidadosamente, ya que las vulnerabilidades pueden ser puntos críticos de seguridad. Asegúrate de revisar cada una y aplicar soluciones adecuadas.
+
+Code Smells (2): Son indicativos de posibles problemas en el diseño o implementación del código.
+
+Cobertura (0.0%): La cobertura del código es 0.0%, sugiere que no se están realizando pruebas unitarias o la cobertura de las pruebas es baja. Sin embargo, esto corresponde a configuraciones de los test, no se esta generando el archivo XML que requiere SonarCloud para su respectivo analisis. 
 
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/d3f35c84-a62a-4b20-957f-b6df8d67be7b)
