@@ -21,7 +21,7 @@ El sistema debe ser capaz de manejar un aumento significativo en la carga de tra
 ### Estrategia de solución
 Para mejorar la capacidad del sistema y abordar el punto de sensibilidad, se propone la implementación de una cola de mensajes SQS de AWS. En esta estrategia, el microservicio de Pruebas se encargará de recibir respuestas y determinar el nivel de dificultad de las preguntas, sin interactuar directamente con la base de datos. En cambio, enviará los resultados mediante la cola de mensajes al microservicio de Calificación de Pruebas, que se encargará de la calificación y persistencia en la base de datos. Esta separación de responsabilidades mejora la eficiencia y facilita la escalabilidad del sistema.
 
-### Diagrama de arquitectura
+### Arquitectura de la solución 
 ![diagramas_atributos_de_calidad drawio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/f1b1c2c5-bb7b-46fb-aac4-dcdafd8a1edc)
 
 
@@ -78,4 +78,17 @@ En términos generales, la muestra comenzó a 200 milisegundos y se mantuvo cons
 | Usuario    | Inicio de sesión    | El Sistema       | Operación normal |
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
 | El usuario ingresa al sistema satisfactoriamente.  | Se debe poder pasar de procesar 1000 usuarios por segundo a 10,000 usuarios por segundo hasta por 10 minutos  |         |          |
+
+
+### Historias de Arquitectura
+
+* [HA ABCJ-70: Inicio de sesión](https://proyecto-final-15.atlassian.net/browse/ABCJ-70)
+
+### Punto de sensibilidad
+
+
+### Estrategia de solución
+
+
+### Arquitectura de la solución 
 
