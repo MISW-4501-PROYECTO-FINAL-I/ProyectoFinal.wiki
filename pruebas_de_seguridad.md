@@ -17,6 +17,13 @@ Cobertura (0.0%): La cobertura del código es 0.0%, sugiere que no se están rea
 
 En la imagen anterior podemos ver más en detalle los puntos a revisar por nuestra parte.
 
+Luego de realizar los cambios sugeridos por SonarCloud tenemos el siguiente resultado
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/b5e617bd-cc04-477a-b88c-afd95a0324f3)
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/1a7b1b84-d8ec-4d63-b834-3bf83146f33f)
+
+
 ## Code Smells
 
 1. 
@@ -60,6 +67,11 @@ En este caso hemos eliminado la función Python f-string en el retorno del endpo
 5. 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/53bd262b-3a3d-45ce-ba5b-9f614d02ff85)
 
+El uso de ENV y ARG para manejar secretos puede dar lugar a la divulgación de información sensible en un ámbito inapropiado.
+
+Las instrucciones ARG y ENV en un archivo Dockerfile se utilizan para configurar la construcción de la imagen y el entorno del contenedor, respectivamente. Ambos pueden utilizarse durante el tiempo de construcción de la imagen, durante la ejecución de comandos en el contenedor, y ENV también se puede utilizar en tiempo de ejecución.
+
+En la mayoría de los casos, los límites de confianza se violan cuando un secreto se expone en un repositorio de código fuente o en un entorno de implementación no controlado. Personas no autorizadas que no necesitan conocer el secreto podrían obtener acceso a él. Posteriormente, podrían utilizarlo para obtener acceso no deseado a servicios o recursos asociados.
 
 
 ### Solución
