@@ -85,7 +85,7 @@ En términos generales, la muestra comenzó a 200 milisegundos y se mantuvo cons
 * [HA ABCJ-70: Inicio de sesión](https://proyecto-final-15.atlassian.net/browse/ABCJ-70)
 
 ### Punto de sensibilidad
-
+Aumentar la capacidad del sistema para procesar el inicio de sesión de usuarios, pasando de 1000 a 10,000 usuarios por segundo y manteniendo esta eficiencia durante hasta 10 minutos.
 
 ### Estrategia de solución
 
