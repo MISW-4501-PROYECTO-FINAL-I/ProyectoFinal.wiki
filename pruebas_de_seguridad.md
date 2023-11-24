@@ -23,7 +23,7 @@ Luego de realizar los cambios sugeridos por SonarCloud tenemos el siguiente resu
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/1a7b1b84-d8ec-4d63-b834-3bf83146f33f)
 
-# Descricpión y solución
+# Descripción y solución
 
 ## Code Smells
 
@@ -44,9 +44,10 @@ En el caso de los registradores, se destaca que generarán un error si el mensaj
 
 ### Solución 
 
+En este caso hemos eliminado la función Python f-string en el retorno de los Endpoint
+
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/43acb8f0-ab11-485e-b720-9b678dc673cf)
 
-En este caso hemos eliminado la función Python f-string en el retorno del endpoint
 
 
 ## Seguridad
@@ -76,46 +77,46 @@ En la mayoría de los casos, los límites de confianza se violan cuando un secre
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/53bd262b-3a3d-45ce-ba5b-9f614d02ff85)
 
 
-
-
 ### Solución
+
+Dentro de nuestro Cluster de Kubernetes se configura un nuevo secret para almacenar la cadena de conexión a nuestra base de datos.
 
 1. 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/6ff690d2-6630-45c1-bf06-f2de7faaaa50)
 
-Dentro de nuestro Cluster de Kubernetes se configura un nuevo secret para almacenar la cadena de conexión a nuestra base de datos.
+Dentro del archivo yaml se accede al secret guardado previamente para configurarlo como una variable de entorno.
 
 2. 
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/af02c11f-2f46-4ff9-83bb-0e7a32d6326b)
 
-Dentro del archivo yaml se accede al secret guardado previamente para configurarlo como una variable de entorno
+Se eliminan los registros dentro del archivo DockerFile.
 
 3. 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/10f5b6fb-337d-4eb8-b701-478fdc23d25d)
 
-Se eliminan los registros dentro del archivo DockerFile
+En el proyecto se importan las librerías necesarias para la lectura de las variables de entorno del POD en ejecución.
 
 4. 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/49bb24ef-825c-4b15-ac3f-788ca63d61b0)
 
-En el proyecto se importan las librerías necesarias para la lectura de las variables de entorno del POD en ejecución
+Se hace uso del servicio de AWS llamado Secrets Manager  para la administración de información de conexión a SonarCloud y configuraciones de los Pipelines para cada micro servicio.
 
 5. 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/81ae2733-df8d-4e1e-a075-52abd3cf570d)
 
-Se hace uso del servicio de AWS llamado Secrets Manager  para la administración de información de conexión a SonarCloud y configuraciones de los Pipelines para cada micro servicio.
+Dentro de los archivos yaml para cada etapa de los Pipeline se agrega las respectivas variables de entorno.
 
 6. 
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/5390b2b7-87aa-4da3-a9dd-947fd58e93b0)
 
-Dentro de los archivos yaml para cada etapa de los Pipeline se agrega las respectivas variables de entorno
+Se reemplaza la función Random por Secrets de Python, esta proporciona una fuente más segura de generación de números aleatorios. Está diseñada específicamente para aplicaciones en las que la seguridad es esencial.
 
 7. 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/ea9a9696-de90-4a71-8506-087c1dce801f)
 
-Se reemplaza la función Random por Secrets de Python, esta proporciona una fuente más segura de generación de números aleatorios. Está diseñada específicamente para aplicaciones en las que la seguridad es esencial
+
 
 
 ## Coverage
