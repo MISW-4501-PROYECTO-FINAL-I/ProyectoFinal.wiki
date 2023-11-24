@@ -127,9 +127,11 @@ La cobertura de código mide la proporción del código fuente que es ejecutada 
 
 ### Solución
 
+Dentro del archivo testespec.yaml se incluye la instrucción para la generación del archivo xml tomado por SonarCloud
+
 1. 
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/b9c61721-9beb-473e-bc00-02d2b752d552)
 
-Dentro del archivo testespec.yaml se incluye la instrucción para la generación del archivo xml tomado por SonarCloud
+
 
