@@ -17,9 +17,20 @@
 
 ### Punto de sensibilidad
 
+El sistema debe calcular el nivel de dificultad de la siguiente pregunta correctamente en menos de 0.5 segundos.
+
 ### Estrategia de solución
+
+La estrategia se centra en la descentralización de responsabilidades al propietario de la información. El frontend, equipado con el contexto del test, los datos asociados y la información de la pregunta actual y su respuesta por parte del candidato, puede delegar la obtención de la siguiente pregunta a otro servicio mediante un endpoint específico. Esto resulta en una reducción significativa de las interacciones con la base de datos a prácticamente cero. Además, se asigna la responsabilidad de evaluar la respuesta de la pregunta a otro componente dentro de la aplicación. Esta descentralización optimiza la eficiencia y la distribución lógica de tareas en la arquitectura del sistema.
 
 ### Arquitectura de la solución 
 
+![diagramas_atributos_de_calidad-ESC001 drawio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/e8e3c122-b075-4185-8472-b891f2c53a5e)
+
 ### Implementación de la solución
+
+La función `get_next_level` toma el nivel de dificultad actual (`current_difficulty`) y si la respuesta fue correcta (`was_right`) como parámetros, realiza algún cálculo lógico interno y devuelve el nuevo nivel de dificultad (`new_difficulty`). Luego, se actualiza el diccionario `answer_data` con el resultado de la evaluación (`was_right`) y el próximo nivel de dificultad calculado (`next_difficulty`).
+
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/63aef66c-a2f2-4077-b1d5-3da43c99a998)
+
 
