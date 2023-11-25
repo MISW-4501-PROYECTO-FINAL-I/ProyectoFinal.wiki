@@ -15,6 +15,10 @@
 
 ### Historia de Arquitectura
 
+* [HA ABCJ-74: Crear empresa](https://proyecto-final-15.atlassian.net/browse/ABCJ-74)
+
+### Historia de Usuario
+
 * [HA ABCJ-97: Registrar empresa](https://proyecto-final-15.atlassian.net/browse/ABCJ-97)
 
 ### Punto de sensibilidad
@@ -29,7 +33,8 @@ Al utilizar encriptación de datos, especialmente en entornos donde se recopila 
 
 ### Arquitectura de la solución
 
-/// insertar imagen
+![diagramas_atributos_de_calidad-INT001](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/4fd7a240-d504-49ae-9634-1236f1e30f0f)
+
 
 ### Implementación de la solución
 
