@@ -30,7 +30,7 @@ Para mejorar la capacidad del sistema y abordar el punto de sensibilidad, se pro
  
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/46ad2703-92d5-4a04-9635-a224ea71ff6a)
 
-* **Proceso de Envío del Mensaje a la Cola SQS: ** Para gestionar eficientemente el envío de mensajes a la cola SQS, se emplea un patrón de conexión Singleton para establecer la conexión con SQS de manera única y eficiente.
+* **Proceso de Envío del Mensaje a la Cola SQS:** Para gestionar eficientemente el envío de mensajes a la cola SQS, se emplea un patrón de conexión Singleton para establecer la conexión con SQS de manera única y eficiente.
 
 1. **Patrón de Singleton para Conexión SQS:**
 Se utiliza la clase **SQSClient** como un patrón Singleton, asegurando que solo exista una instancia de la conexión a SQS. Esta instancia se crea mediante el patrón Singleton para garantizar la eficiencia y reutilización de la conexión.
