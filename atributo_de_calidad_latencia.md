@@ -11,3 +11,13 @@
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
 | Se re calcula el nivel de dificultad de la siguiente pregunta correctamente.  | Debe ocurrir en menos 0.5 segundos  |         |          |
 
+### Historias de Arquitectura
+
+### Punto de sensibilidad
+
+### Estrategia de solución
+
+### Arquitectura de la solución 
+
+### Implementación de la solución
+
