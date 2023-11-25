@@ -22,7 +22,8 @@ El sistema debe ser capaz de manejar un aumento significativo en la carga de tra
 Para mejorar la capacidad del sistema y abordar el punto de sensibilidad, se propone la implementación de una cola de mensajes SQS de AWS. En esta estrategia, el microservicio de Pruebas se encargará de recibir respuestas y determinar el nivel de dificultad de las preguntas, sin interactuar directamente con la base de datos. En cambio, enviará los resultados mediante la cola de mensajes al microservicio de Calificación de Pruebas, que se encargará de la calificación y persistencia en la base de datos. Esta separación de responsabilidades mejora la eficiencia y facilita la escalabilidad del sistema.
 
 ### Arquitectura de la solución 
-![diagramas_atributos_de_calidad drawio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/f1b1c2c5-bb7b-46fb-aac4-dcdafd8a1edc)
+
+![diagramas_atributos_de_calidad-ESC001 drawio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/d2b57fc1-1e39-4399-bef2-9b275ab3917d)
 
 ### Implementación de la solución
 
