@@ -26,7 +26,10 @@ Para mejorar la capacidad del sistema y abordar el punto de sensibilidad, se pro
 
 ### Implementación de la solución
 
-dasfsdfa
+* Endpoint que recibe la solicitud:
+ 
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/19f649f8-e04a-42ea-bad1-119eccef9e84)
+
 
 ## Resultados Pruebas con  Jmeter
 
