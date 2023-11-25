@@ -58,9 +58,9 @@ A continuación listamos los **ASR** significativos que guiaran la arquitectura 
 | ID                                | CON002                                             | Versión           | 1                   |
 | -------------  | ---------------  | ---------------  | ---------------  |
 | **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
-| Administrador de pruebas   | Creación de una prueba  con permisos incorrectos   | Sistema       | Operación normal |
+| Administrador de pruebas   | Creación de una prueba con permisos incorrectos   | Sistema       | Operación normal |
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
-| Notificar al usuario de la prueba el error  | Debe suceder en menos de 10 minutos  |         |          |
+| Notificar al usuario el error en la creación de la prueba  | Debe suceder en menos de 10 minutos  |         |          |
 
 <br>
 
