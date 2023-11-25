@@ -24,6 +24,9 @@ Para mejorar la capacidad del sistema y abordar el punto de sensibilidad, se pro
 ### Arquitectura de la solución 
 ![diagramas_atributos_de_calidad drawio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/f1b1c2c5-bb7b-46fb-aac4-dcdafd8a1edc)
 
+### Implementación de la solución
+
+dasfsdfa
 
 ## Resultados Pruebas con  Jmeter
 
