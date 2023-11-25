@@ -114,7 +114,9 @@ En términos generales, la muestra comenzó a 200 milisegundos y se mantuvo cons
 Aumentar la capacidad del sistema para procesar el inicio de sesión de usuarios, pasando de 1000 a 10,000 usuarios por segundo y manteniendo esta eficiencia durante hasta 10 minutos.
 
 ### Estrategia de solución
-
+Se configura Amazon Elastic Kubernetes Service (EKS) para replicar el microservicio de usuarios, permitiendo así manejar grandes cargas de peticiones de inicio de sesión. La redirección de las peticiones se gestiona mediante un balanceador de carga (load balancer), que distribuye de manera equitativa el tráfico entre las distintas instancias del pod que aloja el microservicio de usuarios. Esta configuración asegura una distribución eficiente de la carga y optimiza la capacidad del sistema para cumplir con los requisitos de procesamiento de inicio de sesión de usuarios establecidos en el punto de sensibilidad.
 
 ### Arquitectura de la solución 
+
+![diagramas_atributos_de_calidad-ESC002 drawio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/3a406ff8-9546-471e-b83a-7344c46a5101)
 
