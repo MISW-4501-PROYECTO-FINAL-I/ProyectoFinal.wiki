@@ -27,7 +27,11 @@ La implementación de encriptación de datos es crucial para mitigar riesgos de 
 
 Al utilizar encriptación de datos, especialmente en entornos donde se recopila o transmite información sensible, como en el caso de guardar información de registro de una empresa, se añade una capa adicional de seguridad para favorecer nuestro ASR. Esto significa que, incluso si un atacante logra interceptar la comunicación entre el cliente y el servidor ("man-in-the-middle"), los datos estarán cifrados y serán incomprensibles sin la clave de desencriptación correspondiente.
 
-### Estrategia de solución
+### Arquitectura de la solución
+
+/// insertar imagen
+
+### Implementación de la solución
 
 #### Front
 
