@@ -33,4 +33,11 @@ La función `get_next_level` toma el nivel de dificultad actual (`current_diffic
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/63aef66c-a2f2-4077-b1d5-3da43c99a998)
 
+La función `get_next_level` recibe dos parámetros: `current_level`, que representa el nivel de dificultad actual, y `was_right`, un indicador booleano que señala si la respuesta fue correcta. La función utiliza una enumeración llamada `Difficulty`, que contiene todos los niveles de dificultad posibles.
+
+Primero, se obtiene la lista de todos los niveles de dificultad y se encuentra el índice del nivel actual en esta lista. Luego, la función evalúa si la respuesta fue correcta. Si es así, avanza al siguiente nivel de dificultad, a menos que ya estemos en el nivel máximo; en ese caso, se mantiene en el nivel actual. Si la respuesta fue incorrecta, retrocede al nivel anterior, a menos que ya estemos en el nivel mínimo; en ese caso, se mantiene en el nivel actual.
+
+Finalmente, la función devuelve el nivel de dificultad resultante después de este proceso.
+
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/46dd16bd-092d-44f9-9d96-c0d240a1ecf6)
 
