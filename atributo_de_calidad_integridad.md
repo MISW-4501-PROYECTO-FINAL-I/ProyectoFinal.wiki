@@ -29,6 +29,8 @@ Al utilizar encriptación de datos, especialmente en entornos donde se recopila 
 
 ### Estrategia de solución
 
+#### Front
+
 * Se crea función de encriptación de los datos en el modulo Register.
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/b352ca9a-d20b-436a-af4b-5ab79b1e53a2)
@@ -36,6 +38,31 @@ Al utilizar encriptación de datos, especialmente en entornos donde se recopila 
 * Seguido a esto se realiza la encriptación de los datos sensibles antes de hacer el envió al back
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/40f5dadf-c6f0-457e-aa78-706735d98510)
+
+#### Back
+
+* Se crea componente llamado token y se le asigna  la responsabilidad de desencriptar datos utilizando el algoritmo de cifrado AES (Advanced Encryption Standard)
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/2868f15c-41a1-439d-a2f5-e830d39c96a6)
+
+* Se crea componente llamado validation, la responsabilidad principal de esta función es validar y procesar un campo desencriptado, eliminando caracteres no deseados y lanzando una excepción específica si se encuentra algún problema durante el proceso.
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/e2129f53-7fd9-4551-9167-02d9573a0c0a)
+
+
+
+### Pruebas de la implementación 
+
+* Diligenciamiento formulario registro empresa, en paralelo podemos ver en la consola del navegador que aún no se a enviado datos, para esta prueba hemos incluido que se imprima en consola los datos que serán enviados
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/c274b020-c062-424f-b2bc-181b95f6af6e)
+
+* una vez enviados los datos podemos ver  en la consola los datos encriptados, los cuales corresponden al nombre y correo electrónico de la empresa
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/ac89c0c6-3a2d-4637-8016-d99d03b63c28)
+
+* 
+
 
 
 
