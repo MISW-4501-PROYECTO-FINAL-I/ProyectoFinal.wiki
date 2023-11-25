@@ -44,6 +44,11 @@ La función **get_sqs_client()** se encarga de proporcionar la instancia única 
 
 Esta implementación asegura la eficiencia en el envío de mensajes a la cola SQS al utilizar una única instancia de conexión.
 
+**Desempeño en el Entorno Productivo:**
+En el entorno productivo, la solicitud desde Postman tiene un tiempo de respuesta promedio de 90 ms, considerando que la petición atraviesa el API Gateway. Por otro lado, en el entorno local, el tiempo de respuesta promedio es de 6 ms. Estos valores inicialmente cumplen con las expectativas al ser menores a 0.3 segundos, una métrica que será validada durante las pruebas con JMeter.
+
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/87c8d5f3-0281-4023-8c63-e081547fd4e9)
+
 ## Resultados Pruebas con  Jmeter
 
 ### Configuración de la prueba
