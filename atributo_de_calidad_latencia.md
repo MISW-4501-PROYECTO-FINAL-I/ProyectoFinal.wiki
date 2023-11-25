@@ -50,6 +50,6 @@ class Difficulty(str, Enum):
     INTERMEDIATE = "INTERMEDIO"
     DIFFICULT = "DIFICIL"
     VERY_DIFFICULT = "MUY DIFICIL"
-
+```
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/fed661bc-a93b-490e-b845-fe05730a38ca)
