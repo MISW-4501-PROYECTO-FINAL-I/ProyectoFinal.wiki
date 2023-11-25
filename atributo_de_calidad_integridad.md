@@ -61,7 +61,17 @@ Al utilizar encriptación de datos, especialmente en entornos donde se recopila 
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/ac89c0c6-3a2d-4637-8016-d99d03b63c28)
 
-* 
+* Configuración Postman con los datos generados en el paso anterior. Podemos ver como se crea el registro exitosamente
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/57b96b5e-7b08-4d46-8869-f7f894ca1222)
+
+* Configuración Postman con los datos generados en el paso anterior cambiando la cadena encriptada. Podemos ver como se genera el respectivo error
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/33781e1d-945f-4800-a128-249f1fec6ee6)
+
+
+
+
 
 
 
