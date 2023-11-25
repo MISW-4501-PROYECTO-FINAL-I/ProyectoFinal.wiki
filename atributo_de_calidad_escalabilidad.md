@@ -30,6 +30,21 @@ Para mejorar la capacidad del sistema y abordar el punto de sensibilidad, se pro
  
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/46ad2703-92d5-4a04-9635-a224ea71ff6a)
 
+* **Proceso de Envío del Mensaje a la Cola SQS: ** Para gestionar eficientemente el envío de mensajes a la cola SQS, se emplea un patrón de conexión Singleton para establecer la conexión con SQS de manera única y eficiente.
+
+1. **Patrón de Singleton para Conexión SQS:**
+Se utiliza la clase **SQSClient** como un patrón Singleton, asegurando que solo exista una instancia de la conexión a SQS. Esta instancia se crea mediante el patrón Singleton para garantizar la eficiencia y reutilización de la conexión.
+
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/698f42d6-55ea-42ad-a8fc-872c2382c1f3)
+
+La función **get_sqs_client()** se encarga de proporcionar la instancia única de **SQSClient**.
+
+2. **Envío del Mensaje a la Cola:**
+La función **publish_answer_to_sqs** se encarga de enviar el mensaje a la cola SQS. Utiliza la instancia única de **SQSClient** obtenida mediante **get_sqs_client()**.
+
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/79d91198-63a8-400d-bf7b-85345ea5b43d)
+
+Esta implementación asegura la eficiencia en el envío de mensajes a la cola SQS al utilizar una única instancia de conexión.
 
 ## Resultados Pruebas con  Jmeter
 
