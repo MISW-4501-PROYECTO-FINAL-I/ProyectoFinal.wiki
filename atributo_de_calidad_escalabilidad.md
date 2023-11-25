@@ -26,7 +26,7 @@ Para mejorar la capacidad del sistema y abordar el punto de sensibilidad, se pro
 
 ### Implementación de la solución
 
-* Endpoint que recibe la solicitud:
+* **Endpoint que recibe la solicitud:** La responsabilidad de procesar y almacenar los resultados de una pregunta de prueba se delega a una función asincrónica en segundo plano. La información a procesar se envía a través de un mensaje en cola, y se utiliza el módulo asyncio para ejecutar la tarea de manera segura en un hilo separado. El código demuestra la conversión de los datos de respuesta a formato JSON y su envío a una cola de mensajes SQS mediante la función publish_answer_to_sqs.
  
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/46ad2703-92d5-4a04-9635-a224ea71ff6a)
 
