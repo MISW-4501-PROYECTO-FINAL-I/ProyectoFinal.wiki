@@ -25,9 +25,11 @@ Para mejorar la capacidad del sistema y abordar el punto de sensibilidad, se pro
 ![diagramas_atributos_de_calidad drawio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/f1b1c2c5-bb7b-46fb-aac4-dcdafd8a1edc)
 
 
-## Resultados Pruebas de escalabilidad  Jmeter
+## Resultados Pruebas con  Jmeter
 
-Configuración de la prueba
+### Configuración de la prueba
+
+* [Archivo de configuración](https://uniandes.sharepoint.com/:u:/r/sites/ProyectoFinal179/Documentos%20compartidos/General/Ciclo2/Sprint%203/PruebaPreguntas.jmx?csf=1&web=1&e=WO0V9d)
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/20650ea7-18bc-49ca-85ee-6b34e43db479)
 
