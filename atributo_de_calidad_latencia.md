@@ -41,3 +41,15 @@ Finalmente, la función devuelve el nivel de dificultad resultante después de e
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/46dd16bd-092d-44f9-9d96-c0d240a1ecf6)
 
+Siguiendo las definiciones establecidas, el ajuste del nivel de dificultad se realiza en función de la corrección de la respuesta. Si la respuesta es incorrecta, el nivel de dificultad disminuye; si es correcta, aumenta. En el siguiente ejemplo, donde "correct_answer" es 1 y "candidate_answer" es 2, la respuesta se considera incorrecta. Dado que el nivel actual es "DIFICIL", la función retorna "INTERMEDIO". Este proceso se repite sucesivamente para todos los niveles definidos en la enumeración `Difficulty`, garantizando un ajuste dinámico del nivel de dificultad en función de las respuestas proporcionadas.
+
+```python
+class Difficulty(str, Enum):
+    VERY_EASY = "MUY FACIL"
+    EASY = "FACIL"
+    INTERMEDIATE = "INTERMEDIO"
+    DIFFICULT = "DIFICIL"
+    VERY_DIFFICULT = "MUY DIFICIL"
+
+
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/fed661bc-a93b-490e-b845-fe05730a38ca)
