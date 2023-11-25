@@ -31,7 +31,7 @@ La estrategia se centra en la descentralización de responsabilidades al propiet
 
 La función `get_next_level` toma el nivel de dificultad actual (`current_difficulty`) y si la respuesta fue correcta (`was_right`) como parámetros, realiza algún cálculo lógico interno y devuelve el nuevo nivel de dificultad (`new_difficulty`). Luego, se actualiza el diccionario `answer_data` con el resultado de la evaluación (`was_right`) y el próximo nivel de dificultad calculado (`next_difficulty`).
 
-![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/63aef66c-a2f2-4077-b1d5-3da43c99a998)
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/9d46bb1c-008c-48c2-a9f3-761fe1c6a7ab)
 
 La función `get_next_level` recibe dos parámetros: `current_level`, que representa el nivel de dificultad actual, y `was_right`, un indicador booleano que señala si la respuesta fue correcta. La función utiliza una enumeración llamada `Difficulty`, que contiene todos los niveles de dificultad posibles.
 
