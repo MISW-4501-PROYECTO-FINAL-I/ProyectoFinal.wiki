@@ -28,7 +28,7 @@ Para mejorar la capacidad del sistema y abordar el punto de sensibilidad, se pro
 
 * Endpoint que recibe la solicitud:
  
-![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/19f649f8-e04a-42ea-bad1-119eccef9e84)
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/46ad2703-92d5-4a04-9635-a224ea71ff6a)
 
 
 ## Resultados Pruebas con  Jmeter
