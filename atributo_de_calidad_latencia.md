@@ -13,6 +13,8 @@
 
 ### Historias de Arquitectura
 
+* [HA ABCJ-72: Calcula el nivel de dificultad de la siguiente pregunta](https://proyecto-final-15.atlassian.net/browse/ABCJ-72)
+
 ### Punto de sensibilidad
 
 ### Estrategia de solución
