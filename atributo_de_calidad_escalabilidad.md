@@ -116,12 +116,22 @@ Aumentar la capacidad del sistema para procesar el inicio de sesión de usuarios
 ### Estrategia de solución
 Se configura Amazon Elastic Kubernetes Service (EKS) para replicar el microservicio de usuarios, permitiendo así manejar grandes cargas de peticiones de inicio de sesión. La redirección de las peticiones se gestiona mediante un balanceador de carga (load balancer), que distribuye de manera equitativa el tráfico entre las distintas instancias del pod que aloja el microservicio de usuarios. Esta configuración asegura una distribución eficiente de la carga y optimiza la capacidad del sistema para cumplir con los requisitos de procesamiento de inicio de sesión de usuarios establecidos en el punto de sensibilidad.
 
+### Arquitectura de la solución 
+
+![diagramas_atributos_de_calidad-ESC002 drawio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/3a406ff8-9546-471e-b83a-7344c46a5101)
+
+### Implementación de la solución
+
+* Configuración de las replicas en k8s-service.yml
+
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/a233c43d-4d17-48c2-b306-7d2725cf2d11)
+
+La estrategia de implementación se centra en la configuración de un despliegue denominado "users-pod", el cual consta de 4 réplicas del microservicio "users". Cada réplica se basa en un contenedor que utiliza la última imagen disponible en el registro de contenedores de Amazon ECR. Además, se establecen límites y solicitudes de recursos para garantizar una gestión eficiente de la memoria y la CPU.
+
+Esta táctica, orquestada a través de Kubernetes, se enfoca en asegurar una eficiente asignación de recursos y una distribución equitativa del tráfico. Este despliegue es esencial para la consecución de una arquitectura escalable y robusta, respaldada por un servicio LoadBalancer que facilita la gestión del tráfico entre las réplicas del microservicio "users".
+
 * Endpoint de Inicio de Sesión
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/ddc16675-9373-42be-a656-409cfe2f1bcf)
 
-
-### Arquitectura de la solución 
-
-![diagramas_atributos_de_calidad-ESC002 drawio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/3a406ff8-9546-471e-b83a-7344c46a5101)
 
