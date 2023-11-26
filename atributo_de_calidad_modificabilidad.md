@@ -15,6 +15,13 @@ El "Tiempo de desarrollo" relacionado con la adición o cambio de nuevos algorit
 
 ### Estrategia de solución
 
+Implementar estilos, tácticas y patrones que promuevan la modificabilidad, buscando la máxima separación de responsabilidades. El objetivo es asegurar que la modificación de un componente específico no impacte el comportamiento general de la solución, maximizando así la tolerancia al fallo y garantizando una arquitectura más flexible y adaptable a cambios futuros.
+
+### Arquitectura de la solución
+
+![diagramas_atributos_de_calidad-DIS001 drawio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/bc661d2c-3ff0-4730-a981-e3ac8941375e)
+
+### Implementación de la solución 
 
 ## ASR FAM002: Agregar o modificar nuevos tipos de pruebas para nuevas tecnologías o versiones de productos
 
