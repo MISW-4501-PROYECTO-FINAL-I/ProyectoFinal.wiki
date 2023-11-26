@@ -1,5 +1,10 @@
 # Modificabilidad
 
+## Historias de arquitectura
+
+* [HA ABCJ-77: Adicionar o modificar algoritmos](https://proyecto-final-15.atlassian.net/browse/ABCJ-77)
+* [HA ABCJ-78: Agregar o modificar pruebas](https://proyecto-final-15.atlassian.net/browse/ABCJ-78)
+
 ## ASR FAM001: Adicionar o cambiar nuevos algoritmos de analítica
 
 | ID                                | FAM001                                             | Versión           | 1                   |
