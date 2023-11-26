@@ -1,25 +1,18 @@
 # Retrospective Feedback Sprint 3
 
 ## Drop
-- Tareas que no están en el backlog: Evitar realizar tareas que no están planificadas en el backlog para mantener el enfoque en las metas establecidas.
 
-- Comparación entre maquetado y modelos de arquitectura: No descuidar la verificación de que el trabajo de maquetado sea coherente con los modelos de arquitectura para evitar desviaciones.
+- No descuidar la verificación de que el trabajo de maquetado sea coherente con los modelos de arquitectura para evitar desviaciones.
 
 ## Add
-- Adquirir más conocimientos sobre herramientas: Buscar oportunidades para adquirir conocimientos sobre las herramientas necesarias para el sprint cuando haya carencias en ese aspecto.
+- Buscar oportunidades para adquirir conocimientos sobre las herramientas necesarias para el sprint cuando haya carencias en ese aspecto.
+- Distribuir adecuadamente el trabajo a realizar día a día, y su finalización para no provocar retrasos en la entrega. 
 
 ## Improve
-- Priorizar tareas de mayor valor: Dar prioridad a las tareas que aportan un mayor valor al proyecto para optimizar la entrega.
 
-- Cumplir acuerdos de nombramiento: Seguir de manera rigurosa los acuerdos establecidos para el nombramiento de variables y componentes en desarrollo.
-
-- Comunicar inconsistencias en historias de usuario: Fomentar la comunicación de inmediato en caso de detectar inconsistencias en las historias de usuario.
-
-- Priorizar historias de usuario de alto valor: Enfocarse en priorizar las historias de usuario que aportan el mayor valor al producto.
-
-- Documentar adecuadamente las historias de usuario: Asegurarse de que las historias de usuario estén debidamente documentadas para una comprensión clara.
-
-- Revisar el detalle de las historias de usuario antes de iniciarlas: Realizar una revisión minuciosa de las historias de usuario antes de comenzar su desarrollo.
+- Fomentar la comunicación de inmediato en caso de detectar inconsistencias en las historias de usuario.
+- Asegurarse de que las historias de usuario estén debidamente documentadas para una comprensión clara.
+- Medir adecuadamente el esfuerzo requerido para todas las actividades planeadas de la semana
 
 ## Keep
 - Mantener intensidad de trabajo semanal: Continuar con el ritmo de trabajo semanal para evitar acumulación de actividades hacia el fin de semana.
