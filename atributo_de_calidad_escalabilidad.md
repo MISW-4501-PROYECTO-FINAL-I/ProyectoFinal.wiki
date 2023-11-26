@@ -45,6 +45,16 @@ La función **get_sqs_client()** se encarga de proporcionar la instancia única 
 
 Esta implementación asegura la eficiencia en el envío de mensajes a la cola SQS al utilizar una única instancia de conexión.
 
+* **Procesamiento de las pruebas**
+
+El componente de calificación de pruebas (scores) se encarga de evaluar las respuestas a preguntas realizadas por los candidatos. Recibe la información de la respuesta a través de un mensaje en la cola y procesa dicha información. El proceso implica actualizar el registro de preguntas del test, calcular la calificación total y marcar el test como completado si se han respondido todas las preguntas. Además, se gestiona la persistencia de los datos en la base de datos. La lógica del componente está implementada en la función process_message, que realiza estas operaciones basándose en la información proporcionada en el mensaje.
+
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/2c78f0ef-ffa3-4e20-adc7-ba2247be01c6)
+
+El componente encargado de la calificación calcula la puntuación acumulativa basándose en las respuestas proporcionadas por el candidato. La función calculate_qualification toma como entrada la lista de preguntas respondidas y determina el puntaje total, así como el porcentaje de respuestas correctas en relación con el total de preguntas. Además, realiza un seguimiento de la puntuación según la dificultad de las preguntas, acumulando estadísticas detalladas que contribuyen al proceso general de calificación. Este enfoque proporciona una evaluación cuantitativa de la actuación del candidato en la prueba.
+
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/b9068d13-3a3b-4d81-91a4-1be6efb38f0e)
+
 * **Desempeño en el Entorno Productivo:**
 En el entorno productivo, la solicitud desde Postman tiene un tiempo de respuesta promedio de 90 ms, considerando que la petición atraviesa el API Gateway. Por otro lado, en el entorno local, el tiempo de respuesta promedio es de 6 ms. Estos valores inicialmente cumplen con las expectativas al ser menores a 0.3 segundos, una métrica que será validada durante las pruebas con JMeter.
 
