@@ -1,5 +1,32 @@
 # Atributo Disponibilidad
 
+## ASR DIS001: Produce una respuesta errónea
+
+| ID                                | DIS001                                             | Versión           | 1                   |
+| -------------  | ---------------  | ---------------  | ---------------  |
+| **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
+| Motor de Emparejamiento        | Produce una respuesta errónea      | El Sistema       | Operación normal |
+| **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
+| El sistema detecta esta falla y notifica al administrador de ABC  | Esto debe ocurrir el 100% de las veces  |         |          |
+
+## ASR DIS003: Produce tres respuestas erróneas consecutivas
+
+| ID                                | DIS003                                             | Versión           | 1                   |
+| -------------  | ---------------  | ---------------  | ---------------  |
+| **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
+| Motor de Emparejamiento    | Produce tres respuestas erróneas consecutivas    | El Sistema       | Operacion normal |
+| **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
+| Se detecta el componente en falla y se remueve satisfactoriamente.   | Esto debe ocurrir el 100% de las veces  |         |          |
+
+## ASR DIS004: El sistema enmascara el error y sigue funcionando con normalidad
+
+| ID                                | DIS004                                             | Versión           | 1                   |
+| -------------  | ---------------  | ---------------  | ---------------  |
+| **Fuente**                       | **Estímulo**                                                | **Artefacto**     | **Ambiente**        |
+| Motor de Emparejamiento    | Produce una respuesta errónea    | El Sistema       | Operación normal |
+| **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
+| El sistema enmascara el error y sigue funcionando con normalidad  | Esto debe suceder el 100% de las veces  |         |          |
+
 # Historias de arquitectura
 * [ABCJ-68: Motor de emparejamiento produce respuesta errónea](https://proyecto-final-15.atlassian.net/browse/ABCJ-68)
 
