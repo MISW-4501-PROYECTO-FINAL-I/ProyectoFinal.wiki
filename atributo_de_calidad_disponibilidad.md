@@ -29,7 +29,7 @@
 
 # Arquitectura de la solución
 
-![diagramas_atributos_de_calidad-DIS001 drawio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/ed1fb152-f893-49ab-a025-1d48cc12e798)
+![diagramas_atributos_de_calidad-DIS001 drawio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/00045ac4-8167-46a8-8e4f-f41ddf796f76)
 
 # Implementación de la solución
 
