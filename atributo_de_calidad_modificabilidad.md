@@ -31,6 +31,32 @@ En específico, la lógica interna para agregar o cambiar un nuevo algoritmo se 
 
 # Arquitectura de la solucion
 
+## Arquitectura MVC
+
+### Application
+- Contiene todos los componentes de la aplicación.
+
+### Routes
+- Define rutas y maneja interacciones con el cliente.
+- Comunica con los controladores para manejar solicitudes HTTP.
+
+### Controllers
+- Manejan la lógica de la aplicación.
+- Reciben solicitudes de las rutas.
+- Interactúan con la lógica de negocios y actualizan la base de datos.
+
+### Logic
+- Contiene la lógica de negocios principal.
+- Maneja operaciones complejas antes de interactuar con la base de datos.
+
+### Database
+- Maneja la conexión y las interacciones con la base de datos.
+- Define modelos de datos y ejecuta consultas.
+
+### Views (OpenAPI, etc.)
+- Representa las vistas expuestas por la aplicación.
+- Puede incluir la interfaz OpenAPI generada automáticamente por FastAPI.
+
 ![diagramas_atributos_de_calidad-FAM001 drawio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/9b05995c-ddc2-4f08-a959-f2aa9f743133)
 
 # Implementacion de la solucion
