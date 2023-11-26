@@ -29,5 +29,45 @@ A nivel micro, dentro del propio componente, se sigue un patrón de separación 
 
 En específico, la lógica interna para agregar o cambiar un nuevo algoritmo se incorpora en la capa lógica, utilizando el patrón de inyección de dependencias. Esta estrategia facilita la flexibilidad al permitir el cambio fácil entre distintos algoritmos o componentes, mejorando la escalabilidad y la adaptabilidad del sistema a futuras modificaciones.
 
+# Arquitectura de la solucion
 
+# Implementacion de la solucion
+
+```
+.
+|-- Dockerfile
+|-- buildspec.yml
+|-- deployment.yml
+|-- k8s-service.yml
+|-- readme.md
+|-- requirements.txt
+|-- src
+|   |-- __init__.py
+|   |-- application.py
+|   |-- config.py
+|   |-- database.py
+|   |-- logic
+|   |   |-- tests_logic.py
+|   |   `-- tests_validator.py
+|   |-- models
+|   |   |-- __init__.py
+|   |   |-- enums.py
+|   |   `-- models.py
+|   |-- openapi.py
+|   |-- routes
+|   |   |-- __init__.py
+|   |   |-- ping.py
+|   |   |-- tests.py
+|   |   `-- tests_types.py
+|   `-- schemas
+|       |-- __init__.py
+|       |-- exceptions.py
+|       |-- response.py
+|       `-- schemas.py
+|-- test
+|   |-- __init__.py
+|   |-- mock_data.py
+|   `-- test_tests.py
+`-- testspec.yml
+```
 
