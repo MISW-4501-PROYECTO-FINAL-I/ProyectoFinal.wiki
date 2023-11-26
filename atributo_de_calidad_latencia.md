@@ -1,4 +1,4 @@
-# Escalabilidad
+# Latencia
 
 ## ASR LAT001: Calcula el nivel de dificultad de la siguiente pregunta correctamente
 
@@ -53,3 +53,5 @@ class Difficulty(str, Enum):
 ```
 
 ![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/fed661bc-a93b-490e-b845-fe05730a38ca)
+
+# Pruebas en Jmeter
