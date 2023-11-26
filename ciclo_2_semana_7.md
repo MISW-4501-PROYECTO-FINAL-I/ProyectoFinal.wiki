@@ -93,6 +93,15 @@ A partir de este avance, el acceso a las dos aplicaciones, web y móvil, se debe
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/5306d2e1-84ee-4efd-8380-dbc46270627a)
 
+#### Evidencias ejecución pruebas unitarias
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/99099d5a-7a92-4108-9e5e-50e8d3421827)
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/4c90c105-d803-4fad-ae04-eb5b000f3a57)
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/cafa5822-89db-4121-b8b7-4b03039baf42)
+
+
 ## Retrospectiva
 
 * [Retrospective Feedback](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/retrospectiva)
