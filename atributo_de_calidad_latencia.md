@@ -14,7 +14,7 @@
 ### Historias de Arquitectura
 
 * [HA ABCJ-72: Calcula el nivel de dificultad de la siguiente pregunta](https://proyecto-final-15.atlassian.net/browse/ABCJ-72)
-
+* [HA ABCJ-71: Programación de pruebas](https://proyecto-final-15.atlassian.net/browse/ABCJ-71)
 ### Punto de sensibilidad
 
 El sistema debe calcular el nivel de dificultad de la siguiente pregunta correctamente en menos de 0.5 segundos.
