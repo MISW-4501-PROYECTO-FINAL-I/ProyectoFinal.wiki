@@ -45,7 +45,14 @@ Reutilización de Componentes: Un MS de usuarios proporciona componentes reutili
 
 Validación Centralizada: La validación centralizada reduce la posibilidad de errores y garantiza que la autenticación y la autorización se realicen de manera coherente en todo el sistema.
 
+### Arquitectura de la solución
+
+![diagramas_atributos_de_calidad-CON002](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/29d15a8c-25f4-48b0-b582-48139bcf43ff)
+
+
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/29f125ec-9471-481e-97ce-f401a10ee08f)
+
+### Implementación de la solución
 
 * Creación componente auth dentro de nuestro microservicio con la responsabilidad de gestionar la autenticación y autorización de usuarios con tokens JWT. Además, se incorpora el cifrado seguro de contraseñas y la gestión de la activación de usuarios.
 
