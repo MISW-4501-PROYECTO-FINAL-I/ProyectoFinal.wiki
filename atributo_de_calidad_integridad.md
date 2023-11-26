@@ -33,8 +33,7 @@ Al utilizar encriptación de datos, especialmente en entornos donde se recopila 
 
 ### Arquitectura de la solución
 
-![diagramas_atributos_de_calidad-INT001](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/4fd7a240-d504-49ae-9634-1236f1e30f0f)
-
+![diagramas_atributos_de_calidad-INT001](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/42747d29-c0c1-4c1e-b635-e1638d31d3b3)
 
 ### Implementación de la solución
 
