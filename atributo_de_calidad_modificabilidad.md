@@ -22,6 +22,13 @@ Implementar estilos, tácticas y patrones que promuevan la modificabilidad, busc
 ![diagramas_atributos_de_calidad-DIS001 drawio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/bc661d2c-3ff0-4730-a981-e3ac8941375e)
 
 ### Implementación de la solución 
+#### Configuración Motor de Emparejamiento (Matchmaking-Engine)
+
+![280560596-cc99d4b1-b685-4084-ab70-c0b47b91acd3](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/7991f923-0965-422f-bc8c-9d344a9e0b43)
+
+#### Lógica de negocio (Algoritmos de emparejamiento) 
+
+![imagen](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/b53f2d78-5166-4a0c-884e-9fb69f7ffae4)
 
 ## ASR FAM002: Agregar o modificar nuevos tipos de pruebas para nuevas tecnologías o versiones de productos
 
