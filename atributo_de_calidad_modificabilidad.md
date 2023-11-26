@@ -31,6 +31,8 @@ En específico, la lógica interna para agregar o cambiar un nuevo algoritmo se 
 
 # Arquitectura de la solucion
 
+![diagramas_atributos_de_calidad-FAM001 drawio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/9b05995c-ddc2-4f08-a959-f2aa9f743133)
+
 # Implementacion de la solucion
 
 ```
