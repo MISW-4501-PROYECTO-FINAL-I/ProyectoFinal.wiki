@@ -9,6 +9,13 @@
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
 | Realizar modificación exitosamente  | Debe suceder en máximo 2 horas  |         |          |
 
+
+### Punto de sensibilidad
+El "Tiempo de desarrollo" relacionado con la adición o cambio de nuevos algoritmos de analítica basados en aprendizaje de máquina e inteligencia artificial para la clasificación de los candidatos. El objetivo es que esta modificación se realice exitosamente en un tiempo máximo de 2 horas.
+
+### Estrategia de solución
+
+
 ## ASR FAM002: Agregar o modificar nuevos tipos de pruebas para nuevas tecnologías o versiones de productos
 
 | ID                                | FAM002                                             | Versión           | 1                   |
@@ -18,10 +25,11 @@
 | **Respuesta**                     | **Medida de la Respuesta**                                   |                   |                     |
 | El tipo de prueba es implementada correctamente.  | Debe suceder en máximo 1 hora  |         |          |
 
-# Punto de sensibilidad
-Punto de sensibilidad: Tiempo de desarrollo para la mejora y expansión del sistema. Este abarca tanto el ASR FAM001, que se centra en la adición o cambio de algoritmos de analítica para la clasificación de candidatos, como el ASR FAM002, que se enfoca en agregar o modificar tipos de pruebas para nuevas tecnologías o versiones de productos. En ambos casos, se busca que las modificaciones o adiciones se realicen de manera exitosa dentro de un tiempo máximo de 2 horas y 1 hora, respectivamente.
+### Punto de sensibilidad
 
-# Estrategia de solución
+El "Tiempo de desarrollo" asociado con la adición o modificación de nuevos tipos de pruebas para nuevas tecnologías o versiones de productos en el Componente de Pruebas Prácticas. En este caso, se busca que la implementación del nuevo tipo de prueba se realice correctamente en un tiempo máximo de 1 hora.
+
+### Estrategia de solución
 
 Se implementó un enfoque arquitectónico macro utilizando el patrón de microservicios, lo que permite la modularización y la separación clara de responsabilidades. En este contexto, cualquier modificación realizada en el componente de pruebas no repercute en otros componentes que no dependen de él, garantizando una mayor flexibilidad y mantenibilidad del sistema.
 
@@ -29,39 +37,35 @@ A nivel micro, dentro del propio componente, se sigue un patrón de separación 
 
 En específico, la lógica interna para agregar o cambiar un nuevo algoritmo se incorpora en la capa lógica, utilizando el patrón de inyección de dependencias. Esta estrategia facilita la flexibilidad al permitir el cambio fácil entre distintos algoritmos o componentes, mejorando la escalabilidad y la adaptabilidad del sistema a futuras modificaciones.
 
-# Arquitectura de la solución
-
-
-
-## Arquitectura MVC
+### Arquitectura de la solución
 
 ![diagramas_atributos_de_calidad-FAM001 drawio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/9b05995c-ddc2-4f08-a959-f2aa9f743133)
 
-### Application
+#### Application
 - Contiene todos los componentes de la aplicación.
 
-### Routes
+#### Routes
 - Define rutas y maneja interacciones con el cliente.
 - Comunica con los controladores para manejar solicitudes HTTP.
 
-### Controllers
+#### Controllers
 - Manejan la lógica de la aplicación.
 - Reciben solicitudes de las rutas.
 - Interactúan con la lógica de negocios y actualizan la base de datos.
 
-### Logic
+#### Logic
 - Contiene la lógica de negocios principal.
 - Maneja operaciones complejas antes de interactuar con la base de datos.
 
-### Database
+#### Database
 - Maneja la conexión y las interacciones con la base de datos.
 - Define modelos de datos y ejecuta consultas.
 
-### Views (OpenAPI, etc.)
+#### Views (OpenAPI, etc.)
 - Representa las vistas expuestas por la aplicación.
 - Puede incluir la interfaz OpenAPI generada automáticamente por FastAPI.
 
-# Implementacion de la solucion
+## Implementación de la solución
 
 ```
 .
