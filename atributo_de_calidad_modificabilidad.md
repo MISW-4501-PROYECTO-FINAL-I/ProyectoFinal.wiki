@@ -29,9 +29,13 @@ A nivel micro, dentro del propio componente, se sigue un patrón de separación 
 
 En específico, la lógica interna para agregar o cambiar un nuevo algoritmo se incorpora en la capa lógica, utilizando el patrón de inyección de dependencias. Esta estrategia facilita la flexibilidad al permitir el cambio fácil entre distintos algoritmos o componentes, mejorando la escalabilidad y la adaptabilidad del sistema a futuras modificaciones.
 
-# Arquitectura de la solucion
+# Arquitectura de la solución
+
+
 
 ## Arquitectura MVC
+
+![diagramas_atributos_de_calidad-FAM001 drawio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/9b05995c-ddc2-4f08-a959-f2aa9f743133)
 
 ### Application
 - Contiene todos los componentes de la aplicación.
@@ -56,8 +60,6 @@ En específico, la lógica interna para agregar o cambiar un nuevo algoritmo se 
 ### Views (OpenAPI, etc.)
 - Representa las vistas expuestas por la aplicación.
 - Puede incluir la interfaz OpenAPI generada automáticamente por FastAPI.
-
-![diagramas_atributos_de_calidad-FAM001 drawio](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/9b05995c-ddc2-4f08-a959-f2aa9f743133)
 
 # Implementacion de la solucion
 
