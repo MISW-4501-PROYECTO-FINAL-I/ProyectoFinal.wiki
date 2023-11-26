@@ -39,7 +39,6 @@ Administración Eficiente: Facilita la administración centralizada de cuentas d
 Perfiles de Usuario: Permite la creación de perfiles de usuario, lo que facilita la personalización de la experiencia del usuario según sus necesidades y responsabilidades.
 Configuración Individual: Los usuarios pueden personalizar su propia configuración y preferencias dentro de los límites establecidos por el sistema.
 
-
 Recuperación de Contraseñas: Ofrece funcionalidades para la recuperación segura de cuentas, en caso de que un usuario olvide su contraseña.
 
 Reutilización de Componentes: Un MS de usuarios proporciona componentes reutilizables para la gestión de identidad y acceso, lo que puede acelerar el desarrollo de nuevas aplicaciones.
@@ -47,6 +46,22 @@ Reutilización de Componentes: Un MS de usuarios proporciona componentes reutili
 Validación Centralizada: La validación centralizada reduce la posibilidad de errores y garantiza que la autenticación y la autorización se realicen de manera coherente en todo el sistema.
 
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/29f125ec-9471-481e-97ce-f401a10ee08f)
+
+* Creación componente auth dentro de nuestro microservicio con la responsabilidad de gestionar la autenticación y autorización de usuarios con tokens JWT. Además, se incorpora el cifrado seguro de contraseñas y la gestión de la activación de usuarios.
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/ff417146-46ad-4571-b310-ca70980326a1)
+
+
+### Pruebas de la implementación
+
+* Desde Postman podemos validar el token generado cuando se autentica un usuario en el sistema previamente registrado
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/f37d53c0-681c-449b-bfa1-0e70f7eccbcf)
+
+* Adicional podemos consultar el endpoint correspondiente para validar usuario y rol, dado un token valido 
+
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/5b0d3c19-7817-43a8-a372-3fc351978cda)
+
 
 En el Front podemos ver en una vista muy intuitiva como hemos aplicado los beneficios mencionado con anterioridad 
 
@@ -57,6 +72,7 @@ En el Front podemos ver en una vista muy intuitiva como hemos aplicado los benef
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/0d3991ae-4572-402e-ab6b-5a0ef9e9a974)
 
 * Cuando ingresamos como una empresa igualmente es perfilada y como tal no podrá ver opciones de pruebas ni crear una nueva
+
 ![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/202f5056-dda6-4fe1-aa00-441ddd6ff0d3)
 
 * Finalmente cuando ingresamos como empleado de ABC Jobs, son perfilados y autorizado a usar el componente de creación de pruebas 
