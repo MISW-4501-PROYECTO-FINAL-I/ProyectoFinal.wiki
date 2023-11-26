@@ -75,33 +75,23 @@ A partir de este avance, el acceso a las dos aplicaciones, web y móvil, se debe
 
 ### Burndown chart
 
-'''
-Insert image
-'''
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/8bcd424e-cc56-456e-9031-e12edbdbf6d9)
 
 ### Velocity chart
 
-'''
-Insert image
-'''
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/f514353e-3850-401d-a3fa-64cf2c50cffc)
 
 ### Value chart
 
-'''
-Insert image
-'''
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/e1a39ee0-b793-4b49-b5dd-f3d4aa4ed99b)
 
 ### Release burndown chart 
 
-'''
-Insert image
-'''
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/7c64fe96-8db3-4d0d-b88f-68f1666fbd2f)
 
-### Code coverage char 
+### Code coverage chart
 
-'''
-Insert image
-'''
+![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/99267339/5306d2e1-84ee-4efd-8380-dbc46270627a)
 
 ## Retrospectiva
 
