@@ -148,5 +148,5 @@ A partir de este avance, el acceso a las dos aplicaciones, web y móvil, se debe
 # Evidencias incluido funcionalidad
 
 * [Demo aplicación Web](https://uniandes.sharepoint.com/:v:/s/ProyectoFinal179/EcF2Xos8ucFJnhe_OqGJZkgBQGAuvGmwHxRCXrO2Na4I5w?e=yYh9MY)
-* [Demo aplicación Móvil](#)
+* Demo aplicación Móvil: no hay para esta semana porque no se implementaron HU, pero sí se actualizó el apk por bugs que se resolvieron
 * [Showcase](#)
