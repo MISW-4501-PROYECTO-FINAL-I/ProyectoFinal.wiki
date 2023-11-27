@@ -130,8 +130,8 @@ A partir de este avance, el acceso a las dos aplicaciones, web y móvil, se debe
 # Documentación del producto
 ## Documentación técnica del producto
 
-* (Especificaciones Web)[#]
-* (Especificaciones Móvil)[#]
+* [Especificaciones Web](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Especificaciones-Web)
+* [Especificaciones Móvil]()
 
 ## Instructivo de usuario para el uso del producto
 
