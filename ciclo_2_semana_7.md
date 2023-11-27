@@ -136,7 +136,7 @@ A partir de este avance, el acceso a las dos aplicaciones, web y móvil, se debe
 ## Instructivo de usuario para el uso del producto
 
 * [Manual de usuario WEB V2](https://uniandes.sharepoint.com/:b:/s/ProyectoFinal179/EcEejbXycz9Kk7xLfViO6yEBdz-MQsUYS7yzMmYNQ72DNw?e=daVeCE)
-* [Manual de usuario Móvil V2](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Especificaciones-M%C3%B3vil)
+* [Manual de usuario Móvil V2](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/Especificaciones-Movil)
 
 
 # Tablero del Proyecto
