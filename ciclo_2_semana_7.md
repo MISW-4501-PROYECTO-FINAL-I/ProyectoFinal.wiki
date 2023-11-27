@@ -2,7 +2,7 @@
 * [Wiki proyecto](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki)
 * [Wiki semana 7](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/ciclo_2_semana_7)
 * [Aplicación web](https://master.d3oxrj24xavama.amplifyapp.com/auth/login)
-* [Aplicacion móvil (.apk)](https://uniandes.sharepoint.com/:u:/s/ProyectoFinal179/EfgN2w7xhKlIuYLjVzmUlSYBrEfFC0GHzSFiCQvm7-9wlA?e=8lOrNE)
+* [Aplicacion móvil (.apk)](https://uniandes.sharepoint.com/:u:/s/ProyectoFinal179/ESfws3G7n9hFqKw0vzazJu8B5ppGG7Yz_V-Qt40hHtB3rQ?e=ou7FEG)
 
 ## Acceso a las aplicaciones
 
