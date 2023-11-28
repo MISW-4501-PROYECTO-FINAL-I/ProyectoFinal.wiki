@@ -9,7 +9,7 @@ En el presente documento, se proporciona una descripción detallada de la config
 
 Las pruebas se enfocaron en validar la implementación del ASR donde se ve involucrados los componentes de Test, Scores y Broker SQS de AWS
 
-![image](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/35924986/4ff3ff67-d667-4792-99b4-dbf451713a8d)
+![285609622-d2b57fc1-1e39-4399-bef2-9b275ab3917d](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/0fb584f9-e702-4c72-aaa8-91d7633c031f)
 
 ## Configuración SQS AWS
 
