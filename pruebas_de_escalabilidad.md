@@ -7,7 +7,7 @@ En el presente documento, se proporciona una descripción detallada de la config
 
 ## Componentes probados durante la ejecución de pruebas
 
-Las pruebas se enfocaron en validar la implementación del ASR donde se ve involucrados los componentes de Test, Scores y Broker SQS de AWS
+Las pruebas se enfocaron en validar la implementación del ASR donde se ve involucrados los componentes de Tests, Scores y Broker SQS de AWS
 
 ![285609622-d2b57fc1-1e39-4399-bef2-9b275ab3917d](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/assets/98792247/0fb584f9-e702-4c72-aaa8-91d7633c031f)
 
