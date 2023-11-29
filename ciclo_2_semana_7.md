@@ -136,7 +136,8 @@ A partir de este avance, el acceso a las dos aplicaciones, web y móvil, se debe
 ## Instructivo de usuario para el uso del producto
 
 * [Manual de usuario WEB V2](https://uniandes.sharepoint.com/:b:/s/ProyectoFinal179/EcEejbXycz9Kk7xLfViO6yEBdz-MQsUYS7yzMmYNQ72DNw?e=daVeCE)
-* [Manual de usuario Móvil V2](https://uniandes.sharepoint.com/:b:/s/ProyectoFinal179/EcEejbXycz9Kk7xLfViO6yEBdz-MQsUYS7yzMmYNQ72DNw?e=toFsaL)
+* [Manual de usuario Móvil V2](https://uniandes.sharepoint.com/:b:/s/ProyectoFinal179/EUl7no3IpxBHqkijaiwuhDsBDjlhRkLJgc4orlMz-EnaZg?e=9oWKyl)
+                               
 
 
 # Tablero del Proyecto
@@ -148,5 +149,5 @@ A partir de este avance, el acceso a las dos aplicaciones, web y móvil, se debe
 # Evidencias incluido funcionalidad
 
 * [Demo aplicación Web](https://uniandes.sharepoint.com/:v:/s/ProyectoFinal179/EcF2Xos8ucFJnhe_OqGJZkgBQGAuvGmwHxRCXrO2Na4I5w?e=yYh9MY)
-* Demo aplicación Móvil: no hay para esta semana porque no se implementaron HU, pero sí se actualizó el apk por bugs que se resolvieron
+* Demo aplicación Móvil: no hay para esta semana porque no se implementaron HU, pero sí se actualizó el APK por bugs que se resolvieron
 * [Showcase](https://uniandes.voicethread.com/share/25511269/)
