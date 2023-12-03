@@ -21,7 +21,7 @@ Ahora, en el segundo ciclo, estamos inmersos en la fase de implementaci√≥n. Aqu√
 - [Entregable Semana 5](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/ciclo_2_semana_5)
 - [Entregable Semana 6](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/ciclo_2_semana_6)
 - [Entregable Semana 7](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/ciclo_2_semana_7)
-- [Entregable Semana 8](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/ciclo_2_semana_1)
+- [Entregable Semana 8](https://github.com/MISW-4501-PROYECTO-FINAL-I/ProyectoFinal/wiki/ciclo_2_semana_8)
 
 ## Entregables Ciclo 1
 
